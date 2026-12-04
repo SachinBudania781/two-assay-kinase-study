@@ -1,0 +1,90 @@
+{
+  "harvard_wt_comparison": {
+    "companion_one_micromolar_rows": 34,
+    "companion_rows": 134,
+    "compared": 11316,
+    "max_abs_difference": "0.05",
+    "mean_abs_difference": "0.0005699893955461293743372216331",
+    "native_wt_rows": 11825,
+    "statuses": {
+      "different": 129,
+      "exact": 11187,
+      "no_companion_dose": 383,
+      "unresolved_reagent": 126
+    },
+    "sum_abs_difference": "6.45"
+  },
+  "inputs": {
+    "verified_bytes": 65211788,
+    "verified_files": 189
+  },
+  "libraries": {
+    "et-xmlfile": "2.0.0",
+    "openpyxl": "3.1.5",
+    "xlrd": "2.0.2"
+  },
+  "parser_sha256": {
+    "__init__.py": "35e0960bf5cc5e1ec712aa411aeffc52b4412c30eb78f391eb9e05c747414c24",
+    "__main__.py": "3d56c38479054cda8b85f6db93437d86f23c1730bb2c73b83d4246e3d44b30e8",
+    "fetch.py": "2592edf65e3bda317d54145b62c0235adc06a35e6f3c737960cb0dc54ca42a6e",
+    "fixture.py": "b04bf21d09e62743fc7376156c318867dee6b2d93c8a0e669d1ec336a5248eb7",
+    "harvard.py": "54410a54cd6cc7dfc7e6f3332794cc9fac73e3121afa4ac64ad301470b426ae7",
+    "inventory.py": "24da20dd748c55e1e484e50068e80d3e8cff42b7ce655bcc831458cf80dd61cd",
+    "kirhub.py": "befd48cbb1ccba596ca0c36e7e6d6676435534282a3282b490ab41ddb681ec88",
+    "mills.py": "8e6dbbd1521453fcd1cdd99e1cfee1625ea073c273920b3b1c24e9253ef3ff9c",
+    "storage.py": "bf77a6ec3d233df26473fd841614aedf778dcea79560fc1529489bd1b4857e16"
+  },
+  "python": "3.11.9",
+  "source_lock_sha256": "46ab97136f36170621817407a20c01ecd9618bab5e87bcd41f4071f5d2c4b95e",
+  "sources": {
+    "harvard": {
+      "at_dose": 13871,
+      "data_rows": 83392,
+      "excluded_dose": 43885,
+      "excluded_duplicate_native_match": 12,
+      "excluded_non_single_or_unresolved": 339,
+      "excluded_organism_or_gene": 83,
+      "excluded_state": 239,
+      "excluded_unresolved_wt": 296,
+      "files": 183,
+      "matched_pairs": 1077,
+      "other_endpoint_rows": 25636,
+      "percent_control_files": 125,
+      "percent_control_rows": 57756,
+      "protein_dictionary_rows": 1377,
+      "structure_keys": 639,
+      "unique_wt": 11825,
+      "wt_native_outside_0_to_100": 0,
+      "wt_native_zeros": 123
+    },
+    "kirhub": {
+      "eligible_variants": 217,
+      "excluded_incompatible_construct": 2,
+      "excluded_missing_or_ambiguous_matrix_column": 1,
+      "excluded_non_single_or_unresolved": 127,
+      "joint_compounds": 92,
+      "reference_genes": 44,
+      "reference_positions": 164,
+      "s11_reagents": 347,
+      "s13_drugs": 92,
+      "s1_compounds": 92,
+      "s2_reagents": 390,
+      "s4_drugs": 92
+    },
+    "mills": {
+      "at_dose": 74042,
+      "excluded_failed_or_missing": 62,
+      "excluded_library_or_dose": 253810,
+      "excluded_missing_or_ambiguous_wt": 1,
+      "excluded_mutation_or_state": 2680,
+      "excluded_protein_classification": 474,
+      "matched_pairs": 6781,
+      "s1_rows": 192,
+      "s2_rows": 468,
+      "s3_rows": 327852,
+      "unique_wt": 64044,
+      "wt_native_outside_0_to_100": 0,
+      "wt_native_zeros": 948
+    }
+  }
+}

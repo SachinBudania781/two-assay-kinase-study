@@ -9,3 +9,40 @@ Public-data benchmark for two-reading transfer between kinase inhibitor screens.
 ## Preregistration
 
 [OSF registration](https://osf.io/8egdx/overview). Access follows the OSF embargo.
+
+## Reproduce the source inventory
+
+Use Python 3.11.9. Run these commands from the checkout in a fresh virtual environment. The data directory in this example is a sibling of the checkout.
+
+```sh
+python -m pip install -r requirements.lock
+python -m unittest discover -s tests -v
+python -m kinase_study fetch ../kinase-data
+python -m kinase_study mills ../kinase-data
+python -m kinase_study harvard ../kinase-data
+python -m kinase_study kirhub ../kinase-data
+python -m kinase_study inventory ../kinase-data
+```
+
+The fetch command checks the byte count and SHA-256 of every input against the [source lock](kinase_study/sources.lock.json). Each parser writes a new local directory. Its `CURRENT` file identifies the completed run. Under `masked/`, the binding screens contain wild-type (WT) values, matched source cells and exclusions. Mutant binding values are stored separately under `scoring/`. The KIRHub export records which cells have numeric measurements. The companion comparison reads only WT columns for matched reagents.
+
+The cohort, fit, acquisition, scoring and figure entry points can be exercised on the six-compound fixture. Run `python -m kinase_study STAGE --fixture` with `cohort`, `fit`, `acquire`, `score` or `figures`. The expected score is 14 of 15 pair credits before the two synthetic purchases and 15 afterward.
+
+## Pinned sources
+
+| Input | Release and use |
+| --- | --- |
+| Mills OKL | Version 2 of the Mills et al. preprint, April 30, 2026, supplement `media-1.xlsx`. S1 gives compound identity, S2 identifies kinases and S3 contains native readings. The authors released the work under CC BY 4.0. [Publication and license](https://pmc.ncbi.nlm.nih.gov/articles/PMC13015435/) |
+| Harvard KINOMEscan | We used the June 24, 2020 archive, including its index, 183 native workbooks, the protein dictionary and the small-molecule SDF. The file inventory records the release and update dates from each workbook. We acknowledge the Harvard Medical School LINCS Center and NIH funding U54 HG006097 and U54 HL127365. [Archive](https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan.html) · [Terms of use](https://lincs.hms.harvard.edu/terms/) |
+| KIRHub | Saifudeen et al., April 20, 2026, supplementary tables S1, S2, S4, S11 and S13. We acknowledge Reaction Biology Corporation, which owns the kinase inhibition data, and the KIRHub authors. [Publication](https://doi.org/10.1038/s41587-026-03090-8) · [Data-use notice](https://kirhub.fredhutch.org/) |
+| KInhibition companion | We used the formatted HMS LINCS table at commit `3dcfc06473f798c87ec7a9452c5ce77301c37ece`, August 17, 2018. The pinned repository gives no separate license for this table. We credit the KInhibition authors and the Harvard source above. [Source revision](https://github.com/FredHutch/KInhibition-Public/tree/3dcfc06473f798c87ec7a9452c5ce77301c37ece) · [Portal and units](https://kinhibition.fredhutch.org/) |
+
+## Inventory checks
+
+Both binding parsers compute strength as `100 − percent control` with decimal subtraction and retain the original numeric reading. A valid zero or out-of-range number is preserved. Pairing requires one WT cell in the same source file, compound, batch and reagent state. For Harvard we exclude the three reagent names that explicitly identify another organism despite the human organism field in the dictionary. Every eligible mutant reading has a source coordinate. The counts refer to measurement pairs and can include many compounds for one variant.
+
+For KIRHub we require a single substitution, matching reagent backbone, compatible reported accession and residue bounds, and at least five compounds with exact numeric cells for both reagents. The evidence file records both matrix coordinates for every counted compound.
+
+For the companion check we join by the Harvard compound ID, the 1 µM dose and the WT reagent. We retain explicit phosphorylation, domain and complex labels. Gene-name updates come from Mills S2 and the NCBI record for MLTK. We report unresolved domain names separately. We use the native workbook values at their deposited precision for scoring. [MLTK identity](https://www.ncbi.nlm.nih.gov/gene/51776)
+
+The [run summary](inventory/summary.json) records input totals, comparison counts, absolute differences, exclusions and parser hashes. The [Harvard file inventory](inventory/harvard-files.csv) lists the native endpoint and row count for each workbook. Row-level measurements and the scoring store stay in the local data directory.

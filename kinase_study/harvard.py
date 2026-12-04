@@ -85,7 +85,10 @@ def run(root):
                         continue
                     protein = match[0]
                     label,gene = protein["PP_Name"],protein["PP_Gene_Symbol"]
-                    if not gene or protein["PP_Source_Organism"] != "Homo sapiens":
+                    # Three KINOMEscan names explicitly identify nonhuman reagents even
+                    # though the dictionary's organism field says Homo sapiens.
+                    nonhuman_label = label and label.endswith(("(P.falciparum)", "(M.tuberculosis)"))
+                    if not label or not gene or nonhuman_label or protein["PP_Source_Organism"] != "Homo sapiens":
                         out.exclude(file,cell,"organism_or_gene")
                         continue
                     state = protein["PP_Phosphorylation_State"] or "unspecified"
@@ -100,7 +103,8 @@ def run(root):
                             continue
                         wt = label.replace(marker,"",1)
                     else:
-                        if not str(protein["PP_Protein_Form"]).lower().startswith("wild type") and label!=gene:
+                        form = protein["PP_Protein_Form"]
+                        if not str(form).lower().startswith("wild type") and (form or label != gene):
                             out.exclude(file,cell,"unresolved_wt")
                             continue
                         wt = label

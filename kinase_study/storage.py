@@ -8,6 +8,7 @@ import uuid
 from collections import Counter, defaultdict
 from contextlib import contextmanager
 from datetime import datetime, timezone
+from decimal import Decimal
 from pathlib import Path
 
 LOCK = json.loads(Path(__file__).with_name("sources.lock.json").read_text())
@@ -38,6 +39,10 @@ def number(value):
 
 def save_json(path, value):
     path.write_text(json.dumps(value, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def strength(percent_control):
+    return Decimal(100) - Decimal(str(percent_control))
 
 
 @contextmanager
@@ -102,7 +107,7 @@ class PairWriter:
             base = dict(source=file, batch=batch, compound=compound, gene=r["gene"], state=r["state"])
             if not r["mutation"]:
                 self.wt.writerow(base | dict(wt=label, wt_cell=r["cell"], wt_native=r["value"],
-                                             wt_strength=100-r["value"]))
+                                             wt_strength=strength(r["value"])))
                 self.counts["unique_wt"] += 1
                 continue
             matches = groups.get((batch, compound, r["wt"]), [])
@@ -111,8 +116,9 @@ class PairWriter:
                 continue
             ref = matches[0]
             self.pairs.writerow(base | dict(mutation=r["mutation"], variant=label, wt=r["wt"],
-                wt_cell=ref["cell"], variant_cell=r["cell"], wt_native=ref["value"], wt_strength=100-ref["value"]))
-            self.vault.writerow(dict(source=file, variant_cell=r["cell"], mutant_native=r["value"]))
+                wt_cell=ref["cell"], variant_cell=r["cell"], wt_native=ref["value"], wt_strength=strength(ref["value"])))
+            self.vault.writerow(dict(source=file, variant_cell=r["cell"], mutant_native=r["value"],
+                                     mutant_strength=strength(r["value"])))
             self.counts["matched_pairs"] += 1
 
 
@@ -124,7 +130,7 @@ def pair_tables(masked, vault, counts):
             return stack.enter_context(table(folder / filename, fields))
         yield PairWriter(writer(masked,"pairs.csv",PAIR_FIELDS),
                          writer(masked,"wt.csv","source batch compound gene state wt wt_cell wt_native wt_strength"),
-                         writer(vault,"responses.csv","source variant_cell mutant_native"),
+                         writer(vault,"responses.csv","source variant_cell mutant_native mutant_strength"),
                          writer(masked,"exclusions.csv","source cell reason"),counts)
 
 
