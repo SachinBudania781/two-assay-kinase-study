@@ -1,0 +1,117 @@
+{
+  "NP_000133.1.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_000133.1&report=fasta&retmode=text",
+    "bytes": 903,
+    "sha256": "d8b62828d35bc0d9eb421d8950daf26266f3f01896b84104af5d66fd1c50f6ab"
+  },
+  "NP_000213.1.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_000213.1&report=fasta&retmode=text",
+    "bytes": 1081,
+    "sha256": "e0d9acd8a62bbbc766058ea9ba791ec09136e31b2bc2e840f2b01e421d8b8130"
+  },
+  "NP_000236.2.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_000236.2&report=fasta&retmode=text",
+    "bytes": 1497,
+    "sha256": "03bccb2aa586c6fcdc55fdaab20ad8941b66144e6af42fe803446094e8ec2f70"
+  },
+  "NP_004110.2.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_004110.2&report=fasta&retmode=text",
+    "bytes": 1100,
+    "sha256": "b5222f637e4d681f3ca7dbf77804e9747abc0f28aeed7e05213f639309c19ee4"
+  },
+  "NP_004295.2.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_004295.2&report=fasta&retmode=text",
+    "bytes": 1722,
+    "sha256": "b2d094aede632de71ab354bdf2bf4b4d3f8f9d23b9403d2696b920b0f477baff"
+  },
+  "NP_004324.2.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_004324.2&report=fasta&retmode=text",
+    "bytes": 854,
+    "sha256": "8e87534618a165e3bd7c702eab88f2a6ad9fa0de68171dd5890cd47e8e1e9f66"
+  },
+  "NP_005148.2.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_005148.2&report=fasta&retmode=text",
+    "bytes": 1215,
+    "sha256": "dd51b4a21267efff5c45863dbc2480350df0df14a7fbe90438f53bd29f2a2e6a"
+  },
+  "NP_005219.2.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_005219.2&report=fasta&retmode=text",
+    "bytes": 1310,
+    "sha256": "5ad8cf21209cef823baeb8df096194817a86414e7290cbf5714db4db3beda7cd"
+  },
+  "NP_006209.2.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_006209.2&report=fasta&retmode=text",
+    "bytes": 1192,
+    "sha256": "7505eca2cacda2cb643af07b45dc66ad7406d3e521d02a52aff5e08a2d1e9438"
+  },
+  "NP_065681.1.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_065681.1&report=fasta&retmode=text",
+    "bytes": 1189,
+    "sha256": "9c694b9378a74abebbec9fc3ff34eb479285cf3b430c124079eafa9e1207e696"
+  },
+  "NP_940980.3.fasta": {
+    "url": "https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?db=protein&id=NP_940980.3&report=fasta&retmode=text",
+    "bytes": 2647,
+    "sha256": "39b483a907d17677717446cc16d16fcf6a98c13382c17d7e502d1412a88011f4"
+  },
+  "P00519.txt": {
+    "url": "https://rest.uniprot.org/unisave/P00519?format=txt&versions=295",
+    "bytes": 91415,
+    "sha256": "1256f2424cb6e0f89cc15bb8eb602c645761adc52bb7f3d661d13d04ba30a34c"
+  },
+  "P00533.txt": {
+    "url": "https://rest.uniprot.org/unisave/P00533?format=txt&versions=302",
+    "bytes": 185856,
+    "sha256": "0742b424aeb4b1c950bd4d4b1ee2376a5532a3f4f9045fa5ddedb07e0f1f118c"
+  },
+  "P07949.txt": {
+    "url": "https://rest.uniprot.org/unisave/P07949?format=txt&versions=287",
+    "bytes": 141078,
+    "sha256": "16cd0151c76c5873f2c830c37c35c00404db6ca1c8cff464039ecad404361b56"
+  },
+  "P08581.txt": {
+    "url": "https://rest.uniprot.org/unisave/P08581?format=txt&versions=286",
+    "bytes": 98577,
+    "sha256": "5145bb83e51fa204a081ad951b1606c9452205fcca04b1dac1e9222c1257cf17"
+  },
+  "P10721.txt": {
+    "url": "https://rest.uniprot.org/unisave/P10721?format=txt&versions=268",
+    "bytes": 98084,
+    "sha256": "b685881b852a1fc37fb7a0e576eeb30d0a0753502406757b277cb783bced5c8c"
+  },
+  "P15056.txt": {
+    "url": "https://rest.uniprot.org/unisave/P15056?format=txt&versions=270",
+    "bytes": 82869,
+    "sha256": "128b37076956a13a1b2789a691ec20a789be12eba9d2920ba1ca66a648087f63"
+  },
+  "P22607.txt": {
+    "url": "https://rest.uniprot.org/unisave/P22607?format=txt&versions=274",
+    "bytes": 104604,
+    "sha256": "a95cfd312c9b8a9b30555c143f452d33dbfba6167d8b2d058d67d63349092dca"
+  },
+  "P36888.txt": {
+    "url": "https://rest.uniprot.org/unisave/P36888?format=txt&versions=227",
+    "bytes": 54968,
+    "sha256": "636949a6e0e28f157da2492d44541756da4fb154e8c5462fcf8c2a314e221b07"
+  },
+  "P42336.txt": {
+    "url": "https://rest.uniprot.org/unisave/P42336?format=txt&versions=245",
+    "bytes": 91730,
+    "sha256": "900036912831ae1408ba4d7d633210a6839019c801d0bd8a18f7f2e78e7f7aa1"
+  },
+  "Q5S007.txt": {
+    "url": "https://rest.uniprot.org/unisave/Q5S007?format=txt&versions=203",
+    "bytes": 148883,
+    "sha256": "3acc3563f8e5bd872576aa2cafa724a9948c232b86a0b0370038b05552d37036"
+  },
+  "Q9UM73.txt": {
+    "url": "https://rest.uniprot.org/unisave/Q9UM73?format=txt&versions=236",
+    "bytes": 70459,
+    "sha256": "11caeca055a9540bf12a233f7fb15cecbbaf88765b8107aa233767b1d8d0765f"
+  },
+  "constructs.csv": {
+    "url": "https://api.github.com/repos/openkinome/kinoml/contents/kinoml/data/kinomescan/DiscoverX_489_Kinase_Assay_Construct_Information.csv?ref=8d5c4f8e7786aeca62a067fd19ddb874b96391da",
+    "bytes": 58310,
+    "sha256": "afa84b5fd8ef556fc29f05a658ee21e4762b7c184ffc0b8cfc255c8082088399"
+  }
+}
