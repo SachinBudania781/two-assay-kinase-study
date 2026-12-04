@@ -1,7 +1,11 @@
 # two-assay-kinase-study
 Public-data benchmark for two-reading transfer between kinase inhibitor screens.
 
-## Study authors
+## Co-authors
 
-1. Sachin Budania, first author and lead investigator
-2. Kartik Patni, second author
+- Sachin Budania
+- Kartik Patni
+
+## Preregistration
+
+[OSF registration](https://osf.io/8egdx/overview). Access follows the OSF embargo.
