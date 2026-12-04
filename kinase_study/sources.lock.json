@@ -1,0 +1,947 @@
+{
+  "companion.csv": {
+    "url": "https://api.github.com/repos/FredHutch/KInhibition-Public/contents/LINCS_dataset.csv?ref=3dcfc06473f798c87ec7a9452c5ce77301c37ece",
+    "sha256": "0bee63ebc98507f1bb9a5e3060c558f7dee57cc0c8343355bbdd8f854ccee2dd",
+    "bytes": 182066
+  },
+  "index.html": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan.html",
+    "sha256": "8019e0ef3418d089a153579c428513a0efb6159b0c4a7df1e6e0eb94e47c9f90",
+    "bytes": 31173
+  },
+  "kinomescan/Screen20020_HMSL10008_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20020_HMSL10008_kinomescan.xls",
+    "sha256": "da8e06497409fb19f53c92f603b44954d4e44f93c69f8501e2dbe35a091d74e2",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20021_HMSL10017_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20021_HMSL10017_kinomescan.xls",
+    "sha256": "e143fbfae5c50e2f20e2cb3fbfd1589f3d90bfc72ff3cb38f3d34a825eb6b0f0",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20022_HMSL10029_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20022_HMSL10029_kinomescan.xls",
+    "sha256": "366a788eb40ea7ad9f06407ba2d7ba93c556661e773e63763ccbc575263977e5",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20023_HMSL10046_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20023_HMSL10046_kinomescan.xls",
+    "sha256": "f71f19b57c1d72727171ac7df1982337cc625dbb8b6790ef7a1139a8e76a4990",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20024_HMSL10049_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20024_HMSL10049_kinomescan.xls",
+    "sha256": "135ac84a7bf0d6229f6d250b1f1f21a942dcde9b2d4db4c65942fe0044459165",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20025_HMSL10050_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20025_HMSL10050_kinomescan.xls",
+    "sha256": "8b2649d8d051908a8c8804ebee7ca03a8d76eb2525e3155e0d47b1f508a79e32",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20026_HMSL10068_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20026_HMSL10068_kinomescan.xls",
+    "sha256": "e46c528fe5dbe68da8c1775ce716d1f85342e95cde8a1d1712e537734792850c",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20027_HMSL10006_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20027_HMSL10006_kinomescan.xls",
+    "sha256": "53a60d8a8951a34899e1340544d1a95bd260b1cc6f9b7497dd009d15971d1df2",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20028_HMSL10009_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20028_HMSL10009_kinomescan.xls",
+    "sha256": "e6c9aa2151f7df5cd7920190c42185c112782d854c4b6b0a9b67e6428854f1c7",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20029_HMSL10010_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20029_HMSL10010_kinomescan.xls",
+    "sha256": "3f949b12beaf91173b287d462eafa6cc210a21c1c02e5c772c0f8c2e622ae844",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20030_HMSL10012_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20030_HMSL10012_kinomescan.xls",
+    "sha256": "195d204b0b821256ebaa8cf1f421afb3788d840571d916aecf10cb9abcbabb2c",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20031_HMSL10013_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20031_HMSL10013_kinomescan.xls",
+    "sha256": "667c12a3bdc9f95390d014dbebe9604e90a206315a0bab920345a42713b139c5",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20032_HMSL10014_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20032_HMSL10014_kinomescan.xls",
+    "sha256": "aac426d42e2f3ecb7c63ef18c14fd1af95292cf23f061b33f572a44f53cd6c4e",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20033_HMSL10027_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20033_HMSL10027_kinomescan.xls",
+    "sha256": "21ba64dd0b8cd30f96703bfbb81b19160aaf08b7bdc765503bcbab53df051307",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20034_HMSL10028_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20034_HMSL10028_kinomescan.xls",
+    "sha256": "0694fba9b319b901bb353a6e4df5940b97c726da1bd04795d8057d37b49d468e",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20035_HMSL10034_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20035_HMSL10034_kinomescan.xls",
+    "sha256": "5c493cb9ef9ed32eff697d53f0e7c1feaef2b229d9fe270a303d951465a116b8",
+    "bytes": 91648
+  },
+  "kinomescan/Screen20036_HMSL10038_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20036_HMSL10038_kinomescan.xls",
+    "sha256": "33fa320730b5ae84757034d0ef98a482638840006c5fe13abb8da673d7e2e0e9",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20037_HMSL10055_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20037_HMSL10055_kinomescan.xls",
+    "sha256": "e9b65d081e9e04f8d24448bd172654625b69812675030efd55b9aa4524dba344",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20038_HMSL10059_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20038_HMSL10059_kinomescan.xls",
+    "sha256": "c8d234390cdbcff9c581736d0bd102d8d4453c59131db649270a1380f12e9e71",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20039_HMSL10060_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20039_HMSL10060_kinomescan.xls",
+    "sha256": "8113e768ce4348d90e59fa8befd3f3ba65376d495284888f36de8d8730021985",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20040_HMSL10061_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20040_HMSL10061_kinomescan.xls",
+    "sha256": "b8cc720128b89d64d540b4ab259528e7ec0a34f3e607744bc60d2bcc359745c6",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20041_HMSL10065_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20041_HMSL10065_kinomescan.xls",
+    "sha256": "a11ac6a8aedb57e0d10887d75e02492ed1419151f5d50685e004d01112fa573b",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20042_HMSL10066_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20042_HMSL10066_kinomescan.xls",
+    "sha256": "8a2e431d8b517703a8e533a3ea252795b4b0f13462dca2837047cbaf19f60522",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20043_HMSL10067_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20043_HMSL10067_kinomescan.xls",
+    "sha256": "52a4dc361738de270c2bc198925eef6a8cc16c480baf4424ecd9954bb087d451",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20044_HMSL10071_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20044_HMSL10071_kinomescan.xls",
+    "sha256": "53239a49ca892fdb4bb0c24603b04f2f803280c6a09e35b9efcad3a5af691bec",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20045_HMSL10078_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20045_HMSL10078_kinomescan.xls",
+    "sha256": "a875ee4843a5fc2b9edbb3548c05cdf990394adc90a52cbcbd5733203a238157",
+    "bytes": 90624
+  },
+  "kinomescan/Screen20046_HMSL10092_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20046_HMSL10092_kinomescan.xls",
+    "sha256": "ab4fe593fe16118ab35d2bb5f40f292093b1becb4e05bc7371e48ed94e429e40",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20047_HMSL10096_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20047_HMSL10096_kinomescan.xls",
+    "sha256": "25726a63e69ad03cd7b6f4e7c554209169cd295fa2efbd13fcc53b4decbc554d",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20048_HMSL10100_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20048_HMSL10100_kinomescan.xls",
+    "sha256": "9c93dede99aa8e789f59bffc25e2c8a747c811b4312106d2b0efb80aa14518d7",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20049_HMSL10002_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20049_HMSL10002_kinomescan.xls",
+    "sha256": "05731d0b2c35b0b8246dc674be47c84a7b10b39913d6690741b862023b3d65ae",
+    "bytes": 68096
+  },
+  "kinomescan/Screen20050_HMSL10003_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20050_HMSL10003_kinomescan.xls",
+    "sha256": "01eed5c83edd9a68a897eadf7b8d2f95064469a2dcca3bb55d5b87463242ae62",
+    "bytes": 61440
+  },
+  "kinomescan/Screen20051_HMSL10015_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20051_HMSL10015_kinomescan.xls",
+    "sha256": "c9c0bcbcf5b0424a08b2257ed235e5c444917bacd783d50d5df0d6d12a749fe6",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20052_HMSL10016_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20052_HMSL10016_kinomescan.xls",
+    "sha256": "c4b43323cfa9c342527cd7e20606646e3075e03dc635f8d14051a0462fb3bd11",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20053_HMSL10018_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20053_HMSL10018_kinomescan.xls",
+    "sha256": "8b0d67449e57ec57480faad8632cf139ab06ba2b8253b4b3332d6059618eff11",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20054_HMSL10025_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20054_HMSL10025_kinomescan.xls",
+    "sha256": "f70cb5342e95f7ff11e2117df05e5b67e822a1c7503d52e380b4f601e8f69176",
+    "bytes": 62464
+  },
+  "kinomescan/Screen20055_HMSL10026_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20055_HMSL10026_kinomescan.xls",
+    "sha256": "68718f26ed8c1d31a0eb307bebfbf5690d908622f1b5f3199b1e556119bb6073",
+    "bytes": 55296
+  },
+  "kinomescan/Screen20056_HMSL10039_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20056_HMSL10039_kinomescan.xls",
+    "sha256": "f9b3bab3b7e69cf26e4327770805fda9bcb950ed80a67e6bfd6f54f95b275040",
+    "bytes": 55296
+  },
+  "kinomescan/Screen20057_HMSL10041_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20057_HMSL10041_kinomescan.xls",
+    "sha256": "6b4f7120ec6ec87212c214163fc3e9fdd7e7e67c751c514aa20032a9c8c0d4ba",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20058_HMSL10043_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20058_HMSL10043_kinomescan.xls",
+    "sha256": "69ec3db448332f00d046a208584ef23d6bb476e76967cb650ae069acf280f509",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20059_HMSL10045_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20059_HMSL10045_kinomescan.xls",
+    "sha256": "f66bc2a725327800b6433e6140b13eafffd7f221c4d1162cb40d2618cf5f3f78",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20060_HMSL10047_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20060_HMSL10047_kinomescan.xls",
+    "sha256": "1edbd37c0a63f7dc99daf9910822ff27099455b9d457b0da5f0d6cf24b24571a",
+    "bytes": 62464
+  },
+  "kinomescan/Screen20061_HMSL10070_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20061_HMSL10070_kinomescan.xls",
+    "sha256": "38b2b54c89bf6d984ff487bbfe5217f7f5d5fe599bdf10e3b38b45489af8050b",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20062_HMSL10075_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20062_HMSL10075_kinomescan.xls",
+    "sha256": "e45ca6564476bb35c31e8ecf93af4b7fae1cb27a67e6bb8861e8e78f049b3e29",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20063_HMSL10076_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20063_HMSL10076_kinomescan.xls",
+    "sha256": "6082a53c2ac55b59ec5d1c12ebfd7a1daafd40452afe0421657b3069dddf06e5",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20064_HMSL10079_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20064_HMSL10079_kinomescan.xls",
+    "sha256": "31c84370d774cc753379e598d7ab4eaf2aad5e98acdf2e9314e8475d273f5a36",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20065_HMSL10080_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20065_HMSL10080_kinomescan.xls",
+    "sha256": "21c2fd48f55a0292974f1cafadfd048259346ce5f61e4370650949c8c15a92b5",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20066_HMSL10082_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20066_HMSL10082_kinomescan.xls",
+    "sha256": "19890124482c6a83c0dc95020c0974b714f25e71c0deee276b90783e0b25198e",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20067_HMSL10083_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20067_HMSL10083_kinomescan.xls",
+    "sha256": "1c8b4ec053b65fbac3e5e8b892452af65039a8a94956eb52782fd3b37eafd652",
+    "bytes": 62976
+  },
+  "kinomescan/Screen20068_HMSL10084_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20068_HMSL10084_kinomescan.xls",
+    "sha256": "02b451b62a0d33327ce2b7e262b9980c205bb9ba92265909a61024c3369d15e3",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20069_HMSL10085_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20069_HMSL10085_kinomescan.xls",
+    "sha256": "938e48c39f8bc6e4a7d64ae51ebcc2934aab44eefef66cf180bb7b833e0c2289",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20070_HMSL10086_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20070_HMSL10086_kinomescan.xls",
+    "sha256": "79a86fcc8d3d9098c430772660572e5e1b42d9d8bdfe24d67669e8e7960b141f",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20071_HMSL10087_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20071_HMSL10087_kinomescan.xls",
+    "sha256": "6f511521eb3f61bec732a10a8b92964e9d94ad8f18a5e748296a37106f2935df",
+    "bytes": 62464
+  },
+  "kinomescan/Screen20072_HMSL10088_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20072_HMSL10088_kinomescan.xls",
+    "sha256": "22414034ea8b2f3d3202ff132de12fb30c17aa0900f2fbf9eb5f1466d082a70d",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20073_HMSL10089_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20073_HMSL10089_kinomescan.xls",
+    "sha256": "b9f775a3664c3de272ce4ff83bdca398c640dfec86f3e412fccea5d2f13c9aa8",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20074_HMSL10090_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20074_HMSL10090_kinomescan.xls",
+    "sha256": "6b9db307f309786a0753f1819e0983fc2892ab0122511e533457fa3ae6d0ba71",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20075_HMSL10091_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20075_HMSL10091_kinomescan.xls",
+    "sha256": "5dea5d1a65082d2e1a4f1ac6a250315329439e26bc5d3c87ff9693eccd1db13a",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20076_HMSL10093_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20076_HMSL10093_kinomescan.xls",
+    "sha256": "2ce0f2a449a96d3ab874d3c2dbec349639fa9b3c15373452d5d44c67afbb6040",
+    "bytes": 62464
+  },
+  "kinomescan/Screen20077_HMSL10094_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20077_HMSL10094_kinomescan.xls",
+    "sha256": "8e9a71fd1a93940466ba641f8c3fc9274c2184a92e16eef4990149afd3f94088",
+    "bytes": 62464
+  },
+  "kinomescan/Screen20078_HMSL10095_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20078_HMSL10095_kinomescan.xls",
+    "sha256": "4aad3c1acff6dececde2056e76e247e0cc76c3d2570d7c32811c7e3268951f79",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20079_HMSL10064_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20079_HMSL10064_kinomescan.xls",
+    "sha256": "9671b77541f99d99535cbb1a27855f2bb7769e80d15ab1388ae7d70f3a31f021",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20080_HMSL10101_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20080_HMSL10101_kinomescan.xls",
+    "sha256": "1abc06ed42e2abac5c5d76d0b5aaca2416b7928e4f47662d350a409bf413b859",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20081_HMSL10208_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20081_HMSL10208_kinomescan.xls",
+    "sha256": "99abe7f9f046a0e29f2e866618dc44a44562f510e27d7bec5216c330fbbad67c",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20082_HMSL10140_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20082_HMSL10140_kinomescan.xls",
+    "sha256": "c300397d9bea3450e264b42e604f8e3dde3df7e040df64c3fc5a24bdb67b435b",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20083_HMSL10035_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20083_HMSL10035_kinomescan.xls",
+    "sha256": "aa29738205ba134ea8e2bfff001044ca139ccb5639b2afa987b985ac94ee64d3",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20084_HMSL10146_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20084_HMSL10146_kinomescan.xls",
+    "sha256": "4f6e681b6177b7b04c53425c41d60770f50402f66a88972c467126e305696abb",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20085_HMSL10172_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20085_HMSL10172_kinomescan.xls",
+    "sha256": "6b5c4bf9e1d895539692aff631c146b8ee0d8a06a741261dc36ad630b7f3be35",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20086_HMSL10223_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20086_HMSL10223_kinomescan.xls",
+    "sha256": "118e13ae0e20bfa63f251a78ffb35eb0c625250662fc7f786adf799c9370b6c6",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20096_HMSL10232_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20096_HMSL10232_kinomescan.xls",
+    "sha256": "0559b5c8754f905cb6666f2a1b3d574f185e2de5294820540736d46eb95598d0",
+    "bytes": 62464
+  },
+  "kinomescan/Screen20107_HMSL10051_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20107_HMSL10051_kinomescan.xls",
+    "sha256": "eaaeb57f9d8d1432a696409ab28e81a5d2915594eda800bdbbdaa8aec2644539",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20108_HMSL10019_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20108_HMSL10019_kinomescan.xls",
+    "sha256": "1f3e2231df082ef0d2cb2423a2ab5e2028a65d062b16fbb1cb2acf7f69cd2f45",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20109_HMSL10024_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20109_HMSL10024_kinomescan.xls",
+    "sha256": "b1ec29b4c7b762d92cd7a41ce4aeb192d9cf4b680178df3111c44d8f6e07e4b3",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20110_HMSL10040_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20110_HMSL10040_kinomescan.xls",
+    "sha256": "ade3ee9db290a2d0b5e2f1e683bed56ab447ec41ff250aadd2dbe3f08c289db1",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20111_HMSL10162_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20111_HMSL10162_kinomescan.xls",
+    "sha256": "3ac049ddc034d2daf3647e0ce813b093065c0721d3b8bb85d181a2b83af34441",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20112_HMSL10209_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+    "sha256": "8844770a8cf91f8a37e69cec1bbb3a09be1a4a4b30b843af6bfafbb7ec00bc1c",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20113_HMSL10213_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20113_HMSL10213_kinomescan.xls",
+    "sha256": "37510a880ee096b8ce4616b9641a8b28f942b4551dbc973f4d954c0007db6722",
+    "bytes": 58368
+  },
+  "kinomescan/Screen20114_HMSL10058_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20114_HMSL10058_kinomescan.xls",
+    "sha256": "804c9f4b95e76ece1b35c8ea2c8007290942d2fa6b4a87e5b32b91b64ab33f00",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20115_HMSL10106_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20115_HMSL10106_kinomescan.xls",
+    "sha256": "888d7fb9ee7914d975015743f474913d1c21a6b2873a1dfdd6412f4ca121f6be",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20116_HMSL10189_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20116_HMSL10189_kinomescan.xls",
+    "sha256": "1c5fd039ee2edbca0dac82855f552bcedfa8090314a15385bc60b78319d08db2",
+    "bytes": 108032
+  },
+  "kinomescan/Screen20117_HMSL10229_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20117_HMSL10229_kinomescan.xls",
+    "sha256": "c6278a4a9077e15d1964dfba6610251ea428e237b83abd3a018f7d6cb95a5c8a",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20118_HMSL10102_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20118_HMSL10102_kinomescan.xls",
+    "sha256": "25859948097b24fea7427c876394532aa8d0742b0e441ff252de29e03027b62b",
+    "bytes": 55296
+  },
+  "kinomescan/Screen20119_HMSL10214_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20119_HMSL10214_kinomescan.xls",
+    "sha256": "ec7e0849899c1ad9ca927c1cbd21feca2d79e45b06fabcb033c1a44051b01acd",
+    "bytes": 55296
+  },
+  "kinomescan/Screen20124_HMSL10001_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20124_HMSL10001_kinomescan.xls",
+    "sha256": "ba18057cbd8782baab12ecb22980cc749954cad5e2926780853e1abc17f6be6b",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20125_HMSL10073_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20125_HMSL10073_kinomescan.xls",
+    "sha256": "e4060d54939c22e583da3185a5573f19beeabb77629386d53ce0ccffa7e419fd",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20126_HMSL10285_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20126_HMSL10285_kinomescan.xls",
+    "sha256": "81bc133f9391ec06e0ddcbf0bbb3310776528d0eff84d7fcf6f75ac655a44e8a",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20127_HMSL10286_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20127_HMSL10286_kinomescan.xls",
+    "sha256": "8d5f35b446298efdd1125647fe189814ab69c2935a9c60bc7e8183ef323e0467",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20128_HMSL10287_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20128_HMSL10287_kinomescan.xls",
+    "sha256": "7a6c88c808cb0aa83b4e18aa99e91a613ca989b04b3ccfee5bd4d2e419ba5495",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20129_HMSL10289_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20129_HMSL10289_kinomescan.xls",
+    "sha256": "e30313a63b17c8ce56bf7bea2d0ec63df2672384272516b5aa844329c72c6ad9",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20130_HMSL10337_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20130_HMSL10337_kinomescan.xls",
+    "sha256": "4d8ffc7eb7bc8f76ca649ac60ec9ed974859b144a25cafbfaceb4a9772a8193b",
+    "bytes": 74240
+  },
+  "kinomescan/Screen20131_HMSL10284_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20131_HMSL10284_kinomescan.xls",
+    "sha256": "b90fbd1c0b2ce97d1ee64fa710e0ea62cc35f333ec35d683986a72673183e8ec",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20132_HMSL10340_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20132_HMSL10340_kinomescan.xls",
+    "sha256": "a94ee94fa3df35e3bfb8855fc036cd560bca9d7749642036787a854a4a591ce0",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20133_HMSL10341_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20133_HMSL10341_kinomescan.xls",
+    "sha256": "35ab580f8cef322dda8e07950cd2174e194ae5ac14b921dfb4d4a192c4aa767a",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20134_HMSL10342_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20134_HMSL10342_kinomescan.xls",
+    "sha256": "20ca483ff271cf505339467ee386f2bcf176a8606f0b2b8f9dcf9de7f9dd0821",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20135_HMSL10158_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20135_HMSL10158_kinomescan.xls",
+    "sha256": "4b2f0124e7f59b7bc5fc9c22e340f7c717ea87f831452ef7283c1060d5e77a25",
+    "bytes": 73728
+  },
+  "kinomescan/Screen20146_HMSL10028_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20146_HMSL10028_kinomescan.xls",
+    "sha256": "55f7c7dcfb6914c1ed89c300fd263eed5bfa6f184664bffe91668251043516d2",
+    "bytes": 64512
+  },
+  "kinomescan/Screen20147_HMSL10037_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20147_HMSL10037_kinomescan.xls",
+    "sha256": "3d29cbbbc23a4f674d6fbf902f613024ff836395ef22fb83090f27214eeeffd0",
+    "bytes": 64512
+  },
+  "kinomescan/Screen20148_HMSL10040_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20148_HMSL10040_kinomescan.xls",
+    "sha256": "eb7fad79202a26a3026e74f6c7cf2400dd0c24144acd1685a55980e0c3bc337f",
+    "bytes": 69632
+  },
+  "kinomescan/Screen20149_HMSL10041_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20149_HMSL10041_kinomescan.xls",
+    "sha256": "b60c23a59d6f08cf4f65ed595e749d20be26501ec536611a472f623e76049edc",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20150_HMSL10042_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20150_HMSL10042_kinomescan.xls",
+    "sha256": "fff9dc11d0e60c8511749dda13e8e6432647b88812df3ee89ab382c9be31ded5",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20151_HMSL10044_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20151_HMSL10044_kinomescan.xls",
+    "sha256": "6b1fd4ce28b49183682525ef0b270961e73a21da11c4655a52812f45ea3129d6",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20152_HMSL10047_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20152_HMSL10047_kinomescan.xls",
+    "sha256": "cec39eaaea9b78a53ac05a0a712cc0d52b8fd990e7de227c9a1a6a2af412cb6e",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20153_HMSL10048_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20153_HMSL10048_kinomescan.xls",
+    "sha256": "e099d11952bd3c7be061d50d01783ecb45eb8536d1b3b0c4d261284c506259e8",
+    "bytes": 64000
+  },
+  "kinomescan/Screen20154_HMSL10049_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20154_HMSL10049_kinomescan.xls",
+    "sha256": "ed56272e750cc6dd0b1e381598b4b432f2e51ad9a6975ab9e0ed975f7b4843b5",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20155_HMSL10051_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20155_HMSL10051_kinomescan.xls",
+    "sha256": "0315a75a5345c469f075623a32ad429586095189080e031e6ef1e44b48b98403",
+    "bytes": 64000
+  },
+  "kinomescan/Screen20156_HMSL10056_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20156_HMSL10056_kinomescan.xls",
+    "sha256": "9ef1469393a6bcebdbcefc785f9d26d70256fa43a80f44c07cda98ee9925e7c2",
+    "bytes": 64000
+  },
+  "kinomescan/Screen20157_HMSL10066_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20157_HMSL10066_kinomescan.xls",
+    "sha256": "6b9bdcc86dd0d40248c9979206bc2fbcc01103b3f14eeaa1603b2074a8289b55",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20158_HMSL10067_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20158_HMSL10067_kinomescan.xls",
+    "sha256": "9d9a5f8218d28f44c1203b200c933a8a840f1ff00874f008785b251b9ab52469",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20159_HMSL10069_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20159_HMSL10069_kinomescan.xls",
+    "sha256": "2164895327c941e9c01f5ff9358314f79c5109459a9f19476350a54c9d0a6a33",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20160_HMSL10097_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20160_HMSL10097_kinomescan.xls",
+    "sha256": "0197856713b5603b8e2fc4be4009e47debd70ec449cc3d8e468c7c63e6b9c606",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20161_HMSL10098_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20161_HMSL10098_kinomescan.xls",
+    "sha256": "ec91ebafd24046a6184c60414b28cb1bee4d7eb6d22813595788b16c61cce07f",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20162_HMSL10099_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20162_HMSL10099_kinomescan.xls",
+    "sha256": "1c3bc5c0f8b0685ec89da23007115e86bcbfae0719db9af3b198b906bcc99bee",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20163_HMSL10114_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20163_HMSL10114_kinomescan.xls",
+    "sha256": "8940f50b27ce6f8f2a971a44d31325ae8b687fec05687c0d4aa7d440dbd8d21c",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20164_HMSL10120_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20164_HMSL10120_kinomescan.xls",
+    "sha256": "bf0ab65f4b94a4a5d8c0c77d1e67e8df38409cd53b9a664ffa80d94df27d0dfa",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20165_HMSL10123_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20165_HMSL10123_kinomescan.xls",
+    "sha256": "227b47959db263036748050e063dea2a2a0930617d72663d3bc43a7bf5eced32",
+    "bytes": 64000
+  },
+  "kinomescan/Screen20166_HMSL10125_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20166_HMSL10125_kinomescan.xls",
+    "sha256": "ea7a7d0c909bda1088dca1a39fa6b299f01b06817c00e8ac94dc559d59caa975",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20167_HMSL10126_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20167_HMSL10126_kinomescan.xls",
+    "sha256": "27bb17c73ca543f1d02cf309f130d3e6483336feb8526028817695c6a943f2bb",
+    "bytes": 64512
+  },
+  "kinomescan/Screen20168_HMSL10127_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20168_HMSL10127_kinomescan.xls",
+    "sha256": "c12761599771e4d9ff42a8135e5f6c733cc22a5e433b43767421d641ad92f77d",
+    "bytes": 68096
+  },
+  "kinomescan/Screen20169_HMSL10128_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20169_HMSL10128_kinomescan.xls",
+    "sha256": "25bed288c97f130d9c44b1a312d893db02bcdb67791fc9d25aa2f076d5809d7b",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20170_HMSL10130_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20170_HMSL10130_kinomescan.xls",
+    "sha256": "1a6ddba35e719118b5824436f1911453e4a665bb958fa57da8087835bf3b4cba",
+    "bytes": 64512
+  },
+  "kinomescan/Screen20171_HMSL10132_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20171_HMSL10132_kinomescan.xls",
+    "sha256": "ead7a7af2b7c483af85b2e002e357f0565f809fa510af32201e823e723f2a101",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20172_HMSL10133_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20172_HMSL10133_kinomescan.xls",
+    "sha256": "c438a2aefdad186a5782d8510c7dc71427476a1793da7c955cc65d8064202781",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20173_HMSL10138_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20173_HMSL10138_kinomescan.xls",
+    "sha256": "c0960c2151793566717eae031401621567a538581f7c7d421b2bc8be25f0f5b6",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20174_HMSL10141_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20174_HMSL10141_kinomescan.xls",
+    "sha256": "b4cd1f67e03419ef47e99880fbcaff27b7518bae0c68fdcf54b8b22e64245010",
+    "bytes": 70144
+  },
+  "kinomescan/Screen20175_HMSL10151_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20175_HMSL10151_kinomescan.xls",
+    "sha256": "8718bb9abbb7daf07c2d37f50fed5ae5d6429e16afbdcafbb3c9d040ab5e356f",
+    "bytes": 69120
+  },
+  "kinomescan/Screen20176_HMSL10157_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20176_HMSL10157_kinomescan.xls",
+    "sha256": "387efa25c870d4a59ce5241f5272a5079b96dc5a10ccc5ac94bd1d43672ff32d",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20177_HMSL10167_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20177_HMSL10167_kinomescan.xls",
+    "sha256": "98b92e1bbbee1302dbb5922aa95a1fac9c049c9aa4db378f4b7c25d578f4b295",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20178_HMSL10168_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20178_HMSL10168_kinomescan.xls",
+    "sha256": "ed1a603440e4876878c38005a919c0176d55be5f450144a3aa54f838c4c32558",
+    "bytes": 64000
+  },
+  "kinomescan/Screen20179_HMSL10175_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20179_HMSL10175_kinomescan.xls",
+    "sha256": "8ec4d61c83080c21e05209640f4f1e6d7003debedf64223cf478b74575c864d5",
+    "bytes": 69632
+  },
+  "kinomescan/Screen20180_HMSL10177_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20180_HMSL10177_kinomescan.xls",
+    "sha256": "9898416b51e518e3dcd33e0a91ac654833acd221b4a669fa0f184cd84b444b78",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20181_HMSL10181_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20181_HMSL10181_kinomescan.xls",
+    "sha256": "718c6bffde96ab37afb22eb90189702fe8669fc0d1064e194f11506587bc0d5f",
+    "bytes": 64000
+  },
+  "kinomescan/Screen20182_HMSL10182_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20182_HMSL10182_kinomescan.xls",
+    "sha256": "c33ab3dffdcf05565d4b46fdf3ade0f1c677786302332bcb3fb331bec6d8f234",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20183_HMSL10187_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20183_HMSL10187_kinomescan.xls",
+    "sha256": "57ec8f876b68513b973c5b5e6b52b79ea2d0de0dc607c26f5a7742944474eab9",
+    "bytes": 65536
+  },
+  "kinomescan/Screen20184_HMSL10189_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20184_HMSL10189_kinomescan.xls",
+    "sha256": "2c6e2bdbb860277a6b0aa9e4f2656241a0c3ac7333379555354ce43b2bfee82f",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20185_HMSL10192_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20185_HMSL10192_kinomescan.xls",
+    "sha256": "73732971a336a5083ef4e42debae607534b32e64422972273651ea106e54db6c",
+    "bytes": 69632
+  },
+  "kinomescan/Screen20186_HMSL10198_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20186_HMSL10198_kinomescan.xls",
+    "sha256": "59c769662a9cb57e56c5caa612dfb3c549e64c9533daad7f626480c3b74941a1",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20187_HMSL10220_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20187_HMSL10220_kinomescan.xls",
+    "sha256": "c70dcdcc3f213a8c7f80bc1bdb0a4e279843a91f449d9bc68256e0d91687351c",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20188_HMSL10226_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20188_HMSL10226_kinomescan.xls",
+    "sha256": "229d73440aaefe8fae5348fee7ed8497bcb6e77e5b58a0469b1e9eb07a68e869",
+    "bytes": 64512
+  },
+  "kinomescan/Screen20189_HMSL10230_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20189_HMSL10230_kinomescan.xls",
+    "sha256": "d74aea5f14bd04c69ce8b491025d440961269d302b329cf31b4af583db06efa3",
+    "bytes": 71168
+  },
+  "kinomescan/Screen20190_HMSL10255_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20190_HMSL10255_kinomescan.xls",
+    "sha256": "a57e358bace72584c2ad765ed47e97bb87ffa0f200b7dc1650136e4060b5fbf4",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20191_HMSL10004_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20191_HMSL10004_kinomescan.xls",
+    "sha256": "1e67dfaaba785988197b0c7f532adb6b5aec5610967e090738f755beffb1d4cf",
+    "bytes": 64512
+  },
+  "kinomescan/Screen20192_HMSL10008_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20192_HMSL10008_kinomescan.xls",
+    "sha256": "991f9e26418c592d282ce4f29bdbdfc296c239acdfb9e6afcef8e0113dda293b",
+    "bytes": 67072
+  },
+  "kinomescan/Screen20193_HMSL10011_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20193_HMSL10011_kinomescan.xls",
+    "sha256": "e0e5206cb25adb226a55084a778b43e408cfbfc2aef5de1f4d402aed4d4ebf5a",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20194_HMSL10013_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20194_HMSL10013_kinomescan.xls",
+    "sha256": "afc0fd7207941e07e9d05206e6429f434e2ffd138b7e448a0d51e01a42a019b3",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20195_HMSL10018_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20195_HMSL10018_kinomescan.xls",
+    "sha256": "74e4fc4a944e4136b617f907ec23901c6c38c38f206fc83a670cda4a3a47c2b5",
+    "bytes": 66048
+  },
+  "kinomescan/Screen20196_HMSL10020_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20196_HMSL10020_kinomescan.xls",
+    "sha256": "76f7f2c6dc510fd4d084f95dfc70f0e8cbcbbdf8f0ef348a6fd362d4ac7ecbd6",
+    "bytes": 67584
+  },
+  "kinomescan/Screen20197_HMSL10021_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20197_HMSL10021_kinomescan.xls",
+    "sha256": "f1c433e89d948525bd59bfdef2b5b993f9e0bc52ddf3bce299995bbac8a9f7f3",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20198_HMSL10023_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20198_HMSL10023_kinomescan.xls",
+    "sha256": "106536028234515ba4e6b8e8966ea88776fde257d8e0dce56f64c5f5009221db",
+    "bytes": 65024
+  },
+  "kinomescan/Screen20199_HMSL10024_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20199_HMSL10024_kinomescan.xls",
+    "sha256": "7ef032bd0f80a0e4b38b4c9163f629db933ec0cbb293bb6a49e8ec4b14b9d684",
+    "bytes": 70144
+  },
+  "kinomescan/Screen20200_HMSL10027_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20200_HMSL10027_kinomescan.xls",
+    "sha256": "4136ab790bb64e64983a30aaa7e53b800be44458b12a5a2658af1cd823851736",
+    "bytes": 62976
+  },
+  "kinomescan/Screen20201_HMSL10206_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20201_HMSL10206_kinomescan.xls",
+    "sha256": "122ead9b22a3452de944164ec46013f6d7584c6d7587ff6dc1c6f65038e03911",
+    "bytes": 96256
+  },
+  "kinomescan/Screen20202_HMSL10104_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20202_HMSL10104_kinomescan.xls",
+    "sha256": "1014a9da581b742fb30c73e1bbb633b71a7d9b191192c4fcca862804143928d1",
+    "bytes": 81920
+  },
+  "kinomescan/Screen20203_HMSL10355_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20203_HMSL10355_kinomescan.xls",
+    "sha256": "8b624a5b442e3d6253856fc7bd5824b56278226d5e9ad1f6fcd22b8ddfb3c343",
+    "bytes": 87552
+  },
+  "kinomescan/Screen20211_HMSL10356_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+    "sha256": "62910d75e27c507233a48ada0f8ed79e360e07966ffdc9138d87271d4d8d1907",
+    "bytes": 126976
+  },
+  "kinomescan/Screen20212_HMSL10363_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20212_HMSL10363_kinomescan.xls",
+    "sha256": "fd75d059a60f91e88edd8b8b9a16a3d49606e5f49ef123783c80b54ac4b5579c",
+    "bytes": 79360
+  },
+  "kinomescan/Screen20220_HMSL10053_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20220_HMSL10053_kinomescan.xls",
+    "sha256": "3aa1b64f0041ee8029c72e6091dffb2f46ecdc26a56ee9635fe45f822ea104a0",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20221_HMSL10105_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20221_HMSL10105_kinomescan.xls",
+    "sha256": "f2f407ff39ee3c86a0b25901894c325842ab253fa4dca21f0897b10e0f1ea18e",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20222_HMSL10129_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20222_HMSL10129_kinomescan.xls",
+    "sha256": "02923f900700bf65b2ec366eae04ff1a09771c77ca5be1d58a556fcfb75f2af1",
+    "bytes": 80896
+  },
+  "kinomescan/Screen20223_HMSL10171_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20223_HMSL10171_kinomescan.xls",
+    "sha256": "8b8a35c6a6abfb34a3b625b1305abb904ba0ffeb963ed4acdeef91fbb8e79fd9",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20224_HMSL10183_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20224_HMSL10183_kinomescan.xls",
+    "sha256": "d20475a9aa6f8c91639cb7e5780ee0029288df8cde46420b4a724256ad9f7514",
+    "bytes": 80896
+  },
+  "kinomescan/Screen20225_HMSL10212_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20225_HMSL10212_kinomescan.xls",
+    "sha256": "f9221e44d4097fc434a02ffeb88557b3cc15cd8ddcda0ecfc0b7f81a40d65663",
+    "bytes": 68608
+  },
+  "kinomescan/Screen20226_HMSL10350_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20226_HMSL10350_kinomescan.xls",
+    "sha256": "dea087645c5fbf23f1e6b3278bfe842b39b631aa250e3d4b2d5b179779fd5f25",
+    "bytes": 80384
+  },
+  "kinomescan/Screen20227_HMSL10354_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20227_HMSL10354_kinomescan.xls",
+    "sha256": "52d172a02a309855918089bb5cf87ab3e7f3fcd650bb188562836038c1627fd2",
+    "bytes": 80896
+  },
+  "kinomescan/Screen20228_HMSL10364_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20228_HMSL10364_kinomescan.xls",
+    "sha256": "2fdf0ce56b39237d1d02a98915282feeb5b7c51cf2b5dcb88b6903e45153436c",
+    "bytes": 79360
+  },
+  "kinomescan/Screen20261_HMSL10047_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+    "sha256": "d7ffb6bde8400997496638a6ef64c4d9e09d42d19c1610a3c2f76c00e4786421",
+    "bytes": 145408
+  },
+  "kinomescan/Screen20262_HMSL10147_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+    "sha256": "b650085689c15189d2dfbe0afa5f71abd3ecacfc57577061386ddcdde5a91e74",
+    "bytes": 145408
+  },
+  "kinomescan/Screen20263_HMSL10233_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+    "sha256": "e9b460b24dd2a915dc0ab626b28af7fe4a72fe8164b79a41acf379798b4bcb8b",
+    "bytes": 145408
+  },
+  "kinomescan/Screen20264_HMSL10445_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+    "sha256": "479384585731ed774ca651a4d5f40cd4194ad419fb59ae5e47b48d54c0e433a4",
+    "bytes": 145408
+  },
+  "kinomescan/Screen20326_HMSL10201_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20326_HMSL10201_kinomescan.xls",
+    "sha256": "31005b84d79b0dc89fa237829fd8009fc6a9bef670768b394b45d84c94a68124",
+    "bytes": 155648
+  },
+  "kinomescan/Screen20327_HMSL10423_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20327_HMSL10423_kinomescan.xls",
+    "sha256": "31c7d8a9fdf84add104a483255b5cc94fb5fb8f01b9ccc6d9976168bce8aa16f",
+    "bytes": 146944
+  },
+  "kinomescan/Screen20328_HMSL10345_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20328_HMSL10345_kinomescan.xls",
+    "sha256": "73456eb81eefba178e7a613b095a2776de70b37b9b5389c90000bacf2ea19d6c",
+    "bytes": 154624
+  },
+  "kinomescan/Screen20329_HMSL10394_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20329_HMSL10394_kinomescan.xls",
+    "sha256": "4188a9453a79bda06d8a740e3f8f55c1bd596a86f89ade3b15c15a4126c75158",
+    "bytes": 160768
+  },
+  "kinomescan/Screen20330_HMSL10395_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20330_HMSL10395_kinomescan.xls",
+    "sha256": "76012f2c04245600ead499f311b119521dda02abd8a23df039aef315a4ce76d5",
+    "bytes": 263680
+  },
+  "kinomescan/Screen20331_HMSL10419_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20331_HMSL10419_kinomescan.xls",
+    "sha256": "0289c6cf710a9f85b5f3c39d6a352a1a821ea624d32c5a6358b1261a1ba89a30",
+    "bytes": 134656
+  },
+  "kinomescan/Screen20332_HMSL10427_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20332_HMSL10427_kinomescan.xls",
+    "sha256": "d99740f0963c0570443e4c6c7e75ac6e4036b05b9c11625e906f82b21cb7b2f9",
+    "bytes": 245248
+  },
+  "kinomescan/Screen20333_HMSL10442_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20333_HMSL10442_kinomescan.xls",
+    "sha256": "0bdd307c5dbaccc074e02889a6605033759c95db40a01006c5577af92eb59edb",
+    "bytes": 158208
+  },
+  "kinomescan/Screen20334_HMSL10429_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20334_HMSL10429_kinomescan.xls",
+    "sha256": "425a854f5e5580a42738150ed6109f9760f65c28bdc47a08cf05b19d86928bc3",
+    "bytes": 245760
+  },
+  "kinomescan/Screen20335_HMSL10477_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+    "sha256": "c0481626df4b0ab7307d1e29f13b2242a1d81290befb825455c63050f4eda815",
+    "bytes": 154112
+  },
+  "kinomescan/Screen20336_HMSL10432_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20336_HMSL10432_kinomescan.xls",
+    "sha256": "bcaabdbda4c20b16adc26776f60f5ca36f51aca41be6a5190ba6b5424b0ccee9",
+    "bytes": 134656
+  },
+  "kinomescan/Screen20337_HMSL10522_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20337_HMSL10522_kinomescan.xls",
+    "sha256": "e085f40a008d474675f12a11236095970375ca7be845b8321e4f473233596709",
+    "bytes": 154112
+  },
+  "kinomescan/Screen20338_HMSL10390_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20338_HMSL10390_kinomescan.xls",
+    "sha256": "a152943c628e24e69bc9d11ef8caec41c63c1ae12cba8b6b9f39ad348798ef7b",
+    "bytes": 173056
+  },
+  "kinomescan/Screen20339_HMSL10071_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20339_HMSL10071_kinomescan.xls",
+    "sha256": "74ff1f67d487356a4533c35725ce552efb28c93761facc3d6f13c35a3a225a24",
+    "bytes": 173056
+  },
+  "kinomescan/Screen20340_HMSL10077_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20340_HMSL10077_kinomescan.xls",
+    "sha256": "d9b9a2f277a0b42e7ec5ab20498d2197f42fa29b68ac90df36dfc04e4167e150",
+    "bytes": 128000
+  },
+  "kinomescan/Screen20341_HMSL10240_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20341_HMSL10240_kinomescan.xls",
+    "sha256": "abc186b944e47e96ed2723d295473dccb5c072af9430b8dd430a338b2d7c9fb9",
+    "bytes": 112128
+  },
+  "kinomescan/Screen20342_HMSL10350_kinomescan.xls": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan/Screen20342_HMSL10350_kinomescan.xls",
+    "sha256": "3f8dd6a9d444089465a2e688b7aa70b04a12f86329e5b21671b2d22df17b4395",
+    "bytes": 126464
+  },
+  "kirhub.xlsx": {
+    "url": "https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41587-026-03090-8/MediaObjects/41587_2026_3090_MOESM4_ESM.xlsx",
+    "sha256": "d9eef358396b193834b0c4d48ccd8cadb43697a6458cdcb50415af5a7e4e0b03",
+    "bytes": 1306127
+  },
+  "mills.xlsx": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13015435.2/media-1.xlsx",
+    "sha256": "1ece36009ca7874b05bde1f2c9d01b7c74c5a4a980b497be665e72df1cfd9c02",
+    "bytes": 46924041
+  },
+  "molecules.sdf": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/small_molecules.sdf",
+    "sha256": "07d0f372f351425b90c0d264e4b68e05cb57d8ec75d6c5beba4d77d2a3b3a33e",
+    "bytes": 2285447
+  },
+  "proteins.xlsx": {
+    "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/proteins.xlsx",
+    "sha256": "8428c4ea21f618b6ec0ab0435ca07e4597ed42df6c8ea8a9c2f87d955b1c8c7c",
+    "bytes": 145910
+  }
+}
