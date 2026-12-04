@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "ambiguous_reagent_compounds": 0,
+    "chosen_residues": 34,
+    "distinct_anchor_ids": 9,
+    "passing_genes": 11,
+    "passing_residues": 34,
+    "residues_tied_at_maximum": 6,
+    "shared_id_site_pairs": 217,
+    "source_reagents": 43
+  },
+  "input_sha256": {
+    "evidence.csv": "0e440fe37e964b70b5b8e80b2a5c093a8fc5696b57a6bde426fce131f3c3f1ec",
+    "inputs.json": "58c76abfd096d2a8c2267bd1987f987a3a5e136b3d88b910c7a3c13f0571dcf7",
+    "matches.csv": "b317362075c12469d9d8f75c6533141f039c3feccca13ebdd1f64014b492447e",
+    "reagents.csv": "e0816241f425a8a4129bbfa94b4a1413de35950b125fb0d580aa1aeab9f6ef2a"
+  },
+  "passing_anchor_count_distribution": {
+    "5": 15,
+    "6": 9,
+    "8": 2,
+    "9": 8
+  },
+  "selection_status": {
+    "pass": 34
+  },
+  "source_disposition": {
+    "lower_source_rank": 8,
+    "selected": 34,
+    "wt_construct_outside_site": 1
+  }
+}

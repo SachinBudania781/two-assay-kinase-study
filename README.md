@@ -48,3 +48,23 @@ For KIRHub we require a single substitution, matching reagent backbone, compatib
 For the companion check we join by the Harvard compound ID, the 1 µM dose and the WT reagent. We retain explicit phosphorylation, domain and complex labels. Gene-name updates come from Mills S2 and the NCBI record for MLTK. We report unresolved domain names separately. We use the native workbook values at their deposited precision for scoring. [MLTK identity](https://www.ncbi.nlm.nih.gov/gene/51776)
 
 The [run summary](inventory/summary.json) records input totals, comparison counts, absolute differences, exclusions and parser hashes. The [Harvard file inventory](inventory/harvard-files.csv) lists the native endpoint and row count for each workbook. Row-level measurements and the scoring store stay in the local data directory.
+
+## Match reagents and choose one per residue
+
+After running the native parsers, use the same data directory for these three commands.
+
+```sh
+python -m kinase_study references ../kinase-data
+python -m kinase_study reagents ../kinase-data
+python -m kinase_study select ../kinase-data
+```
+
+**11. Match the reagents.** We use each Mills label and the native Harvard protein IDs for both members of each WT–variant pair. We look up the two constructs in the DiscoverX catalog, check their endpoints in the versioned human RefSeq sequences, and locate each complete WT-background segment uniquely in the canonical UniProt sequence. Both constructs must cover the altered residue. Across panels we match gene, canonical accession, WT residue, position, alternative residue, dose and recorded state. ABL1 requires phosphorylation on both sides. The local `reagents.csv` records the sequence accessions, bounds, dictionary rows and exclusions. The 23 reference files have pinned URLs and SHA-256 digests. [DiscoverX catalog revision](https://github.com/openkinome/kinoml/blob/8d5c4f8e7786aeca62a067fd19ddb874b96391da/kinoml/data/kinomescan/DiscoverX_489_Kinase_Assay_Construct_Information.csv) · [Sequence and catalog lock](kinase_study/references.lock.json)
+
+Of 43 variant reagents per panel, 42 matched uniquely. For KIT V559D, the catalog places the variant construct at residues 545–952 and its named WT at 571–952. We excluded this comparison because the WT omits residue 559. The catalog describes the named reagents. The archived measurements do not establish which physical lots were shared between panels. [Reagent counts](inventory/reagent-counts.json)
+
+The local `evidence.csv` links each pair to the original WT and variant cells. It records platform and release, plus the Harvard screen ID and deposited compound batch. Blank provenance fields mean that the native records did not identify a tracer, experimental run, stock, plate, well or protein batch for that measurement. The Harvard screen ID identifies a workbook.
+
+**12. Select the source reagent.** At each resolved residue we rank Mills reagents by the number of distinct compounds with one usable WT–variant pair. For equal widths we prefer nonphosphorylated or unspecified state over phosphorylated state, then sort by substitution and stable source label. Only the winning reagent goes forward. It must have one Harvard match in the same state and at least two distinct shared HMS compound IDs. The local `candidates.csv` records the ranking, `selection.csv` records each decision, and `anchors.csv` links each shared ID to its cells in both panels. These anchors are reserved for identity checks.
+
+All 34 selected residues across 11 genes passed this step with 5–9 shared IDs each. Six residues required a tie-break at the maximum width. Chemical overlap screening and the development/test split follow this selection. [Selection summary](inventory/selection-summary.json)
