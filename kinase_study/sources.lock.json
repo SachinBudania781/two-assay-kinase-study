@@ -5,6 +5,7 @@
     "bytes": 182066
   },
   "index.html": {
+    "snapshot": "inventory/harvard-index.html.txt",
     "url": "https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan.html",
     "sha256": "8019e0ef3418d089a153579c428513a0efb6159b0c4a7df1e6e0eb94e47c9f90",
     "bytes": 31173

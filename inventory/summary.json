@@ -26,7 +26,7 @@
   "parser_sha256": {
     "__init__.py": "35e0960bf5cc5e1ec712aa411aeffc52b4412c30eb78f391eb9e05c747414c24",
     "__main__.py": "3d56c38479054cda8b85f6db93437d86f23c1730bb2c73b83d4246e3d44b30e8",
-    "fetch.py": "2592edf65e3bda317d54145b62c0235adc06a35e6f3c737960cb0dc54ca42a6e",
+    "fetch.py": "b1889f4dc4ad14af329e98cef6b5714f443947d3b32ee518ed65979fb4b0ec68",
     "fixture.py": "b04bf21d09e62743fc7376156c318867dee6b2d93c8a0e669d1ec336a5248eb7",
     "harvard.py": "54410a54cd6cc7dfc7e6f3332794cc9fac73e3121afa4ac64ad301470b426ae7",
     "inventory.py": "24da20dd748c55e1e484e50068e80d3e8cff42b7ce655bcc831458cf80dd61cd",
@@ -35,7 +35,7 @@
     "storage.py": "bf77a6ec3d233df26473fd841614aedf778dcea79560fc1529489bd1b4857e16"
   },
   "python": "3.11.9",
-  "source_lock_sha256": "46ab97136f36170621817407a20c01ecd9618bab5e87bcd41f4071f5d2c4b95e",
+  "source_lock_sha256": "c9035ba1f6278fd439eb23aa757a8a114e7ce4822bf23207bc850c853112bfcc",
   "sources": {
     "harvard": {
       "at_dose": 13871,

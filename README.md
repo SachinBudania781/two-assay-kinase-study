@@ -24,7 +24,9 @@ python -m kinase_study kirhub ../kinase-data
 python -m kinase_study inventory ../kinase-data
 ```
 
-The fetch command checks the byte count and SHA-256 of every input against the [source lock](kinase_study/sources.lock.json). Each parser writes a new local directory. Its `CURRENT` file identifies the completed run. Under `masked/`, the binding screens contain wild-type (WT) values, matched source cells and exclusions. Mutant binding values are stored separately under `scoring/`. The KIRHub export records which cells have numeric measurements. The companion comparison reads only WT columns for matched reagents.
+The fetch command checks the byte count and SHA-256 of every input against the [source lock](kinase_study/sources.lock.json). Harvard's web server changes a script in its directory index on each request, so we include the exact index we used to select the 183 workbooks. Fetch retrieves the other 188 inputs from their pinned URLs.
+
+Each parser writes a new local directory. Its `CURRENT` file identifies the completed run. Under `masked/`, the binding screens contain wild-type (WT) values, matched source cells and exclusions. Mutant binding values are stored separately under `scoring/`. The KIRHub export records which cells have numeric measurements. The companion comparison reads only WT columns for matched reagents.
 
 The cohort, fit, acquisition, scoring and figure entry points can be exercised on the six-compound fixture. Run `python -m kinase_study STAGE --fixture` with `cohort`, `fit`, `acquire`, `score` or `figures`. The expected score is 14 of 15 pair credits before the two synthetic purchases and 15 afterward.
 

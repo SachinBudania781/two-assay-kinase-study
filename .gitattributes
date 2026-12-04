@@ -1,2 +1,3 @@
 *.py text eol=lf
 *.json text eol=lf
+inventory/harvard-index.html.txt -text -diff

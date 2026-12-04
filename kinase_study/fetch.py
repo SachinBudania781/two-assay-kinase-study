@@ -19,6 +19,21 @@ def download(root, item):
         if path.stat().st_size != pin["bytes"] or digest(path) != pin["sha256"]:
             raise ValueError(f"Existing file differs from source lock: {name}")
         return dict(file=name, action="verified_cache")
+    if "snapshot" in pin:
+        # The Harvard index has a changing server-injected footer. Ship the
+        # exact discovery response so its historical byte digest is reproducible.
+        snapshot = Path(__file__).resolve().parents[1] / pin["snapshot"]
+        if snapshot.stat().st_size != pin["bytes"] or digest(snapshot) != pin["sha256"]:
+            raise ValueError(f"Bundled source snapshot differs from lock: {name}")
+        with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as out:
+            temp = Path(out.name)
+            with snapshot.open("rb") as stream:
+                shutil.copyfileobj(stream, out)
+        try:
+            os.replace(temp, path)
+        finally:
+            temp.unlink(missing_ok=True)
+        return dict(file=name, action="bundled_snapshot")
     headers = {"User-Agent": "two-assay-kinase-study/0.1.0"}
     if pin["url"].startswith("https://api.github.com/"):
         headers["Accept"] = "application/vnd.github.raw+json"
@@ -52,4 +67,5 @@ def run(root):
     folder.mkdir(parents=True,exist_ok=True)
     save_json(folder / (uuid.uuid4().hex + ".json"), receipts)
     return dict(verified_files=len(receipts), downloaded=sum(r["action"]=="downloaded" for r in receipts),
+                from_snapshot=sum(r["action"]=="bundled_snapshot" for r in receipts),
                 bytes=sum(p["bytes"] for p in LOCK.values()))
