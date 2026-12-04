@@ -1,0 +1,26 @@
+{
+  "wild_type": {
+    "a": 60,
+    "b": 50,
+    "c": 40,
+    "d": 30,
+    "e": 20,
+    "f": 10
+  },
+  "development_offsets": [
+    -2,
+    2
+  ],
+  "scoring_truth": {
+    "a": 45,
+    "b": 55,
+    "c": 40,
+    "d": 30,
+    "e": 20,
+    "f": 10
+  },
+  "expected": {
+    "prior": 14,
+    "updated": 15
+  }
+}
