@@ -1,0 +1,38 @@
+{
+  "batch": {
+    "one_per_gene": {
+      "diagonal_development_observed_difference_per_bundle": 0.0,
+      "diagonal_expected_difference_per_bundle": 0.0,
+      "one_per_gene": true,
+      "status": "rehearsed"
+    },
+    "unrestricted": {
+      "diagonal_development_observed_difference_per_bundle": 0.0,
+      "diagonal_expected_difference_per_bundle": 0.0,
+      "one_per_gene": false,
+      "status": "rehearsed"
+    }
+  },
+  "common_hidden_mean_observed_gated_minus_b": 0.0,
+  "counts": {
+    "batch_crosses": 8,
+    "development_sites": 23
+  },
+  "details_sha256": "a1ba72896931f6127ae5cc10de355432f350182c55bb4e37f2509bf74b9232ae",
+  "mixed_gate_mean_observed_difference": {
+    "common_hidden": 0.0,
+    "six_target": 0.0
+  },
+  "mixed_pairs": {
+    "common_hidden": 74517,
+    "six_target": 88953
+  },
+  "mixed_selected": {
+    "common_hidden": 0,
+    "six_target": 0
+  },
+  "model_sha256": "80b2ec43734b609021f519ccaabefb8be3b5143b133158420036e201b4870c38",
+  "scope": "development rehearsal; pooled site-specific held-out fits",
+  "test_actions_generated": 0,
+  "test_responses_decoded": 0
+}

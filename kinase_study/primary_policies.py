@@ -85,11 +85,14 @@ def rank_credit(prediction, actual):
 
 
 def replay_action(model, rows, targets, action, response):
-    # The updater receives only this action's readings. The grader reads target truth afterward.
-    values = [response.get(observation_key(rows[i])) for i in action.cells]
-    means, _ = condition(model, targets, action.cells, values)
+    means, _ = update_action(model, rows, targets, action, response)
     actual = [response.get(observation_key(rows[i])) for i in targets]
     return rank_credit(means, actual)
+
+
+def update_action(model, rows, targets, action, response):
+    values = [response.get(observation_key(rows[i])) for i in action.cells]
+    return condition(model, targets, action.cells, values)
 
 
 def ranking(values, rows, targets):
