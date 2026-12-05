@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "development_sites": 23,
+    "pairs_scored": 288528,
+    "screen_searches": 46
+  },
+  "inputs": "held-out-gene mean and residual scale, development-selected rho and eta",
+  "integration_failures": 0,
+  "model_sha256": "80b2ec43734b609021f519ccaabefb8be3b5143b133158420036e201b4870c38",
+  "outputs_sha256": {
+    "utilities.csv": "44bb28c1d8e5a4a558c717b918c4f93186bf1f3540a52b9c5139c2bc488d06c7",
+    "winners.csv": "02a49cc9fe6606d3edb02bbfcff5be0fbd0d6f2ca9fa218ccf6db55f64fa8c21"
+  },
+  "pairs_by_panel": {
+    "A": 281346,
+    "B": 7182
+  },
+  "psd_roundoff_tolerance": 1e-11,
+  "test_actions_generated": 0,
+  "tie_tolerance": 1e-08
+}
