@@ -1,3 +1,7 @@
 *.py text eol=lf
 *.json text eol=lf
 inventory/harvard-index.html.txt -text -diff
+# Preserve the exact CSV bytes recorded by the cohort verification report.
+inventory/chemical-exclusions.csv -text whitespace=cr-at-eol
+inventory/ordered-ids.csv -text whitespace=cr-at-eol
+inventory/site-coverage.csv -text whitespace=cr-at-eol

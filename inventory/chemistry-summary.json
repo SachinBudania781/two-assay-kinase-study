@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "catalog_a_ids": 192,
+    "measured_a_conflicts": 1,
+    "measured_a_ids": 172,
+    "measured_b_conflicts": 0,
+    "measured_b_drawings_with_partial_stereo": 5,
+    "measured_b_ids": 35
+  },
+  "decisions": {
+    "A/catalog_target/not_target_panel": 5367,
+    "A/measured_target/not_target_panel": 5367,
+    "A/purchase/eligible": 5333,
+    "A/purchase/supplied_key_conflict": 34,
+    "B/catalog_target/eligible": 510,
+    "B/catalog_target/source_overlap": 317,
+    "B/measured_target/eligible": 610,
+    "B/measured_target/source_overlap": 217,
+    "B/purchase/eligible": 827
+  },
+  "inchi": "1.07.3",
+  "input_sha256": {
+    "a_pairs": "0664c0544f9c86018a5800b64c0309984fefbda2038b591e2c1c94de6134cd31",
+    "b_pairs": "f9f3b705d55430bb581084caf593ebb0bdc071810b7d83bc15fe64bc8fb871f2",
+    "evidence": "0e440fe37e964b70b5b8e80b2a5c093a8fc5696b57a6bde426fce131f3c3f1ec",
+    "selected": "4d841ef1bdab58ed746a2ed3e570cd8b2c959dad1c32b6c674621514df4c6603"
+  },
+  "rdkit": "2025.09.6"
+}

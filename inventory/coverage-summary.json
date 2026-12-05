@@ -1,0 +1,243 @@
+{
+  "catalog_sensitivity": {
+    "changed_sets_by_partition": {
+      "development": 21,
+      "test": 1
+    },
+    "changed_six_drug_sets": 22,
+    "gained_sites": [],
+    "lost_sites": []
+  },
+  "coverage": {
+    "catalog": {
+      "coverage_mode": "eligible_for_kinase_held_out_fitting",
+      "development": {
+        "a_menu_sizes": {
+          "156": 2,
+          "157": 21
+        },
+        "b_menu_sizes": {
+          "14": 2,
+          "21": 11,
+          "22": 2,
+          "31": 1,
+          "33": 6,
+          "35": 1
+        },
+        "candidates": 23,
+        "distinct_six_drug_sets": 12,
+        "distinct_targets": 20,
+        "distinct_wt_profiles": 12,
+        "exact_measured_scaffold_targets": 0,
+        "exact_purchasable_scaffold_targets": 0,
+        "exclusions": {},
+        "genes": [
+          "ABL1",
+          "ALK",
+          "BRAF",
+          "EGFR",
+          "FGFR3",
+          "FLT3",
+          "KIT",
+          "LRRK2",
+          "MET",
+          "RET"
+        ],
+        "mean_nearest_measured": 0.3155445492301222,
+        "mean_nearest_purchasable": 0.3155445492301222,
+        "repeated_sets": 5,
+        "repeated_wt_profiles": 5,
+        "sites": 23,
+        "sites_in_repeated_sets": 16,
+        "sites_in_repeated_wt_profiles": 16,
+        "sites_with_wt_span_at_least_20": 23,
+        "target_counts": {
+          "7": 2,
+          "13": 13,
+          "20": 1,
+          "21": 6,
+          "23": 1
+        },
+        "tied_sixth_boundary": 6,
+        "wt_hundred_targets": 7,
+        "wt_zero_targets": 2
+      },
+      "development_only_genes": [
+        "ABL1",
+        "ALK",
+        "BRAF",
+        "EGFR",
+        "FGFR3",
+        "LRRK2",
+        "MET",
+        "RET"
+      ],
+      "primary_policy_budget": 22,
+      "shared_genes": [
+        "FLT3",
+        "KIT"
+      ],
+      "test": {
+        "a_menu_sizes": {
+          "154": 1,
+          "157": 10
+        },
+        "b_menu_sizes": {
+          "21": 2,
+          "22": 7,
+          "31": 1,
+          "33": 1
+        },
+        "candidates": 11,
+        "distinct_six_drug_sets": 5,
+        "distinct_targets": 15,
+        "distinct_wt_profiles": 5,
+        "exact_measured_scaffold_targets": 0,
+        "exact_purchasable_scaffold_targets": 0,
+        "exclusions": {},
+        "genes": [
+          "FLT3",
+          "KIT",
+          "PIK3CA"
+        ],
+        "mean_nearest_measured": 0.29685576282280746,
+        "mean_nearest_purchasable": 0.29685576282280746,
+        "repeated_sets": 1,
+        "repeated_wt_profiles": 1,
+        "sites": 11,
+        "sites_in_repeated_sets": 7,
+        "sites_in_repeated_wt_profiles": 7,
+        "sites_with_wt_span_at_least_20": 11,
+        "target_counts": {
+          "13": 9,
+          "20": 1,
+          "21": 1
+        },
+        "tied_sixth_boundary": 0,
+        "wt_hundred_targets": 0,
+        "wt_zero_targets": 14
+      }
+    },
+    "measured": {
+      "coverage_mode": "eligible_for_kinase_held_out_fitting",
+      "development": {
+        "a_menu_sizes": {
+          "156": 2,
+          "157": 21
+        },
+        "b_menu_sizes": {
+          "14": 2,
+          "21": 11,
+          "22": 2,
+          "31": 1,
+          "33": 6,
+          "35": 1
+        },
+        "candidates": 23,
+        "distinct_six_drug_sets": 12,
+        "distinct_targets": 22,
+        "distinct_wt_profiles": 12,
+        "exact_measured_scaffold_targets": 0,
+        "exact_purchasable_scaffold_targets": 0,
+        "exclusions": {},
+        "genes": [
+          "ABL1",
+          "ALK",
+          "BRAF",
+          "EGFR",
+          "FGFR3",
+          "FLT3",
+          "KIT",
+          "LRRK2",
+          "MET",
+          "RET"
+        ],
+        "mean_nearest_measured": 0.3410002447337518,
+        "mean_nearest_purchasable": 0.3410002447337518,
+        "repeated_sets": 5,
+        "repeated_wt_profiles": 5,
+        "sites": 23,
+        "sites_in_repeated_sets": 16,
+        "sites_in_repeated_wt_profiles": 16,
+        "sites_with_wt_span_at_least_20": 20,
+        "target_counts": {
+          "9": 2,
+          "16": 13,
+          "23": 1,
+          "24": 6,
+          "26": 1
+        },
+        "tied_sixth_boundary": 2,
+        "wt_hundred_targets": 2,
+        "wt_zero_targets": 9
+      },
+      "development_only_genes": [
+        "ABL1",
+        "ALK",
+        "BRAF",
+        "EGFR",
+        "FGFR3",
+        "LRRK2",
+        "MET",
+        "RET"
+      ],
+      "primary_policy_budget": 22,
+      "shared_genes": [
+        "FLT3",
+        "KIT"
+      ],
+      "test": {
+        "a_menu_sizes": {
+          "154": 1,
+          "157": 10
+        },
+        "b_menu_sizes": {
+          "21": 2,
+          "22": 7,
+          "31": 1,
+          "33": 1
+        },
+        "candidates": 11,
+        "distinct_six_drug_sets": 5,
+        "distinct_targets": 15,
+        "distinct_wt_profiles": 5,
+        "exact_measured_scaffold_targets": 0,
+        "exact_purchasable_scaffold_targets": 0,
+        "exclusions": {},
+        "genes": [
+          "FLT3",
+          "KIT",
+          "PIK3CA"
+        ],
+        "mean_nearest_measured": 0.2985283326771955,
+        "mean_nearest_purchasable": 0.2985283326771955,
+        "repeated_sets": 1,
+        "repeated_wt_profiles": 1,
+        "sites": 11,
+        "sites_in_repeated_sets": 7,
+        "sites_in_repeated_wt_profiles": 7,
+        "sites_with_wt_span_at_least_20": 11,
+        "target_counts": {
+          "16": 9,
+          "23": 1,
+          "24": 1
+        },
+        "tied_sixth_boundary": 0,
+        "wt_hundred_targets": 0,
+        "wt_zero_targets": 14
+      }
+    }
+  },
+  "frozen_sha256": {
+    "manifest.csv": "e0d2d9ca0c02433b3b4025b4f7c7996cfc4d75ff405f330cc3f2431b4029da28",
+    "shortlists.csv": "df0faa6d2ec2b7f98a81ccdd465905cb702a619102a5071edf5513c6ae0d2d4a",
+    "sites.csv": "f63b0485474ae1384ad7d83ad4b58852953c3930c47cecab9f6a39dafc126f97"
+  },
+  "inputs": {
+    "identities.csv": "590c7e55e0f5250cc38b17e37157466f79e5d566b017169fd016329c70d773a7",
+    "menu.csv": "2ca609cc1b53e94897d8a15332b4c952b20a558cd60599dfc7684ebb02e1e67a",
+    "reagents.csv": "e0816241f425a8a4129bbfa94b4a1413de35950b125fb0d580aa1aeab9f6ef2a",
+    "reference.csv": "fb0236060444507c972ea7c56c967f126e2c64546ac2c810cef3d5e024bcca9c",
+    "selection.csv": "4d841ef1bdab58ed746a2ed3e570cd8b2c959dad1c32b6c674621514df4c6603"
+  }
+}

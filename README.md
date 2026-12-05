@@ -65,6 +65,27 @@ Of 43 variant reagents per panel, 42 matched uniquely. For KIT V559D, the catalo
 
 The local `evidence.csv` links each pair to the original WT and variant cells. It records platform and release, plus the Harvard screen ID and deposited compound batch. Blank provenance fields mean that the native records did not identify a tracer, experimental run, stock, plate, well or protein batch for that measurement. The Harvard screen ID identifies a workbook.
 
-**12. Select the source reagent.** At each resolved residue we rank Mills reagents by the number of distinct compounds with one usable WT–variant pair. For equal widths we prefer nonphosphorylated or unspecified state over phosphorylated state, then sort by substitution and stable source label. Only the winning reagent goes forward. It must have one Harvard match in the same state and at least two distinct shared HMS compound IDs. The local `candidates.csv` records the ranking, `selection.csv` records each decision, and `anchors.csv` links each shared ID to its cells in both panels. These anchors are reserved for identity checks.
+**12. Select the source reagent.** At each resolved residue we rank Mills reagents by the number of distinct compounds with one usable WT–variant pair. For equal widths we prefer nonphosphorylated or unspecified state over phosphorylated state, then sort by substitution and stable source label. Only the winning reagent goes forward. It must have one Harvard match in the same state and at least two distinct shared HMS compound IDs. The local `candidates.csv` records the ranking, `selection.csv` records each decision, and `anchors.csv` links each shared ID to its cells in both panels.
 
-All 34 selected residues across 11 genes passed this step with 5–9 shared IDs each. Six residues required a tie-break at the maximum width. Chemical overlap screening and the development/test split follow this selection. [Selection summary](inventory/selection-summary.json)
+All 34 selected residues across 11 genes passed this step with 5–9 shared IDs each. Six residues required a tie-break at the maximum width. [Selection summary](inventory/selection-summary.json)
+
+## Freeze and verify the cohort
+
+Run the following commands after reagent selection. Install the pinned chemistry dependencies if using an environment from an earlier step.
+
+```sh
+python -m pip install -r requirements.lock
+python -m kinase_study chemistry ../kinase-data
+python -m kinase_study shortlists ../kinase-data
+python -m kinase_study verify ../kinase-data
+```
+
+**13. Resolve chemical overlap.** We used RDKit 2025.09.6 and InChI 1.07.3 to recompute Standard InChIKeys and the first 14 characters of each fragment-parent key. The measured Mills library contains every OKL compound with an unflagged numeric 1 µM reading anywhere in S3. That gives 172 compounds, including compounds with WT measurements only. The sensitivity analysis uses all 192 S1 entries. One measured compound, HMSL11246, has conflicting supplied and computed keys. We quarantined its purchases and blocked both identities during target selection. For five measured Harvard compounds the deposited drawing omits stereochemistry specified consistently by the SMILES, InChI and supplied key. We accepted these records after checking the drawing for chemical compatibility. [Chemistry summary](inventory/chemistry-summary.json) · [Row-level exclusions](inventory/chemical-exclusions.csv) · [RDKit fragment-parent documentation](https://www.rdkit.org/docs/source/rdkit.Chem.MolStandardize.rdMolStandardize.html)
+
+A compound with a valid native WT–variant pair and identity can be purchased as a probe in its screen. Target selection additionally requires a B-only parent. Each menu keeps one representative per parent, ordered by native B WT percent control within the target panel, then full Standard InChIKey and HMS ID. A shared anchor can be an eligible probe and is excluded from the six targets.
+
+**14. Freeze the six targets.** All 34 sites passed the chemical and purchase minimums. The KIRHub reference assigned 23 sites across 10 genes to development. The other 11 sites fall in FLT3, KIT and PIK3CA and form the test set. Each test policy has a budget of 22 readings. The 11 test sites use five distinct six-drug sets. Seven sites share one set and its WT profile. All test shortlists span at least 20 percentage points of WT percent control. At the sixth-place boundary there were two development ties and zero test ties. Expanding the exclusion list to the full Mills catalog changed 21 development sets and one test set. All 34 sites still qualified. [Ordered compound IDs](inventory/ordered-ids.csv) · [Site coverage and menu sizes](inventory/site-coverage.csv) · [Coverage, similarity and scaffold summary](inventory/coverage-summary.json)
+
+For the chemistry sensitivity we use radius-2, 2,048-bit Morgan fingerprints on fragment parents, Tanimoto similarity, and exact nonempty Bemis–Murcko scaffolds. The summary reports nearest-neighbour similarity and scaffold matches against both the valid measured A library and each site's purchasable A menu. WT saturation counts refer to exact native values of 0 and 100. WT profiles group the same six parents with the same six WT values.
+
+**15. Verify independently.** A masking pass extracts native cells, retaining WT values for the documented WT reagents and only presence flags for variant responses. A second parser starts from this projection, the fixed reagent identity crosswalk, the compound structures and the redacted KIRHub tables. It reconstructs native pairings, KIRHub membership, source selection, eligible probes, overlap decisions and both ordered shortlists. Any disagreement fails verification. The published hashes identify the complete local WT manifest and the public result tables. [Verification report](inventory/verification-summary.json)

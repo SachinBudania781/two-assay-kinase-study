@@ -1,0 +1,352 @@
+site,panel,compound,salt,source,variant_cell,purchase,measured_target,catalog_target,measured_matches,catalog_matches
+ABL1:E255K,A,HMSL11246,,mills.xlsx,Table S3!L150407,supplied_key_conflict,not_target_panel,not_target_panel,,
+ABL1:E255K,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H3,eligible,eligible,source_overlap,,HMSL10189
+ABL1:E255K,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H3,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ABL1:E255K,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H3,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ABL1:E255K,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H3,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ABL1:E255K,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H3,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ABL1:E255K,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H5,eligible,eligible,source_overlap,,HMSL10395
+ABL1:E255K,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H3,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ABL1:E255K,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H5,eligible,eligible,source_overlap,,HMSL10071
+ABL1:F317I,A,HMSL11246,,mills.xlsx,Table S3!L150415,supplied_key_conflict,not_target_panel,not_target_panel,,
+ABL1:F317I,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H5,eligible,eligible,source_overlap,,HMSL10189
+ABL1:F317I,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H5,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ABL1:F317I,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H5,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ABL1:F317I,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H5,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ABL1:F317I,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H5,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ABL1:F317I,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H9,eligible,eligible,source_overlap,,HMSL10395
+ABL1:F317I,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H5,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ABL1:F317I,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H9,eligible,eligible,source_overlap,,HMSL10071
+ABL1:H396P,A,HMSL11246,,mills.xlsx,Table S3!L150431,supplied_key_conflict,not_target_panel,not_target_panel,,
+ABL1:H396P,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H9,eligible,eligible,source_overlap,,HMSL10189
+ABL1:H396P,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H9,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ABL1:H396P,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H9,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ABL1:H396P,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H9,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ABL1:H396P,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H9,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ABL1:H396P,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H17,eligible,eligible,source_overlap,,HMSL10395
+ABL1:H396P,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H9,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ABL1:H396P,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H17,eligible,eligible,source_overlap,,HMSL10071
+ABL1:M351T,A,HMSL11246,,mills.xlsx,Table S3!L150435,supplied_key_conflict,not_target_panel,not_target_panel,,
+ABL1:M351T,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H10,eligible,eligible,source_overlap,,HMSL10189
+ABL1:M351T,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H10,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ABL1:M351T,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H10,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ABL1:M351T,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H10,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ABL1:M351T,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H10,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ABL1:M351T,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H19,eligible,eligible,source_overlap,,HMSL10395
+ABL1:M351T,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H10,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ABL1:M351T,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H19,eligible,eligible,source_overlap,,HMSL10071
+ABL1:Q252H,A,HMSL11246,,mills.xlsx,Table S3!L150443,supplied_key_conflict,not_target_panel,not_target_panel,,
+ABL1:Q252H,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H12,eligible,eligible,source_overlap,,HMSL10189
+ABL1:Q252H,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H12,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ABL1:Q252H,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H12,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ABL1:Q252H,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H12,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ABL1:Q252H,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H12,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ABL1:Q252H,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H23,eligible,eligible,source_overlap,,HMSL10395
+ABL1:Q252H,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H12,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ABL1:Q252H,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H23,eligible,eligible,source_overlap,,HMSL10071
+ABL1:T315I,A,HMSL11246,,mills.xlsx,Table S3!L150451,supplied_key_conflict,not_target_panel,not_target_panel,,
+ABL1:T315I,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H14,eligible,eligible,source_overlap,,HMSL10189
+ABL1:T315I,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H14,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ABL1:T315I,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H14,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ABL1:T315I,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H14,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ABL1:T315I,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H14,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ABL1:T315I,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H27,eligible,eligible,source_overlap,,HMSL10395
+ABL1:T315I,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H14,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ABL1:T315I,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H27,eligible,eligible,source_overlap,,HMSL10071
+ABL1:Y253F,A,HMSL11246,,mills.xlsx,Table S3!L150455,supplied_key_conflict,not_target_panel,not_target_panel,,
+ABL1:Y253F,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H15,eligible,eligible,source_overlap,,HMSL10189
+ABL1:Y253F,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H15,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ABL1:Y253F,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H15,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ABL1:Y253F,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H15,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ABL1:Y253F,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H15,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ABL1:Y253F,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H29,eligible,eligible,source_overlap,,HMSL10395
+ABL1:Y253F,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H15,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ABL1:Y253F,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H29,eligible,eligible,source_overlap,,HMSL10071
+ALK:C1156Y,A,HMSL11246,,mills.xlsx,Table S3!L150515,supplied_key_conflict,not_target_panel,not_target_panel,,
+ALK:C1156Y,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H30,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ALK:C1156Y,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H30,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ALK:C1156Y,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H30,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ALK:C1156Y,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H30,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ALK:C1156Y,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H59,eligible,eligible,source_overlap,,HMSL10395
+ALK:C1156Y,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H30,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ALK:C1156Y,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H59,eligible,eligible,source_overlap,,HMSL10071
+ALK:L1196M,A,HMSL11246,,mills.xlsx,Table S3!L150519,supplied_key_conflict,not_target_panel,not_target_panel,,
+ALK:L1196M,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H31,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+ALK:L1196M,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H31,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+ALK:L1196M,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H31,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+ALK:L1196M,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H31,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+ALK:L1196M,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H61,eligible,eligible,source_overlap,,HMSL10395
+ALK:L1196M,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H31,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+ALK:L1196M,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H61,eligible,eligible,source_overlap,,HMSL10071
+BRAF:V600E,A,HMSL11246,,mills.xlsx,Table S3!L150591,supplied_key_conflict,not_target_panel,not_target_panel,,
+BRAF:V600E,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H41,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+BRAF:V600E,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H39,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+BRAF:V600E,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H39,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+BRAF:V600E,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H47,eligible,eligible,source_overlap,,HMSL10189
+BRAF:V600E,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H36,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+BRAF:V600E,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H49,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+BRAF:V600E,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H49,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+BRAF:V600E,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H48,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+BRAF:V600E,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H48,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+BRAF:V600E,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H95,eligible,eligible,source_overlap,,HMSL10395
+BRAF:V600E,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H46,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+BRAF:V600E,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H97,eligible,eligible,source_overlap,,HMSL10071
+EGFR:G719C,A,HMSL11246,,mills.xlsx,Table S3!L150883,supplied_key_conflict,not_target_panel,not_target_panel,,
+EGFR:G719C,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H104,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+EGFR:G719C,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H96,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+EGFR:G719C,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H96,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+EGFR:G719C,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H116,eligible,eligible,source_overlap,,HMSL10189
+EGFR:G719C,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H91,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+EGFR:G719C,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H120,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+EGFR:G719C,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H120,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+EGFR:G719C,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H117,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+EGFR:G719C,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H117,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+EGFR:G719C,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H233,eligible,eligible,source_overlap,,HMSL10395
+EGFR:G719C,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H113,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+EGFR:G719C,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H243,eligible,eligible,source_overlap,,HMSL10071
+EGFR:L858R,A,HMSL11246,,mills.xlsx,Table S3!L150903,supplied_key_conflict,not_target_panel,not_target_panel,,
+EGFR:L858R,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H109,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+EGFR:L858R,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H101,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+EGFR:L858R,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H101,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+EGFR:L858R,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H121,eligible,eligible,source_overlap,,HMSL10189
+EGFR:L858R,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H96,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+EGFR:L858R,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H125,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+EGFR:L858R,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H125,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+EGFR:L858R,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H122,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+EGFR:L858R,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H122,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+EGFR:L858R,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H243,eligible,eligible,source_overlap,,HMSL10395
+EGFR:L858R,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H118,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+EGFR:L858R,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H253,eligible,eligible,source_overlap,,HMSL10071
+EGFR:L861Q,A,HMSL11246,,mills.xlsx,Table S3!L150911,supplied_key_conflict,not_target_panel,not_target_panel,,
+EGFR:L861Q,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H111,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+EGFR:L861Q,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H102,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+EGFR:L861Q,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H102,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+EGFR:L861Q,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H123,eligible,eligible,source_overlap,,HMSL10189
+EGFR:L861Q,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H97,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+EGFR:L861Q,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H127,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+EGFR:L861Q,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H127,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+EGFR:L861Q,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H124,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+EGFR:L861Q,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H124,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+EGFR:L861Q,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H247,eligible,eligible,source_overlap,,HMSL10395
+EGFR:L861Q,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H120,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+EGFR:L861Q,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H257,eligible,eligible,source_overlap,,HMSL10071
+EGFR:T790M,A,HMSL11246,,mills.xlsx,Table S3!L150919,supplied_key_conflict,not_target_panel,not_target_panel,,
+EGFR:T790M,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H125,eligible,eligible,source_overlap,,HMSL10189
+EGFR:T790M,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H129,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+EGFR:T790M,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H129,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+EGFR:T790M,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H126,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+EGFR:T790M,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H126,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+EGFR:T790M,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H251,eligible,eligible,source_overlap,,HMSL10395
+EGFR:T790M,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H122,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+EGFR:T790M,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H261,eligible,eligible,source_overlap,,HMSL10071
+FGFR3:G697C,A,HMSL11246,,mills.xlsx,Table S3!L151043,supplied_key_conflict,not_target_panel,not_target_panel,,
+FGFR3:G697C,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H142,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+FGFR3:G697C,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H129,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+FGFR3:G697C,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H129,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+FGFR3:G697C,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H156,eligible,eligible,source_overlap,,HMSL10189
+FGFR3:G697C,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H124,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+FGFR3:G697C,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H160,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+FGFR3:G697C,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H160,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+FGFR3:G697C,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H156,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+FGFR3:G697C,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H156,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+FGFR3:G697C,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H311,eligible,eligible,source_overlap,,HMSL10395
+FGFR3:G697C,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H152,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+FGFR3:G697C,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H323,eligible,eligible,source_overlap,,HMSL10071
+FLT3:D835H,A,HMSL11246,,mills.xlsx,Table S3!L151063,supplied_key_conflict,not_target_panel,not_target_panel,,
+FLT3:D835H,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H147,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+FLT3:D835H,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H134,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+FLT3:D835H,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H134,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+FLT3:D835H,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H161,eligible,eligible,source_overlap,,HMSL10189
+FLT3:D835H,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H129,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+FLT3:D835H,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H165,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+FLT3:D835H,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H165,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+FLT3:D835H,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H160,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+FLT3:D835H,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H160,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+FLT3:D835H,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H319,eligible,eligible,source_overlap,,HMSL10395
+FLT3:D835H,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H156,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+FLT3:D835H,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H333,eligible,eligible,source_overlap,,HMSL10071
+FLT3:K663Q,A,HMSL11246,,mills.xlsx,Table S3!L151087,supplied_key_conflict,not_target_panel,not_target_panel,,
+FLT3:K663Q,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H150,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+FLT3:K663Q,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H137,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+FLT3:K663Q,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H137,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+FLT3:K663Q,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H164,eligible,eligible,source_overlap,,HMSL10189
+FLT3:K663Q,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H168,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+FLT3:K663Q,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H168,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+FLT3:K663Q,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H166,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+FLT3:K663Q,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H166,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+FLT3:K663Q,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H331,eligible,eligible,source_overlap,,HMSL10395
+FLT3:K663Q,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H159,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+FLT3:K663Q,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H345,eligible,eligible,source_overlap,,HMSL10071
+FLT3:N841I,A,HMSL11246,,mills.xlsx,Table S3!L151091,supplied_key_conflict,not_target_panel,not_target_panel,,
+FLT3:N841I,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H151,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+FLT3:N841I,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H138,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+FLT3:N841I,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H138,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+FLT3:N841I,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H165,eligible,eligible,source_overlap,,HMSL10189
+FLT3:N841I,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H132,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+FLT3:N841I,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H169,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+FLT3:N841I,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H169,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+FLT3:N841I,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H167,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+FLT3:N841I,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H167,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+FLT3:N841I,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H333,eligible,eligible,source_overlap,,HMSL10395
+FLT3:N841I,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H160,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+FLT3:N841I,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H347,eligible,eligible,source_overlap,,HMSL10071
+FLT3:R834Q,A,HMSL11246,,mills.xlsx,Table S3!L151095,supplied_key_conflict,not_target_panel,not_target_panel,,
+FLT3:R834Q,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H166,eligible,eligible,source_overlap,,HMSL10189
+FLT3:R834Q,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H170,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+FLT3:R834Q,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H170,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+FLT3:R834Q,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H168,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+FLT3:R834Q,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H168,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+FLT3:R834Q,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H335,eligible,eligible,source_overlap,,HMSL10395
+FLT3:R834Q,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H161,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+FLT3:R834Q,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H349,eligible,eligible,source_overlap,,HMSL10071
+KIT:A829P,A,HMSL11246,,mills.xlsx,Table S3!L151247,supplied_key_conflict,not_target_panel,not_target_panel,,
+KIT:A829P,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H203,eligible,eligible,source_overlap,,HMSL10189
+KIT:A829P,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H209,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+KIT:A829P,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H209,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+KIT:A829P,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H212,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+KIT:A829P,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H212,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+KIT:A829P,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H423,eligible,eligible,source_overlap,,HMSL10395
+KIT:A829P,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H204,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+KIT:A829P,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H431,eligible,eligible,source_overlap,,HMSL10071
+KIT:D816H,A,HMSL11246,,mills.xlsx,Table S3!L151251,supplied_key_conflict,not_target_panel,not_target_panel,,
+KIT:D816H,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H204,eligible,eligible,source_overlap,,HMSL10189
+KIT:D816H,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H210,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+KIT:D816H,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H210,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+KIT:D816H,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H213,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+KIT:D816H,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H213,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+KIT:D816H,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H425,eligible,eligible,source_overlap,,HMSL10395
+KIT:D816H,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H205,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+KIT:D816H,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H433,eligible,eligible,source_overlap,,HMSL10071
+KIT:L576P,A,HMSL11246,,mills.xlsx,Table S3!L151259,supplied_key_conflict,not_target_panel,not_target_panel,,
+KIT:L576P,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H188,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+KIT:L576P,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H206,eligible,eligible,source_overlap,,HMSL10189
+KIT:L576P,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H212,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+KIT:L576P,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H212,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+KIT:L576P,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H215,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+KIT:L576P,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H215,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+KIT:L576P,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H429,eligible,eligible,source_overlap,,HMSL10395
+KIT:L576P,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H207,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+KIT:L576P,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H437,eligible,eligible,source_overlap,,HMSL10071
+LRRK2:G2019S,A,HMSL11246,,mills.xlsx,Table S3!L151307,supplied_key_conflict,not_target_panel,not_target_panel,,
+LRRK2:G2019S,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H218,eligible,eligible,source_overlap,,HMSL10189
+LRRK2:G2019S,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H225,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+LRRK2:G2019S,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H225,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+LRRK2:G2019S,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H237,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+LRRK2:G2019S,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H237,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+LRRK2:G2019S,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H473,eligible,eligible,source_overlap,,HMSL10395
+LRRK2:G2019S,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H229,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+LRRK2:G2019S,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H463,eligible,eligible,source_overlap,,HMSL10071
+MET:M1250T,A,HMSL11246,,mills.xlsx,Table S3!L151427,supplied_key_conflict,not_target_panel,not_target_panel,,
+MET:M1250T,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H227,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+MET:M1250T,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H248,eligible,eligible,source_overlap,,HMSL10189
+MET:M1250T,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H255,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+MET:M1250T,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H255,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+MET:M1250T,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H266,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+MET:M1250T,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H266,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+MET:M1250T,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H531,eligible,eligible,source_overlap,,HMSL10395
+MET:M1250T,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H258,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+MET:M1250T,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H523,eligible,eligible,source_overlap,,HMSL10071
+MET:Y1235D,A,HMSL11246,,mills.xlsx,Table S3!L151431,supplied_key_conflict,not_target_panel,not_target_panel,,
+MET:Y1235D,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H228,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+MET:Y1235D,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H249,eligible,eligible,source_overlap,,HMSL10189
+MET:Y1235D,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H256,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+MET:Y1235D,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H256,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+MET:Y1235D,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H267,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+MET:Y1235D,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H267,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+MET:Y1235D,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H533,eligible,eligible,source_overlap,,HMSL10395
+MET:Y1235D,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H259,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+MET:Y1235D,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H525,eligible,eligible,source_overlap,,HMSL10071
+PIK3CA:C420R,A,HMSL11246,,mills.xlsx,Table S3!L151671,supplied_key_conflict,not_target_panel,not_target_panel,,
+PIK3CA:C420R,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H283,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+PIK3CA:C420R,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H311,eligible,eligible,source_overlap,,HMSL10189
+PIK3CA:C420R,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H320,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+PIK3CA:C420R,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H320,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+PIK3CA:C420R,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H340,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+PIK3CA:C420R,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H340,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+PIK3CA:C420R,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H679,eligible,eligible,source_overlap,,HMSL10395
+PIK3CA:C420R,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H331,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+PIK3CA:C420R,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H653,eligible,eligible,source_overlap,,HMSL10071
+PIK3CA:E542K,A,HMSL11246,,mills.xlsx,Table S3!L151675,supplied_key_conflict,not_target_panel,not_target_panel,,
+PIK3CA:E542K,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H284,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+PIK3CA:E542K,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H312,eligible,eligible,source_overlap,,HMSL10189
+PIK3CA:E542K,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H321,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+PIK3CA:E542K,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H321,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+PIK3CA:E542K,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H341,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+PIK3CA:E542K,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H341,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+PIK3CA:E542K,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H681,eligible,eligible,source_overlap,,HMSL10395
+PIK3CA:E542K,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H332,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+PIK3CA:E542K,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H655,eligible,eligible,source_overlap,,HMSL10071
+PIK3CA:E545A,A,HMSL11246,,mills.xlsx,Table S3!L151679,supplied_key_conflict,not_target_panel,not_target_panel,,
+PIK3CA:E545A,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H285,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+PIK3CA:E545A,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H313,eligible,eligible,source_overlap,,HMSL10189
+PIK3CA:E545A,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H322,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+PIK3CA:E545A,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H322,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+PIK3CA:E545A,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H342,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+PIK3CA:E545A,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H342,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+PIK3CA:E545A,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H683,eligible,eligible,source_overlap,,HMSL10395
+PIK3CA:E545A,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H333,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+PIK3CA:E545A,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H657,eligible,eligible,source_overlap,,HMSL10071
+PIK3CA:H1047L,A,HMSL11246,,mills.xlsx,Table S3!L151687,supplied_key_conflict,not_target_panel,not_target_panel,,
+PIK3CA:H1047L,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H287,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+PIK3CA:H1047L,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H315,eligible,eligible,source_overlap,,HMSL10189
+PIK3CA:H1047L,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H324,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+PIK3CA:H1047L,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H324,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+PIK3CA:H1047L,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H344,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+PIK3CA:H1047L,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H344,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+PIK3CA:H1047L,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H687,eligible,eligible,source_overlap,,HMSL10395
+PIK3CA:H1047L,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H335,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+PIK3CA:H1047L,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H661,eligible,eligible,source_overlap,,HMSL10071
+PIK3CA:I800L,A,HMSL11246,,mills.xlsx,Table S3!L151695,supplied_key_conflict,not_target_panel,not_target_panel,,
+PIK3CA:I800L,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H317,eligible,eligible,source_overlap,,HMSL10189
+PIK3CA:I800L,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H326,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+PIK3CA:I800L,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H326,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+PIK3CA:I800L,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H346,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+PIK3CA:I800L,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H346,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+PIK3CA:I800L,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H691,eligible,eligible,source_overlap,,HMSL10395
+PIK3CA:I800L,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H337,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+PIK3CA:I800L,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H665,eligible,eligible,source_overlap,,HMSL10071
+PIK3CA:M1043I,A,HMSL11246,,mills.xlsx,Table S3!L151699,supplied_key_conflict,not_target_panel,not_target_panel,,
+PIK3CA:M1043I,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H289,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+PIK3CA:M1043I,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H318,eligible,eligible,source_overlap,,HMSL10189
+PIK3CA:M1043I,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H327,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+PIK3CA:M1043I,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H327,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+PIK3CA:M1043I,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H347,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+PIK3CA:M1043I,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H347,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+PIK3CA:M1043I,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H693,eligible,eligible,source_overlap,,HMSL10395
+PIK3CA:M1043I,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H338,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+PIK3CA:M1043I,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H667,eligible,eligible,source_overlap,,HMSL10071
+PIK3CA:Q546K,A,HMSL11246,,mills.xlsx,Table S3!L151703,supplied_key_conflict,not_target_panel,not_target_panel,,
+PIK3CA:Q546K,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H290,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+PIK3CA:Q546K,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H319,eligible,eligible,source_overlap,,HMSL10189
+PIK3CA:Q546K,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H328,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+PIK3CA:Q546K,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H328,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+PIK3CA:Q546K,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H348,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+PIK3CA:Q546K,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H348,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+PIK3CA:Q546K,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H695,eligible,eligible,source_overlap,,HMSL10395
+PIK3CA:Q546K,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H339,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+PIK3CA:Q546K,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H669,eligible,eligible,source_overlap,,HMSL10071
+RET:M918T,A,HMSL11246,,mills.xlsx,Table S3!L151859,supplied_key_conflict,not_target_panel,not_target_panel,,
+RET:M918T,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H325,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+RET:M918T,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H281,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+RET:M918T,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H281,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+RET:M918T,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H358,eligible,eligible,source_overlap,,HMSL10189
+RET:M918T,B,HMSL10120,102,kinomescan/Screen20118_HMSL10102_kinomescan.xls,Data!H261,eligible,source_overlap,source_overlap,HMSL10120,HMSL10120
+RET:M918T,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H367,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+RET:M918T,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H367,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+RET:M918T,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H375,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+RET:M918T,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H375,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+RET:M918T,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H749,eligible,eligible,source_overlap,,HMSL10395
+RET:M918T,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H366,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+RET:M918T,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H749,eligible,eligible,source_overlap,,HMSL10071
+RET:V804L,A,HMSL11246,,mills.xlsx,Table S3!L151863,supplied_key_conflict,not_target_panel,not_target_panel,,
+RET:V804L,B,HMSL10232,101,kinomescan/Screen20096_HMSL10232_kinomescan.xls,Data!H326,eligible,source_overlap,source_overlap,HMSL10232,HMSL10232
+RET:V804L,B,HMSL10024,101,kinomescan/Screen20109_HMSL10024_kinomescan.xls,Data!H282,eligible,source_overlap,source_overlap,HMSL10024,HMSL10024
+RET:V804L,B,HMSL10040,101,kinomescan/Screen20110_HMSL10040_kinomescan.xls,Data!H282,eligible,source_overlap,source_overlap,HMSL10040,HMSL10040
+RET:V804L,B,HMSL10189,101,kinomescan/Screen20116_HMSL10189_kinomescan.xls,Data!H359,eligible,eligible,source_overlap,,HMSL10189
+RET:V804L,B,HMSL10129,101,kinomescan/Screen20222_HMSL10129_kinomescan.xls,Data!H368,eligible,source_overlap,source_overlap,HMSL10129,HMSL10129
+RET:V804L,B,HMSL10183,101,kinomescan/Screen20224_HMSL10183_kinomescan.xls,Data!H368,eligible,source_overlap,source_overlap,HMSL10183,HMSL10183
+RET:V804L,B,HMSL10201,101,kinomescan/Screen20326_HMSL10201_kinomescan.xls,Data!H376,eligible,source_overlap,source_overlap,HMSL10201,HMSL10201
+RET:V804L,B,HMSL10394,101,kinomescan/Screen20329_HMSL10394_kinomescan.xls,Data!H376,eligible,source_overlap,source_overlap,HMSL10394,HMSL10394
+RET:V804L,B,HMSL10395,101,kinomescan/Screen20330_HMSL10395_kinomescan.xls,Data!H751,eligible,eligible,source_overlap,,HMSL10395
+RET:V804L,B,HMSL10442,101,kinomescan/Screen20333_HMSL10442_kinomescan.xls,Data!H367,eligible,source_overlap,source_overlap,HMSL10442,HMSL10442
+RET:V804L,B,HMSL10071,101,kinomescan/Screen20339_HMSL10071_kinomescan.xls,Data!H751,eligible,eligible,source_overlap,,HMSL10071

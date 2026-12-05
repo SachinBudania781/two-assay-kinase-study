@@ -1,0 +1,36 @@
+{
+  "agreement": "pass",
+  "audit_code_sha256": {
+    "kinase_study.native_mask": "942a7d8907830dcec115465516109d51257743aa357080d1adf52e146a830e64",
+    "kinase_study.verification_parser": "968621cdf3294b148daea17bf0ef76c219005e169a6720393fc1d17fc9bb6120"
+  },
+  "counts": {
+    "chemical_records": 831,
+    "kirhub_reference_positions": 164,
+    "native_pair_cells": 7858,
+    "site_compound_decisions": 6194,
+    "site_scenarios": 68,
+    "verified_manifest_rows": 12388,
+    "verified_ranked_targets": 408
+  },
+  "frozen_sha256": {
+    "manifest.csv": "e0d2d9ca0c02433b3b4025b4f7c7996cfc4d75ff405f330cc3f2431b4029da28",
+    "shortlists.csv": "df0faa6d2ec2b7f98a81ccdd465905cb702a619102a5071edf5513c6ae0d2d4a",
+    "sites.csv": "f63b0485474ae1384ad7d83ad4b58852953c3930c47cecab9f6a39dafc126f97"
+  },
+  "masked_input_sha256": {
+    "a.csv": "118b01453265d5525670ed440cebae327a3da52fe9659fdb5974f37dae179035",
+    "b.csv": "d66ffe6ba45b4e8e17323b757b1c13b7045e090923c45a913ba5e93b6849e391",
+    "kir11.csv": "a25c9e4fdf09630d07df8ba2397ddc13262be6f7f619eaa838ad3ef83f7f1702",
+    "kir13.csv": "e50806b3f6e1e9cb0d69158c886492f9c69aed65a0d545909dae16b38ed51898",
+    "kir2.csv": "468f579cd280dd5a75da551c20b927443c971efe9c8204ee3d35b2bc299d8174",
+    "kir4.csv": "cb7b59f79352fb35bae5f19c470e93c61b56545c28b5c70fcdbfc2423cd55374",
+    "kir_drugs.csv": "e8a7184b46c7ece5d05e933ed7fe615896b3144a26dcef72f2d92ff540d00a15",
+    "s1.csv": "d50cecfd465c64227c431348a0b034bed5259b5286408d82cc3bd43f41096a26"
+  },
+  "public_csv_sha256": {
+    "chemical-exclusions.csv": "7f2f74ec1131b2e3978704118d1baf57582771dfba3d42569c4a8181f130cad9",
+    "ordered-ids.csv": "683c88888bb5dfb5c0f2106d9e86b9daf663ff6a57fc1737f1b11c1dedbf1e50",
+    "site-coverage.csv": "47179b5f6ca7a1bd65afabd4a5425628736b72fb66d5c036fbf529fbdb106de3"
+  }
+}
