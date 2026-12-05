@@ -81,7 +81,7 @@ def select_mixed_arm(a, b, mixed, primary_gaps, mixed_gaps):
     return next(act for act in passing if highest - act.utility <= TIE_CREDIT)
 
 
-def compare(case, targets, menus, responses):
+def selection(case, targets, menus):
     a, b, selected, gaps, reason, searches = primary(case.model, case.refits, targets, menus, case.ids)
     mixed, n, ties = mixed_search(case.model, targets, menus, case.ids)
     mixed_gaps = refit_gains(targets, case.refits, b, mixed)
@@ -93,6 +93,11 @@ def compare(case, targets, menus, responses):
         "gated_a_or_b": selected,
         "gated_with_mixed": extended,
     }
+    return controls, searches["B"].prior_credit, gaps, mixed_gaps, reason, n, ties
+
+
+def compare(case, targets, menus, responses):
+    controls, prior, gaps, mixed_gaps, reason, n, ties = selection(case, targets, menus)
     observed = {
         p: replay_action(case.model, case.rows, targets, action, responses) for p, action in controls.items()
     }
@@ -102,7 +107,7 @@ def compare(case, targets, menus, responses):
         menu_sizes={p: len(q) for p, q in menus.items()},
         mixed_pairs=n,
         mixed_utility_ties=ties,
-        prior_credit=searches["B"].prior_credit,
+        prior_credit=prior,
         same_screen_gate_reason=reason,
         refit_a_minus_b=gaps,
         refit_mixed_minus_b=mixed_gaps,
@@ -111,7 +116,7 @@ def compare(case, targets, menus, responses):
         development_observed_gated_minus_b=observed["gated_a_or_b"] - observed["optimized_b"],
         development_observed_mixed_arm_minus_b=observed["gated_with_mixed"] - observed["optimized_b"],
     )
-    return detail, dict(zip(POLICIES, (b, selected)))
+    return detail, {p: controls[p] for p in POLICIES}
 
 
 def canonical_site_key(case):

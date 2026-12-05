@@ -114,8 +114,8 @@ class DevelopmentSite:
     fit: dict
 
 
-def rehearsal(root, *, robustness=True):
-    """Fit the rehearsal gate without ever training on the site's held-out kinase."""
+def rehearsal_inputs(root, *, robustness=True):
+    """Prepare development fits separately from the outcome-blind site selector."""
     rows = model_rows(root)
     model, model_sha = load_model(root)
     responses = development_strengths(root, rows, exact=True)
@@ -126,14 +126,24 @@ def rehearsal(root, *, robustness=True):
         raise ValueError("Development kinase groups differ from the calibration")
     inner = (
         {
-            (g, h): fitted_parameters(fit_screens([r for r in dev if r["gene"] not in (g, h)], labels))
-            for g, h in combinations(genes, 2)
+            g: {} for g in genes
         }
         if robustness
         else {}
     )
+    if robustness:
+        for g, h in combinations(genes, 2):
+            fit = fitted_parameters(fit_screens([r for r in dev if r["gene"] not in (g, h)], labels))
+            inner[g][h] = inner[h][g] = fit
+    return {"rows": dev, "model": model, "refits": inner, "model_sha256": model_sha}, responses
+
+
+def rehearsal_cases(inputs):
+    model, inner = inputs["model"], inputs["refits"]
     grouped = defaultdict(list)
-    for r in dev:
+    for r in inputs["rows"]:
+        if r["partition"] != "development":
+            raise ValueError("Rehearsal requires development inputs")
         grouped[r["site"]].append(r)
     cases = {}
     for site, rr in sorted(grouped.items()):
@@ -146,11 +156,10 @@ def rehearsal(root, *, robustness=True):
         fitted = site_model(rr, fit, rho, eta, branches=branches)
         refits = (
             {
-                h: site_model(rr, inner[tuple(sorted((gene, h)))], rho, eta, branches=branches)
-                for h in genes
-                if h != gene
+                h: site_model(rr, fit, rho, eta, branches=branches)
+                for h, fit in sorted(inner[gene].items())
             }
-            if robustness
+            if inner
             else {}
         )
         menus = {p: [i for i, r in enumerate(rr) if r["panel"] == p] for p in ("A", "B")}
@@ -160,7 +169,13 @@ def rehearsal(root, *, robustness=True):
         cases[site] = DevelopmentSite(
             rr, targets, menus, [r["compound"] for r in rr], fitted, refits, branches, fit
         )
-    return cases, responses, model, model_sha
+    return cases
+
+
+def rehearsal(root, *, robustness=True):
+    """Fit the rehearsal gate without ever training on the site's held-out kinase."""
+    inputs, responses = rehearsal_inputs(root, robustness=robustness)
+    return rehearsal_cases(inputs), responses, inputs["model"], inputs["model_sha256"]
 
 
 def run(root):
