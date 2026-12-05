@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "development_responses": 4176,
+    "prediction_rows": 6160,
+    "test_responses_decoded": 0
+  },
+  "feature_sha256": "7bd3c8aa3dae32dde5778639bedecd6276902fe84d2bbc9360dc80d6dd7af171",
+  "model_sha256": "8e08b1a52c8718d4d824ee30b092007f2cadf7ab178646a1c73d9e002a44e5bb",
+  "predictions_sha256": "532738991344c6417f1dbc805c1910d3a4e440a944ccfb56e0cca3268bb08611",
+  "screen_metrics": {
+    "A": {
+      "development_rows": 3609,
+      "development_sites": 23,
+      "held_out_genes": 10,
+      "raw_residual_sd_normalized": 0.6517949966615438,
+      "residual_sd_normalized": 0.6517949966615438,
+      "ridge_rmse_native": 27.097098392419966,
+      "ridge_rmse_normalized": 0.6519160369261272,
+      "wt_rmse_native": 21.228230656541626,
+      "wt_rmse_normalized": 0.5992383610854632
+    },
+    "B": {
+      "development_rows": 567,
+      "development_sites": 23,
+      "held_out_genes": 10,
+      "raw_residual_sd_normalized": 0.6752945120694498,
+      "residual_sd_normalized": 0.6752945120694498,
+      "ridge_rmse_native": 23.01686245735891,
+      "ridge_rmse_normalized": 0.6759676338813694,
+      "wt_rmse_native": 22.80851396456685,
+      "wt_rmse_normalized": 0.6676573741114338
+    }
+  }
+}
