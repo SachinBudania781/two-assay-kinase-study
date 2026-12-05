@@ -1,0 +1,72 @@
+{
+  "branches": {
+    "catalog": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 15471568,
+      "sites": 11,
+      "wall_seconds": 1.8184
+    },
+    "chemistry": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 14893883,
+      "sites": 11,
+      "wall_seconds": 1.7369
+    },
+    "chemistry_rank": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 14893826,
+      "sites": 11,
+      "wall_seconds": 1.8
+    },
+    "contact": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 13550445,
+      "sites": 11,
+      "wall_seconds": 1.4216
+    },
+    "gene_disjoint": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 14886878,
+      "sites": 11,
+      "wall_seconds": 1.7036
+    },
+    "main": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 15483728,
+      "sites": 11,
+      "wall_seconds": 1.9794
+    },
+    "rank": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 14893940,
+      "sites": 11,
+      "wall_seconds": 1.8495
+    },
+    "scaffold_held_out": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 15471625,
+      "sites": 11,
+      "wall_seconds": 1.8139
+    },
+    "shuffle": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 15471682,
+      "sites": 11,
+      "wall_seconds": 1.8139
+    },
+    "wt": {
+      "evaluated_same_screen_pairs": 137271,
+      "peak_traced_bytes": 14894627,
+      "sites": 11,
+      "wall_seconds": 1.9453
+    }
+  },
+  "environment": {
+    "machine": "AMD64",
+    "python": "3.11.9",
+    "system": "Windows"
+  },
+  "memory_measure": "Peak bytes tracked by tracemalloc for the branch, excluding full process RSS.",
+  "timing": "One sequential masked replay per branch, including memory instrumentation.",
+  "workload": "Build the prior and its refits, search same-screen pairs and verify committed choices."
+}

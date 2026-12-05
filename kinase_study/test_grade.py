@@ -162,12 +162,19 @@ def run_worker(operation, data):
     return json.loads(proc.stdout)
 
 
-def grade(root, inputs, actions, freeze, published, output):
+def grade(root, inputs, actions, freeze, published, output, *, policies=None):
     masked, locked = load_commitment(inputs, actions)
     manifest = verify_freeze(freeze, published)
     fixed = load_gzip(freeze / "fixed.json.gz")
     plans = locked["policies"]
-    fixed_names = {p for p in plans if p.startswith(SCORED_PREFIXES) or p in SCORED_CONTROLS}
+    if policies is None:
+        fixed_names = {p for p in plans if p.startswith(SCORED_PREFIXES) or p in SCORED_CONTROLS}
+        uniform_names = ("uniform/A", "uniform/B")
+    else:
+        fixed_names = set(policies)
+        if not fixed_names or not fixed_names <= fixed.keys():
+            raise ValueError("Requested grading policies are outside the frozen fixed predictions")
+        uniform_names = ()
     ids = {
         tuple((r["panel"], r["source"], r["variant_cell"])): r["compound"]
         for spec in masked["sites"].values()
@@ -199,7 +206,7 @@ def grade(root, inputs, actions, freeze, published, output):
             raise ValueError(f"Changed predictions in {p}")
         jobs[p] = {s: item(pred, plans[p][s]["target_cells"]) for s, pred in fixed[p].items()}
     scores = run_worker("--fixed-worker", {"fixed": jobs})
-    for p in ("uniform/A", "uniform/B"):
+    for p in uniform_names:
         scores[p] = {}
         files = manifest["policies"][p]["prediction_files_by_site"]
         for s, name in files.items():

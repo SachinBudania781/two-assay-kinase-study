@@ -207,3 +207,39 @@ python -m kinase_study.test_reveal ../kinase-data masked-inputs.json.gz inventor
 python -m kinase_study.test_grade ../kinase-data masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze inventory/test-prediction-freeze.json ../test-grade.json.gz
 python -m kinase_study.test_report masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze inventory/test-prediction-freeze.json ../test-grade.json.gz ../test-summary.json
 ```
+
+## Contact, model, compound and cost sensitivities
+
+**36. Test the contact hypothesis.** All 44 common-hidden target slots lacked a direct-contact annotation. This left 66 target pairs with unknown contact status and zero eligible matches. The matching rule required discrepancies of at most 0.10 in both the frozen WT-rank gap and Tanimoto distance. A supported pair requires a directly contacting source probe, one directly contacting target and one target with observed non-contact. A discordant pair requires the same source evidence and two targets with observed non-contact. The registered three-kinase and three-scaffold coverage requirement was unmet, so the contact hypothesis is unresolved.
+
+**37. Compare the frozen model branches.** We ran each branch on the original B purchases and on its own optimized purchases. All seven branches kept the gated policy on B at all 11 sites. The shuffle changed four of the nine observed contact profiles and reproduced the full model's three sets of site rankings exactly. None of the 66 primary target slots had an observed contact profile. The contact-only branch retained the fitted prior and used the missing-profile covariance rule for these targets. The score differences therefore give no evidence for a direct-contact mechanism.
+
+| Prior and covariance branch | Original B purchases | Branch's optimized B purchases |
+| --- | ---: | ---: |
+| Full | 10.95 | 10.95 |
+| WT-only mean with WT-rank covariance | 12.50 | 12.23 |
+| Fitted mean with WT-rank covariance | 12.32 | 11.95 |
+| Chemistry | 10.77 | 10.32 |
+| Contact | 10.59 | 12.14 |
+| Chemistry plus WT rank | 11.23 | 10.50 |
+| Shuffled contact | 10.95 | 10.95 |
+
+Scores are average correct pair credits out of 15 per site. The summary includes Brier loss and calibration on the frozen predictions. Each of the ten timed same-screen searches, including the compound sensitivities and gene-disjoint fit, evaluated 137,271 pairs. The measured wall times were 1.42–1.98 seconds per branch, with 13.55–15.48 MB of peak traced allocations on the study machine. [Resource measurements](inventory/test-sensitivity-resources.json)
+
+**38. Check compounds and menus.** Expanding the exclusion from measured A compounds to the full OKL catalog replaced one KIT:L576P target. All 11 sites and five distinct menus remained. Mean nearest-source Tanimoto similarity was 0.299 under the measured exclusion and 0.297 under the catalog exclusion. Neither shortlist contained an exact source scaffold match. The scaffold-held-out replay used five fits, excluded the target scaffolds from development, and reproduced the primary B score of 10.95. The 20-point WT span threshold retained every site. With the catalog shortlist and reoptimized purchases, both policies scored 11.05 of 15 and their gain remained zero.
+
+**39. Replay purchase costs.** Both primary policies paid for the same B readings under all nine relative-price and setup combinations. The realized difference was zero in every scenario. Changing A's price cannot change the cost or the score for these frozen B-only actions, so there is no unique break-even A price. Setup is charged once for each screen and compound, and reuse never adds readings beyond the paid cells.
+
+| Setup charge per compound (B-cell units) | Sites funded | Readings paid for | Total cost | Mean credit out of 15 |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 11 | 22 | 22.0 | 10.95 |
+| 0.5 | 9 | 18 | 20.5 | 10.95 |
+| 1 | 8 | 16 | 21.0 | 11.05 |
+
+The budget is 22 B-cell units in every scenario. Means include all 11 scheduled sites, with the frozen prior used for unfunded sites. The fitted prior without purchased readings averaged 12.18 credits per site. [Sensitivity results and cost ledgers](inventory/test-sensitivities-summary.json)
+
+```sh
+python -m kinase_study.test_sensitivities grade masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze inventory/test-prediction-freeze.json ../kinase-data ../test-sensitivity-grades.json.gz
+python -m kinase_study.test_sensitivities summarize masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze inventory/test-prediction-freeze.json ../test-sensitivity-grades.json.gz inventory/coverage-summary.json ../test-sensitivities.json
+python -m kinase_study.profile_ablations masked-inputs.json.gz inventory/test-action-commitment.json.gz ../ablation-profile.json
+```
