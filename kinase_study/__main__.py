@@ -14,7 +14,7 @@ def main():
     for name in ("fetch", "mills", "harvard", "kirhub", "inventory", "references", "reagents", "select",
                  "chemistry", "shortlists", "verify", "features", "baseline", "covariance",
                  "calibrate", "audit_development", "probe_search", "verify_acquisition", "primary_policies",
-                 "controls", "secondary_policies", "purchase_pipeline"):
+                 "controls", "secondary_policies", "purchase_pipeline", "pipeline_audit"):
         p = commands.add_parser(name)
         p.add_argument("root", type=Path, help="Local data directory outside the checkout")
     args = parser.parse_args()

@@ -1,0 +1,25 @@
+{
+  "access_trace_sha256": "472a65af0e2318db2384b6032a220799a227e574b54b38d7a043e119b5e8e27b",
+  "changed_site_policy_predictions": 7,
+  "commitment_sha256": "e8b47c56d5c6aa5bfe44a0153b1def277b1c12393c7cd90207a7954aec696e52",
+  "denied_file_probes": [
+    "raw",
+    "vault"
+  ],
+  "development_cells": 4176,
+  "development_sites": 23,
+  "forbidden_requests_rejected_before_read": 1,
+  "hidden_policy_paths": 4,
+  "identical_b_fallback_sites": 23,
+  "mixed_missing_still_charged": true,
+  "policy_paths": 17,
+  "predictions_sha256": "c4ac2ac0af5dff5f8c5ce6b8197fe3a7b8d8af6c6e821c00a1d7263224f6b0d4",
+  "scope": "development rehearsal",
+  "scores_sha256": "e876807fc1229d097e0fafb185a3335bbddbbc1c900afba0354b21631eb57761",
+  "seed": 241227,
+  "six_read_batches": 8,
+  "status": "passed",
+  "test_actions_generated": 0,
+  "test_responses_decoded": 0,
+  "unbought_replacements_checked": 70576
+}

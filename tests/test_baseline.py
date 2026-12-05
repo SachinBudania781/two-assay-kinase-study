@@ -74,5 +74,7 @@ class BaselineTests(TestCase):
             path.write_bytes(body)
             self.assertEqual(read_approved(path, {("book", "Y")}), {("book", "Y"): 79})
             path.write_bytes(body + b"book,Y,21,79\n")
-            with self.assertRaisesRegex(ValueError, "Repeated"):
+            self.assertEqual(read_approved(path, {("book", "Y")}), {("book", "Y"): 79})
+            path.write_bytes(body + b"book,Y,22,78\n")
+            with self.assertRaisesRegex(ValueError, "Conflicting duplicate"):
                 read_approved(path, {("book", "Y")})

@@ -43,16 +43,17 @@ def read_approved(path, approved, *, exact=False):
             key = lookup.get(line[:end])
             if key is None:
                 continue
-            if key in result:
-                raise ValueError("Repeated development cell")
             native, strength = line[end + 1 :].strip().split(b",")
-            value = float(strength)
+            native = Decimal(native.decode("ascii"))
+            value = Decimal(strength.decode("ascii"))
             if not math.isfinite(value) or not math.isclose(value, 100 - float(native), abs_tol=1e-10):
                 raise ValueError("Invalid development response")
-            result[key] = Decimal(strength.decode("ascii")) if exact else value
+            if key in result and result[key] != (native, value):
+                raise ValueError("Conflicting duplicate development cell")
+            result[key] = native, value
     if result.keys() != approved:
         raise ValueError("Missing development response cells")
-    return result
+    return {key: value if exact else float(value) for key, (_, value) in result.items()}
 
 
 def development_strengths(root, observations, subset=None, *, exact=False):

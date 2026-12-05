@@ -211,6 +211,14 @@ def _no_file_access(event, _args):
 def run_worker(operation, payload):
     if operation == "select":
         return masked_selection(payload)
+    if operation == "isolation_check":
+        denied = []
+        for kind, path in payload.items():
+            try:
+                Path(path).open("rb").close()
+            except PermissionError:
+                denied.append(kind)
+        return denied
     function = {"predict": predict, "score": score}[operation]
     return {key: function(item) for key, item in payload.items()}
 
