@@ -1,6 +1,7 @@
 """Decode native response numbers only for eligible development cells."""
 
 import math
+from decimal import Decimal
 from .model_data import observation_key
 from .storage import current, read_rows
 
@@ -26,7 +27,7 @@ def approved_coordinates(root, observations):
     return allowed
 
 
-def read_approved(path, approved):
+def read_approved(path, approved, *, exact=False):
     # The two leading CSV fields are unquoted source file/cell identifiers in these pinned vaults.
     # Inspect that key before decoding any response fields. Skip the entire payload for all other keys.
     lookup = {f"{source},{cell}".encode(): (source, cell) for source, cell in approved}
@@ -48,13 +49,13 @@ def read_approved(path, approved):
             value = float(strength)
             if not math.isfinite(value) or not math.isclose(value, 100 - float(native), abs_tol=1e-10):
                 raise ValueError("Invalid development response")
-            result[key] = value
+            result[key] = Decimal(strength.decode("ascii")) if exact else value
     if result.keys() != approved:
         raise ValueError("Missing development response cells")
     return result
 
 
-def development_strengths(root, observations, subset=None):
+def development_strengths(root, observations, subset=None, *, exact=False):
     allowed = approved_coordinates(root, observations)
     result = {}
     if subset is not None:
@@ -64,7 +65,7 @@ def development_strengths(root, observations, subset=None):
     for panel, name in (("A", "mills"), ("B", "harvard")):
         keys = {(s, c) for p, s, c in allowed if p == panel}
         path = root / "scoring" / name / current(root, name).name / "responses.csv"
-        for (s, c), value in read_approved(path, keys).items():
+        for (s, c), value in read_approved(path, keys, exact=exact).items():
             r = allowed[panel, s, c]
             result[observation_key(r)] = value
     return result
