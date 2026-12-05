@@ -4,3 +4,4 @@ xlrd==2.0.2
 numpy==2.4.6
 pillow==13.0.0
 rdkit==2025.9.6
+gemmi==0.7.3

@@ -54,7 +54,7 @@ def table(path, fields):
 
 
 @contextmanager
-def stage(root, name):
+def stage(root, name, *, purpose="masked ingestion or inventory"):
     generation = uuid.uuid4().hex
     parent = root / "masked" / name
     masked = parent / generation
@@ -63,7 +63,7 @@ def stage(root, name):
         path.mkdir(parents=True)
     with (root / "access.jsonl").open("a", encoding="utf-8") as log:
         log.write(json.dumps(dict(utc=datetime.now(timezone.utc).isoformat(), stage=name,
-                                  purpose="masked ingestion or inventory", generation=generation)) + "\n")
+                                  purpose=purpose, generation=generation)) + "\n")
     counts = Counter()
     yield masked, vault, counts
     save_json(masked / "counts.json", counts)

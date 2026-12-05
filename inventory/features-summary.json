@@ -1,0 +1,56 @@
+{
+  "candidate_audit_sha256": "2fe97cadb33e08a70fac1d02fb56e6fd2d89e62f9160781d0bd17c474aea2759",
+  "candidate_dispositions": {
+    "altered_residue_unobserved": 24,
+    "annotated_sequence_difference": 63,
+    "chain_accession_unresolved": 12,
+    "deposited_mutant_construct": 219,
+    "nonlinear_sequence_alignment": 14,
+    "qualifies": 285,
+    "sequence_not_exact_wt": 10
+  },
+  "counts": {
+    "catalog_structure_entries": 1686,
+    "coordinate_files": 134,
+    "klifs_entries": 214,
+    "observations": 6160,
+    "site_ligand_profiles": 80,
+    "sites": 34
+  },
+  "features_sha256": "7bd3c8aa3dae32dde5778639bedecd6276902fe84d2bbc9360dc80d6dd7af171",
+  "genes_with_exact_complex": [
+    "ABL1",
+    "ALK",
+    "EGFR",
+    "KIT",
+    "MET",
+    "PIK3CA",
+    "RET"
+  ],
+  "partitions": {
+    "development": {
+      "direct_contact": 27,
+      "direct_unknown": 4105,
+      "exact_complex": 76,
+      "rows": 4176
+    },
+    "test": {
+      "direct_contact": 0,
+      "direct_unknown": 1975,
+      "exact_complex": 9,
+      "rows": 1984
+    }
+  },
+  "site_locations": {
+    "GK": 4,
+    "II": 1,
+    "III": 1,
+    "a.l": 1,
+    "g.l": 3,
+    "hinge": 1,
+    "outside": 20,
+    "unknown": 2,
+    "\u03b1C": 1
+  },
+  "snapshot_sha256": "99ec8fc4d0777d4d481949e5fdb4e18b9f03959cc83e2ebdcd9fc0edc7fbff7d"
+}
