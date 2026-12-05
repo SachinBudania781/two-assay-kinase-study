@@ -1,0 +1,89 @@
+{
+  "absolute_comparison_tolerance": 1e-10,
+  "boundaries": {
+    "deterministic_tie_credit": 0.5,
+    "direct_pair_credit": 1.0,
+    "singular_query_cases": 2,
+    "zero_correlation_max_A_gain": 0.0
+  },
+  "brute_force": {
+    "A": {
+      "max_quadrature_error": 3.552713678800501e-15,
+      "max_simulation_error_in_se": 1.2261522571002037,
+      "pairs": 6,
+      "winner": [
+        "A1",
+        "A3"
+      ]
+    },
+    "B": {
+      "max_quadrature_error": 3.552713678800501e-15,
+      "max_simulation_error_in_se": 1.3708059655862697,
+      "pairs": 21,
+      "winner": [
+        "B1",
+        "B3"
+      ]
+    }
+  },
+  "brute_force_draws": 120000,
+  "brute_force_seed": 241205,
+  "draws_per_case": 600000,
+  "generator": "PCG64",
+  "integration_failures": 0,
+  "maximum_absolute_quadrature_error": 1.1102230246251565e-16,
+  "quadrature_cases": 49,
+  "quadrature_requested_tolerance": 2e-12,
+  "seed": 241204,
+  "simulation_cases": [
+    {
+      "analytic": 0.7951672353008665,
+      "error_in_standard_errors": 0.10448125748808196,
+      "mean": 0.0,
+      "monte_carlo_se": 0.0005209677516218474,
+      "r": 0.8,
+      "simulated": 0.7952216666666667
+    },
+    {
+      "analytic": 0.9331927987633033,
+      "error_in_standard_errors": 0.7163264256260458,
+      "mean": -1.5,
+      "monte_carlo_se": 0.00032182893410445315,
+      "r": 0.25,
+      "simulated": 0.9334233333333334
+    },
+    {
+      "analytic": 0.7533394937292074,
+      "error_in_standard_errors": 0.5259786095924922,
+      "mean": 0.4,
+      "monte_carlo_se": 0.0005567280820937127,
+      "r": 0.65,
+      "simulated": 0.7530466666666666
+    },
+    {
+      "analytic": 0.9375111340666991,
+      "error_in_standard_errors": 0.23818288225301756,
+      "mean": -0.2,
+      "monte_carlo_se": 0.00031264799270191735,
+      "r": 0.98,
+      "simulated": 0.9374366666666667
+    },
+    {
+      "analytic": 0.5,
+      "error_in_standard_errors": 0.0,
+      "mean": 0.0,
+      "monte_carlo_se": 0.0,
+      "r": 0.0,
+      "simulated": 0.5
+    },
+    {
+      "analytic": 1.0,
+      "error_in_standard_errors": 0.0,
+      "mean": 0.5,
+      "monte_carlo_se": 0.0,
+      "r": 1.0,
+      "simulated": 1.0
+    }
+  ],
+  "simulation_limit_in_se": 6.0
+}
