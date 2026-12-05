@@ -98,6 +98,17 @@ def lexical_maximum(scores):
     return int(tied[0]), len(tied)
 
 
+def score_queries(means, cov, targets, queries):
+    """Score specified two-cell actions without searching for a replacement."""
+    ti, tj, variance, fractions = explained_fractions(cov, targets, queries)
+    differences = means[ti] - means[tj]
+    base = float(order_credit(differences, variance, 0.0).sum())
+    scores = order_credit(differences, variance, fractions).sum(axis=1)
+    if np.any(scores < base - PSD_TOL * len(ti)):
+        raise ArithmeticError("Search utility below the no-read prior")
+    return base, scores
+
+
 def search_screen(means, cov, ids, targets, menu):
     means = np.asarray(means, dtype=float)
     cov = np.asarray(cov, dtype=float)
@@ -122,28 +133,22 @@ def search_screen(means, cov, ids, targets, menu):
     ):
         raise ValueError("Expected distinct target cells and distinct eligible probe IDs")
     queries = np.array(list(combinations(menu, 2)), dtype=int)
-    ti, tj, variance, fractions = explained_fractions(cov, targets, queries)
-    differences = means[ti] - means[tj]
-    base = float(order_credit(differences, variance, 0.0).sum())
-    scores = order_credit(differences, variance, fractions).sum(axis=1)
-    if np.any(scores < base - PSD_TOL * len(ti)):
-        raise ArithmeticError("Search utility below the no-read prior")
+    base, scores = score_queries(means, cov, targets, queries)
     winner, tie_count = lexical_maximum(scores)
     return ScreenSearch(queries, scores, winner, tie_count, base)
 
 
-def site_model(rows, fit, rho, eta):
+def site_model(rows, fit, rho, eta, *, branches=None):
     means = np.empty(len(rows))
     for p in ("A", "B"):
         idx = [i for i, r in enumerate(rows) if r["panel"] == p]
         rr = [rows[i] for i in idx]
         delta = predict(rr, fit["means"][p])
         means[idx] = [r["wt"] + r["scale"] * d for r, d in zip(rr, delta)]
-    return prior(rows, means, fit["residual_sd"], rho, eta)
+    return prior(rows, means, fit["residual_sd"], rho, eta, branches=branches)
 
 
-def run(root):
-    rows = model_rows(root)
+def load_model(root):
     calibration = json.loads((INVENTORY / "calibration-summary.json").read_text())
     model_bytes = gzip.decompress((INVENTORY / "calibrated-model.json.gz").read_bytes())
     model_sha = sha256(model_bytes).hexdigest()
@@ -152,7 +157,12 @@ def run(root):
         or digest(current(root, "features") / "features.csv") != calibration["features_sha256"]
     ):
         raise ValueError("Model or features differ from the published calibration")
-    model = json.loads(model_bytes)
+    return json.loads(model_bytes), model_sha
+
+
+def run(root):
+    rows = model_rows(root)
+    model, model_sha = load_model(root)
     sites = defaultdict(list)
     for r in rows:
         if r["partition"] == "development":

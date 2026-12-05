@@ -13,7 +13,7 @@ def main():
         p.add_argument("--fixture", action="store_true", required=True)
     for name in ("fetch", "mills", "harvard", "kirhub", "inventory", "references", "reagents", "select",
                  "chemistry", "shortlists", "verify", "features", "baseline", "covariance",
-                 "calibrate", "audit_development", "probe_search", "verify_acquisition"):
+                 "calibrate", "audit_development", "probe_search", "verify_acquisition", "primary_policies"):
         p = commands.add_parser(name)
         p.add_argument("root", type=Path, help="Local data directory outside the checkout")
     args = parser.parse_args()

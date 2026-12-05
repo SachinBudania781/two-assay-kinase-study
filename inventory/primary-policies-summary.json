@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "development_sites": 23,
+    "refit_differences": 207
+  },
+  "decisions_sha256": "c776edfd65355d71039887a69b12e5449a077a62f68a02838d6eac655f94196f",
+  "fit": "site kinase held out; gate refits also omit one additional kinase",
+  "gated_screen_counts": {
+    "A": 0,
+    "B": 23
+  },
+  "model_sha256": "80b2ec43734b609021f519ccaabefb8be3b5143b133158420036e201b4870c38",
+  "rho_eta": "frozen development-selected settings",
+  "scope": "development rehearsal",
+  "test_actions_generated": 0,
+  "test_responses_decoded": 0
+}
