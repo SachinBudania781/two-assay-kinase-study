@@ -1,0 +1,4800 @@
+{
+  "action_gzip_sha256": "71d5f4eeb9a713b1db42d25a44d53557d673c01cac2d168ea793224c26ba3c77",
+  "action_revision": "5df4d55975e93751c3bff8152f2ab8de4b163be7",
+  "files": {
+    "fixed.json.gz": "03ae0645223e5d2bceedb9b04956890f44e44b99776543b59bb196d6ce0cfa19",
+    "receipts.json.gz": "8ec052cb7023cf1d408bd336dc17aa02c81f5a12c67af8aba873736615000df4",
+    "uniform-A-00.json.gz": "737523612c0d358a0554e2566f72f6f9e23ebb4de64904b2a89042349e56ae43",
+    "uniform-A-01.json.gz": "46b66a9abd43ea51daf7c0a50e9eb09fd42156c113d661d93729382567cef927",
+    "uniform-A-02.json.gz": "297ed8f7db9488be561ab7b9a5ac0b5c3b0929ec2c39b6d708fbb8e08fff2d7a",
+    "uniform-A-03.json.gz": "0bf50afdc2e99333c0de9ce78b0029288f6aa6f3a2b89e7a413eff4cf721d24b",
+    "uniform-A-04.json.gz": "ddfb05091b6707c568a6c043c85b6e1ab69ab30f84199dc05b7dd6e76a5ffa42",
+    "uniform-A-05.json.gz": "e2b6294f2f4a948c1e03d3d37ee786a481a87158288ed2a004636a3c5c3600c0",
+    "uniform-A-06.json.gz": "7fd18fed3049d72dc77eb8e3040050e57b01ac628fd7ce5ea4c25b2296a6a112",
+    "uniform-A-07.json.gz": "b5e775572b6ca5c008af3d07b5124979f24bad2f2219d53bd57fd3cc4b64bca3",
+    "uniform-A-08.json.gz": "8262a99e0dc50cfac05ae3b608352abb793d3fd72d9387cfa56bbb1ce85acc02",
+    "uniform-A-09.json.gz": "5e00285064357e749b3d40641573250ac9307754a4226ec912c8955f28502a9c",
+    "uniform-A-10.json.gz": "e0a8de47bef7e08e5d3babc392a2a7efb805132022958199218ba5a7779b198f",
+    "uniform-B-00.json.gz": "0c30747adc4fc14ddec5c1d10c7af7f7c2ca44e55ee0988cade2095fcea9b7ca",
+    "uniform-B-01.json.gz": "e87f702d394c4ba60136e1d290a0d6892db177121c4137360c45a1d556f62f65",
+    "uniform-B-02.json.gz": "6b13cccf21709fc75b2c1d75be37e3fa4441fbdfd3991475a00d85e57dbdece0",
+    "uniform-B-03.json.gz": "4fd3695e28ef0ac23344cdd656885c3e24d34fa304791e1f82d4394aacc191fa",
+    "uniform-B-04.json.gz": "46dbd3dbed3c7b88b7db3c0feb8c01494f93134a8dd6423a51e06ecfd7520f76",
+    "uniform-B-05.json.gz": "02753b19f0aa0abb4760c597d2b987eff778ed5750de7bf02c7fc99d08252298",
+    "uniform-B-06.json.gz": "157a0c9d1ecbcd2abfc487b5d510ee8408bb5cc52d91376fc7bd7ab96058bee9",
+    "uniform-B-07.json.gz": "9e795363b6563cda375f5ef71845f1100d3030fcfe5384035d510159a5daa353",
+    "uniform-B-08.json.gz": "420a431f40d490acb35bffea643b8c23849422c98e85b2b1ff19dd5316f6209b",
+    "uniform-B-09.json.gz": "1467eb4019e41a7736aaa9dbc6dd95b03427896fa4065d93bdcf5ccd33e03806",
+    "uniform-B-10.json.gz": "16dd851f2f4e4ba01c2db081cfb9cc66b477af086edc4d170f0879c4cbd697db"
+  },
+  "frozen_prediction_disagreement_ceiling": 0.0,
+  "identical_primary_predictions": true,
+  "masked_inputs_gzip_sha256": "e67efb1948133855e5260fd7fe61c2457ef87174a64a0f94e6fa852f67cc2be3",
+  "policies": {
+    "batch/0/gated_a_or_b/gated_a_or_b": {
+      "prediction_sha256": "4ca04513ddb3c5f9e3035c78d3f6ceb23fc4f1834892c0c0d34af539173e2466",
+      "receipt_sha256": "66c9abe7560ad397b050b59bf22e6b54dafde870fb30d7cd5a453ad4814f5ab7",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "batch/0/gated_a_or_b/optimized_b": {
+      "prediction_sha256": "4ca04513ddb3c5f9e3035c78d3f6ceb23fc4f1834892c0c0d34af539173e2466",
+      "receipt_sha256": "66c9abe7560ad397b050b59bf22e6b54dafde870fb30d7cd5a453ad4814f5ab7",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "batch/0/optimized_b/gated_a_or_b": {
+      "prediction_sha256": "4ca04513ddb3c5f9e3035c78d3f6ceb23fc4f1834892c0c0d34af539173e2466",
+      "receipt_sha256": "66c9abe7560ad397b050b59bf22e6b54dafde870fb30d7cd5a453ad4814f5ab7",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "batch/0/optimized_b/optimized_b": {
+      "prediction_sha256": "4ca04513ddb3c5f9e3035c78d3f6ceb23fc4f1834892c0c0d34af539173e2466",
+      "receipt_sha256": "66c9abe7560ad397b050b59bf22e6b54dafde870fb30d7cd5a453ad4814f5ab7",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "batch/1/gated_a_or_b/gated_a_or_b": {
+      "prediction_sha256": "c9baa2e61fd5f99d42e6d06b7b4b9e7ce058e7b3ceb415ad5914fb93ae590a3d",
+      "receipt_sha256": "290277846e3b12d74848939da05f10289bd398985caf73b0434f0914c14893e5",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "batch/1/gated_a_or_b/optimized_b": {
+      "prediction_sha256": "c9baa2e61fd5f99d42e6d06b7b4b9e7ce058e7b3ceb415ad5914fb93ae590a3d",
+      "receipt_sha256": "290277846e3b12d74848939da05f10289bd398985caf73b0434f0914c14893e5",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "batch/1/optimized_b/gated_a_or_b": {
+      "prediction_sha256": "c9baa2e61fd5f99d42e6d06b7b4b9e7ce058e7b3ceb415ad5914fb93ae590a3d",
+      "receipt_sha256": "290277846e3b12d74848939da05f10289bd398985caf73b0434f0914c14893e5",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "batch/1/optimized_b/optimized_b": {
+      "prediction_sha256": "c9baa2e61fd5f99d42e6d06b7b4b9e7ce058e7b3ceb415ad5914fb93ae590a3d",
+      "receipt_sha256": "290277846e3b12d74848939da05f10289bd398985caf73b0434f0914c14893e5",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 6,
+      "total_unavailable": 0
+    },
+    "boise_style": {
+      "prediction_sha256": "3ea9d5bf56d4e581c894c20ba050978c44da8c21f2adb5da3ff3f3943aa291a8",
+      "receipt_sha256": "7031927d1b174c7ca45cf11ab9cff2402d0868770a5ccab3541e4dfe0d4dbb90",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "catalog/best_a": {
+      "prediction_sha256": "64298c228a2607d0a2413da2850f05e94c47f3cbd99766f0639faa6ab76e52cc",
+      "receipt_sha256": "28de00371f0ffbd1f52a82190ef078c2be356e3f009ebd089500713891978f65",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "catalog/fixed_gated_a_or_b": {
+      "prediction_sha256": "50a031d61f1d2a24a639b56bac8be9259e5abdb0b16662e404b6d37cb0c42111",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "catalog/fixed_optimized_b": {
+      "prediction_sha256": "50a031d61f1d2a24a639b56bac8be9259e5abdb0b16662e404b6d37cb0c42111",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "catalog/gated_a_or_b": {
+      "prediction_sha256": "2ac9c18529c4b80821a10ecf4e092edb36ad66d4eeab7a94d34f9eea5c1d4d97",
+      "receipt_sha256": "8d59c7b1abb8976cfbff9a033d3e158ca50eddfd2a8940ce9d57f8ee690e5975",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "catalog/optimized_b": {
+      "prediction_sha256": "2ac9c18529c4b80821a10ecf4e092edb36ad66d4eeab7a94d34f9eea5c1d4d97",
+      "receipt_sha256": "8d59c7b1abb8976cfbff9a033d3e158ca50eddfd2a8940ce9d57f8ee690e5975",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry/best_a": {
+      "prediction_sha256": "be66300cb51961e839ea49ad45e6a9a4ab7c86c397d26fa1234606a3b4540f0e",
+      "receipt_sha256": "3ba2832500501445933578597566a5ab36a1f1bb45424c8d95806cbeaaa6cdb5",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry/fixed_gated_a_or_b": {
+      "prediction_sha256": "7eec8649093aef6511fcd23d8758550a6cf57e09574e6e75739fe7b2cd12dc68",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry/fixed_optimized_b": {
+      "prediction_sha256": "7eec8649093aef6511fcd23d8758550a6cf57e09574e6e75739fe7b2cd12dc68",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry/gated_a_or_b": {
+      "prediction_sha256": "4a00d629819e64cc9e92823b23e4fb19cc6ed9a0fb9b1e7efa731577d6753fbd",
+      "receipt_sha256": "30a7b530ba1bd35f499fde87cd860fb7b44cf7aa28eb9b8476327a001e48bd06",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry/optimized_b": {
+      "prediction_sha256": "4a00d629819e64cc9e92823b23e4fb19cc6ed9a0fb9b1e7efa731577d6753fbd",
+      "receipt_sha256": "30a7b530ba1bd35f499fde87cd860fb7b44cf7aa28eb9b8476327a001e48bd06",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry_rank/best_a": {
+      "prediction_sha256": "ceddf63ffd2f1a774c92cfead98b9c62d655c4ad72b7f03ff8c8c0ad00e69f25",
+      "receipt_sha256": "8a169ab2eba73a61422c762cc61883fc8f01e25f7dc7f218199ff3bb0a13b24c",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry_rank/fixed_gated_a_or_b": {
+      "prediction_sha256": "27b069e0b1e48d5c1d6b4b70ac45ee6ef2b67a9b864bf7121604d395ce3b5922",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry_rank/fixed_optimized_b": {
+      "prediction_sha256": "27b069e0b1e48d5c1d6b4b70ac45ee6ef2b67a9b864bf7121604d395ce3b5922",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry_rank/gated_a_or_b": {
+      "prediction_sha256": "c5d9ccfccebb3b6366f79e730abad351ab7d5dcb06c3a38999d5af6040f48355",
+      "receipt_sha256": "0f9af439f5ca764c98c38cad9c0042aa087aafe5897b0401d62c320d0668f50d",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "chemistry_rank/optimized_b": {
+      "prediction_sha256": "c5d9ccfccebb3b6366f79e730abad351ab7d5dcb06c3a38999d5af6040f48355",
+      "receipt_sha256": "0f9af439f5ca764c98c38cad9c0042aa087aafe5897b0401d62c320d0668f50d",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "contact/best_a": {
+      "prediction_sha256": "22a442f14520077bb9bab998554a261efb26c301e1b47a9e06c1561c0a3c272d",
+      "receipt_sha256": "9cbff1797fb6ef97dae84aec599a2716aae06df5d9d714967a5b2504dfe6f0ab",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "contact/fixed_gated_a_or_b": {
+      "prediction_sha256": "4ed2a54eddaac96dcffc970264385398cf07412d12f9a64eba86f7cd35c47e0f",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "contact/fixed_optimized_b": {
+      "prediction_sha256": "4ed2a54eddaac96dcffc970264385398cf07412d12f9a64eba86f7cd35c47e0f",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "contact/gated_a_or_b": {
+      "prediction_sha256": "86fdf237f241d7c82c6ce8d1a60ceebbefe200429a57b14e0c824fdb28489d17",
+      "receipt_sha256": "cda604b0c1e3967fa939795ebeb26ba5e86eb30ad35511a72abc7ccf7582b284",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "contact/optimized_b": {
+      "prediction_sha256": "86fdf237f241d7c82c6ce8d1a60ceebbefe200429a57b14e0c824fdb28489d17",
+      "receipt_sha256": "cda604b0c1e3967fa939795ebeb26ba5e86eb30ad35511a72abc7ccf7582b284",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A0.5/setup0.0": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A0.5/setup0.5": {
+      "prediction_sha256": "35c565ac2a948f48ff335d6c6b82524224b38f2a8f5220515b1b188e84ff09c6",
+      "receipt_sha256": "f4b08cd4298e54a144ce62ad9e79e0f743d2bb32708acd353a61a45ff0c00989",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 18,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A0.5/setup1.0": {
+      "prediction_sha256": "79e9a2c89cce248e89224096b0a19818c9ae34b270c2f1ce8a19491fb3244272",
+      "receipt_sha256": "c31c9c2a0389b19be0a155209026c3f489437da3cc7bb95776c09b033611e7da",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 16,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A1.0/setup0.0": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A1.0/setup0.5": {
+      "prediction_sha256": "35c565ac2a948f48ff335d6c6b82524224b38f2a8f5220515b1b188e84ff09c6",
+      "receipt_sha256": "f4b08cd4298e54a144ce62ad9e79e0f743d2bb32708acd353a61a45ff0c00989",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 18,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A1.0/setup1.0": {
+      "prediction_sha256": "79e9a2c89cce248e89224096b0a19818c9ae34b270c2f1ce8a19491fb3244272",
+      "receipt_sha256": "c31c9c2a0389b19be0a155209026c3f489437da3cc7bb95776c09b033611e7da",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 16,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A2.0/setup0.0": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A2.0/setup0.5": {
+      "prediction_sha256": "35c565ac2a948f48ff335d6c6b82524224b38f2a8f5220515b1b188e84ff09c6",
+      "receipt_sha256": "f4b08cd4298e54a144ce62ad9e79e0f743d2bb32708acd353a61a45ff0c00989",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 18,
+      "total_unavailable": 0
+    },
+    "cost/gated_a_or_b/A2.0/setup1.0": {
+      "prediction_sha256": "79e9a2c89cce248e89224096b0a19818c9ae34b270c2f1ce8a19491fb3244272",
+      "receipt_sha256": "c31c9c2a0389b19be0a155209026c3f489437da3cc7bb95776c09b033611e7da",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 16,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A0.5/setup0.0": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A0.5/setup0.5": {
+      "prediction_sha256": "35c565ac2a948f48ff335d6c6b82524224b38f2a8f5220515b1b188e84ff09c6",
+      "receipt_sha256": "f4b08cd4298e54a144ce62ad9e79e0f743d2bb32708acd353a61a45ff0c00989",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 18,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A0.5/setup1.0": {
+      "prediction_sha256": "79e9a2c89cce248e89224096b0a19818c9ae34b270c2f1ce8a19491fb3244272",
+      "receipt_sha256": "c31c9c2a0389b19be0a155209026c3f489437da3cc7bb95776c09b033611e7da",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 16,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A1.0/setup0.0": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A1.0/setup0.5": {
+      "prediction_sha256": "35c565ac2a948f48ff335d6c6b82524224b38f2a8f5220515b1b188e84ff09c6",
+      "receipt_sha256": "f4b08cd4298e54a144ce62ad9e79e0f743d2bb32708acd353a61a45ff0c00989",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 18,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A1.0/setup1.0": {
+      "prediction_sha256": "79e9a2c89cce248e89224096b0a19818c9ae34b270c2f1ce8a19491fb3244272",
+      "receipt_sha256": "c31c9c2a0389b19be0a155209026c3f489437da3cc7bb95776c09b033611e7da",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 16,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A2.0/setup0.0": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A2.0/setup0.5": {
+      "prediction_sha256": "35c565ac2a948f48ff335d6c6b82524224b38f2a8f5220515b1b188e84ff09c6",
+      "receipt_sha256": "f4b08cd4298e54a144ce62ad9e79e0f743d2bb32708acd353a61a45ff0c00989",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 18,
+      "total_unavailable": 0
+    },
+    "cost/optimized_b/A2.0/setup1.0": {
+      "prediction_sha256": "79e9a2c89cce248e89224096b0a19818c9ae34b270c2f1ce8a19491fb3244272",
+      "receipt_sha256": "c31c9c2a0389b19be0a155209026c3f489437da3cc7bb95776c09b033611e7da",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 16,
+      "total_unavailable": 0
+    },
+    "diverse/A": {
+      "prediction_sha256": "111223a0ab7d466109654a5f75d98212f1c633146882c9b1d6c7309b3484df09",
+      "receipt_sha256": "6c24801f013210ac22e6b8af56c35edaa354ae419412e1919d7c298c9053627e",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "diverse/B": {
+      "prediction_sha256": "791e8bb2b5797cf85d2dc67ef57f0eccd938cc5f9860fbab0eb50a84aad212ed",
+      "receipt_sha256": "d2b00a6595f95853d515230e83f32ad8925605fd28804a356b8973d70560344a",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "gene_disjoint/best_a": {
+      "prediction_sha256": "a8867e59ac0ea7c913ba47399b06214a2e7ad252aa670fb70a49085f5d4bc6ab",
+      "receipt_sha256": "7b56448b42f680a587485309e596f85c7f1afbb124f73ae7e2f935a956359b6f",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "gene_disjoint/fixed_gated_a_or_b": {
+      "prediction_sha256": "bcd9c72ee96dc719b4f7ff4f03097881b8daaef2154481a3aa6bb52f23f50078",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "gene_disjoint/fixed_optimized_b": {
+      "prediction_sha256": "bcd9c72ee96dc719b4f7ff4f03097881b8daaef2154481a3aa6bb52f23f50078",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "gene_disjoint/gated_a_or_b": {
+      "prediction_sha256": "bcd9c72ee96dc719b4f7ff4f03097881b8daaef2154481a3aa6bb52f23f50078",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "gene_disjoint/optimized_b": {
+      "prediction_sha256": "bcd9c72ee96dc719b4f7ff4f03097881b8daaef2154481a3aa6bb52f23f50078",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "hidden/best_a": {
+      "prediction_sha256": "66a11145333e9784382291645abdbfa6160a5d553bed4ec5a0893738a5b62d11",
+      "receipt_sha256": "0477f03b0f26539712118f34a3ba1d856601941713171c5475702cdc1d057f04",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "hidden/best_mixed": {
+      "prediction_sha256": "3fd2cedd7b11d5b0c2bb8f227f885978b2981629e8b760fb1a8d930b5706f6e1",
+      "receipt_sha256": "e7e9126f54247b3bb33895c5d4d435171a4683ef1344e9bc7c05a43ff3d91c8f",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "hidden/gated_a_or_b": {
+      "prediction_sha256": "4471732c967a784e845463c51b19a9b6bd380de36b9b549e795bab3c9b7191e5",
+      "receipt_sha256": "60552f0e9fa6dc79f5133eeb5a1e0760460b1f3634bd52f8bc99eae74bdf06eb",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "hidden/gated_with_mixed": {
+      "prediction_sha256": "4471732c967a784e845463c51b19a9b6bd380de36b9b549e795bab3c9b7191e5",
+      "receipt_sha256": "60552f0e9fa6dc79f5133eeb5a1e0760460b1f3634bd52f8bc99eae74bdf06eb",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "hidden/optimized_b": {
+      "prediction_sha256": "4471732c967a784e845463c51b19a9b6bd380de36b9b549e795bab3c9b7191e5",
+      "receipt_sha256": "60552f0e9fa6dc79f5133eeb5a1e0760460b1f3634bd52f8bc99eae74bdf06eb",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "main/best_a": {
+      "prediction_sha256": "bab6276f4be0d016f3f9a7ed977d3747a44ac7df8e60708658fe3cfc82f934ff",
+      "receipt_sha256": "958cdf7751f2ffd3008cdd8f533477ba19a226c7572d38bd16c4e028058ae20f",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "main/best_mixed": {
+      "prediction_sha256": "fddf4d96f9725a89c0596ad8db15512f5a12175d8d2177e5a7acbcc3ca2afc76",
+      "receipt_sha256": "c262174f4d2962d165396be0b3f48caf7607b38db5405dd61cef448016aa4faa",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "main/gated_a_or_b": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "main/gated_with_mixed": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "main/optimized_b": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "quartile/A": {
+      "prediction_sha256": "a7a1d203847623c352e84174bbc8c580e19de2634445736b14b38c7b9152143e",
+      "receipt_sha256": "79e916b68246fa103a22459d49672e3abd173d6aab9d49f828b530b35973cc9e",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "quartile/B": {
+      "prediction_sha256": "036503b6e77c430013831b9d56d2ad34e113aa28acee398d26187556d66851d5",
+      "receipt_sha256": "fd60f72a4860cc6a0cbef2d423b645afd0a27a0d981445f7e24de423b2e0f766",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "rank/best_a": {
+      "prediction_sha256": "b8f0e6a329f7beed30ac8a1356a4648c7f7d6551c21ace1f5995c3fecd25f7b6",
+      "receipt_sha256": "5f7dd3a5d058e3cf5ef1607dafbd536bc238b4de11b65b5bdb2aa57e7f76808f",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "rank/fixed_gated_a_or_b": {
+      "prediction_sha256": "6fc395abe3068c3ad8d6abe7c6ef1eff0d97f5e23c81c990b716b9176ec3b33b",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "rank/fixed_optimized_b": {
+      "prediction_sha256": "6fc395abe3068c3ad8d6abe7c6ef1eff0d97f5e23c81c990b716b9176ec3b33b",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "rank/gated_a_or_b": {
+      "prediction_sha256": "4b9bb426e94db083f092c40306d62dd1a9bdff5a8fc9149daa69cb4a52eb2fb6",
+      "receipt_sha256": "65b9d6eee81a1d234f0b58a0e0ff51e83494c0591eeb2f976c0eab84680726b4",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "rank/optimized_b": {
+      "prediction_sha256": "4b9bb426e94db083f092c40306d62dd1a9bdff5a8fc9149daa69cb4a52eb2fb6",
+      "receipt_sha256": "65b9d6eee81a1d234f0b58a0e0ff51e83494c0591eeb2f976c0eab84680726b4",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "scaffold_held_out/best_a": {
+      "prediction_sha256": "5917c07429413789077b4f38dea70323cf9baff81248ff527774937ca0dffd81",
+      "receipt_sha256": "95394d201d0954f00647899a4bb8ff7fcb6090690737f82e55d48230ebe05c76",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "scaffold_held_out/fixed_gated_a_or_b": {
+      "prediction_sha256": "66984c158e98b98d5eca697c03af9e7ed01113980d455ebca9a59fd7168cfb09",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "scaffold_held_out/fixed_optimized_b": {
+      "prediction_sha256": "66984c158e98b98d5eca697c03af9e7ed01113980d455ebca9a59fd7168cfb09",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "scaffold_held_out/gated_a_or_b": {
+      "prediction_sha256": "66984c158e98b98d5eca697c03af9e7ed01113980d455ebca9a59fd7168cfb09",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "scaffold_held_out/optimized_b": {
+      "prediction_sha256": "66984c158e98b98d5eca697c03af9e7ed01113980d455ebca9a59fd7168cfb09",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "shuffle/best_a": {
+      "prediction_sha256": "bab6276f4be0d016f3f9a7ed977d3747a44ac7df8e60708658fe3cfc82f934ff",
+      "receipt_sha256": "958cdf7751f2ffd3008cdd8f533477ba19a226c7572d38bd16c4e028058ae20f",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "shuffle/fixed_gated_a_or_b": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "shuffle/fixed_optimized_b": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "shuffle/gated_a_or_b": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "shuffle/optimized_b": {
+      "prediction_sha256": "9937bd109204d0d40a8aa5863288bf5a9c179a56655fa780803aeea469a6c689",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "two_b_leaders": {
+      "prediction_sha256": "d7dbbc6d738a3752e81cf4d5dd21d080fba172181612e66a5cd904948929f381",
+      "receipt_sha256": "6a19e5b6fc98e0693983936fabc8ac067d295529d728baf8f60bc0df12b6271b",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "uniform/A": {
+      "prediction_files_by_site": {
+        "FLT3:K663Q": "uniform-A-00.json.gz",
+        "FLT3:N841I": "uniform-A-01.json.gz",
+        "FLT3:R834Q": "uniform-A-02.json.gz",
+        "KIT:L576P": "uniform-A-03.json.gz",
+        "PIK3CA:C420R": "uniform-A-04.json.gz",
+        "PIK3CA:E542K": "uniform-A-05.json.gz",
+        "PIK3CA:E545A": "uniform-A-06.json.gz",
+        "PIK3CA:H1047L": "uniform-A-07.json.gz",
+        "PIK3CA:I800L": "uniform-A-08.json.gz",
+        "PIK3CA:M1043I": "uniform-A-09.json.gz",
+        "PIK3CA:Q546K": "uniform-A-10.json.gz"
+      },
+      "realizations": 134241,
+      "receipt_sha256": "41e81b3120daea830024fc09a0dcc5d65ba0c646468e68cd2db91a9a32654093",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 154,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 157,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 157,
+          "unavailable": 0
+        }
+      },
+      "slots_per_realization": 2,
+      "total_slots": 1724,
+      "total_unavailable": 0,
+      "unavailable_realization_slots": 0
+    },
+    "uniform/B": {
+      "prediction_files_by_site": {
+        "FLT3:K663Q": "uniform-B-00.json.gz",
+        "FLT3:N841I": "uniform-B-01.json.gz",
+        "FLT3:R834Q": "uniform-B-02.json.gz",
+        "KIT:L576P": "uniform-B-03.json.gz",
+        "PIK3CA:C420R": "uniform-B-04.json.gz",
+        "PIK3CA:E542K": "uniform-B-05.json.gz",
+        "PIK3CA:E545A": "uniform-B-06.json.gz",
+        "PIK3CA:H1047L": "uniform-B-07.json.gz",
+        "PIK3CA:I800L": "uniform-B-08.json.gz",
+        "PIK3CA:M1043I": "uniform-B-09.json.gz",
+        "PIK3CA:Q546K": "uniform-B-10.json.gz"
+      },
+      "realizations": 3030,
+      "receipt_sha256": "6fb560f01c38d8d7e289164ca8c5653eda169a836532e70b3c88d33d982f2bb0",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 31,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 33,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 21,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 22,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 22,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 22,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 22,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 22,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 21,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 22,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 22,
+          "unavailable": 0
+        }
+      },
+      "slots_per_realization": 2,
+      "total_slots": 260,
+      "total_unavailable": 0,
+      "unavailable_realization_slots": 0
+    },
+    "wt/best_a": {
+      "prediction_sha256": "9bbbdc62227cac593cc9771a9f7757b2da581326043b63eb11796cc429ef5094",
+      "receipt_sha256": "fe27930c1cb52fd12e6db25b68abbdb3877f01aa41d29dbc7e2d3472829f47a2",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "wt/fixed_gated_a_or_b": {
+      "prediction_sha256": "df8ef9bf5685d822b3d335175f57b55d38f250fabc5be27cd97761ce89faedde",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "wt/fixed_optimized_b": {
+      "prediction_sha256": "df8ef9bf5685d822b3d335175f57b55d38f250fabc5be27cd97761ce89faedde",
+      "receipt_sha256": "888556e37d228ca2c763b0506c022d63d2c1bba102a448301a365ff7c61ea604",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "wt/gated_a_or_b": {
+      "prediction_sha256": "b8b4d6d3ccd794fec93bf65773174a978045f98e60a4dda5e0f2f5b0edf92953",
+      "receipt_sha256": "65b9d6eee81a1d234f0b58a0e0ff51e83494c0591eeb2f976c0eab84680726b4",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "wt/optimized_b": {
+      "prediction_sha256": "b8b4d6d3ccd794fec93bf65773174a978045f98e60a4dda5e0f2f5b0edf92953",
+      "receipt_sha256": "65b9d6eee81a1d234f0b58a0e0ff51e83494c0591eeb2f976c0eab84680726b4",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 2,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 2,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 22,
+      "total_unavailable": 0
+    },
+    "zero_fitted": {
+      "prediction_sha256": "d3870cd878c6c611c63674641369489bdf3fc575b54ebd42841fc70d46afac04",
+      "receipt_sha256": "84e64c4cbd8097d8f0088ed51293c8eb30031a011d31f93cd4fa18c2b565d4d0",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 0,
+      "total_unavailable": 0
+    },
+    "zero_wt": {
+      "prediction_sha256": "bd24cb0c4aa2f226284f48e1ab8572d08fcac0a3a913b57ed2c1e80904ec5538",
+      "receipt_sha256": "84e64c4cbd8097d8f0088ed51293c8eb30031a011d31f93cd4fa18c2b565d4d0",
+      "site_slots": {
+        "FLT3:K663Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:N841I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "FLT3:R834Q": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "KIT:L576P": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:C420R": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E542K": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:E545A": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:H1047L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:I800L": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:M1043I": {
+          "slots": 0,
+          "unavailable": 0
+        },
+        "PIK3CA:Q546K": {
+          "slots": 0,
+          "unavailable": 0
+        }
+      },
+      "total_slots": 0,
+      "total_unavailable": 0
+    }
+  },
+  "registration": "https://osf.io/mdbvp/overview",
+  "unique_purchased_coordinates": 1984,
+  "unique_unavailable_coordinates": 0
+}
