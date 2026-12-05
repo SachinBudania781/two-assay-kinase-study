@@ -8,7 +8,7 @@ Public-data benchmark for two-reading transfer between kinase inhibitor screens.
 
 ## Preregistration
 
-[OSF registration](https://osf.io/8egdx/overview). Access follows the OSF embargo.
+We registered the study design before development and froze the fitted models and analysis plan before selecting any test readings. Access to the OSF records follows their embargoes. [Study design](https://osf.io/8egdx/overview) · [Frozen analysis plan](https://osf.io/mdbvp/overview)
 
 ## Reproduce the source inventory
 
@@ -164,3 +164,18 @@ The allocation experiment assigns three two-reading bundles by expected gain ove
 **28. Check precision before unlocking test outcomes.** Run `python -m kinase_study precision ../kinase-data`. We committed the design before running the simulations. The masked roster has 11 sites across three kinases with group sizes 3, 1, and 7. Under perfect within-kinase dependence and equal group-effect variance this is 2.051 effective groups. The simulations draw on 567 kinase-held-out B development residuals and preserve recurring compounds. Each of 64 settings uses 10,000 simulated panels and 10,000 whole-kinase bootstrap draws per panel.
 
 Coverage ranged from 73.29% to 80.84%, below the registered 92–98% range in every setting. At a one-credit true effect, median interval half-width ranged from 1.83 to 2.17 credits, above the 0.5-credit limit in all 16 settings at that effect. Under the registered rule we will treat between-kinase intervals as descriptive and center interpretation on the fixed-panel estimate. The simulated scores depend on the locked synthetic assumptions and contain no test responses. [Simulation design](fixtures/precision-design.json) · [Results by setting](inventory/precision-summary.json)
+
+## Freeze the analysis and commit the test purchases
+
+**29. Register the analysis before selecting test readings.** We deposited the masked inputs, fitted models, source code and analysis plan in OSF registration 2. The registered ZIP has SHA-256 `53381c9ebff9c9554669947828acde7db95d0806a11aa9bfd76ac53a189a723c`. [OSF registration 2](https://osf.io/mdbvp/overview) · [Analysis plan](registration/analysis-plan.md)
+
+**30. Publish the choices before opening test responses.** Both primary policies picked the same two B readings at each of the 11 sites. On average, the model expected 10.90 correct pair orderings out of 15 with no readings, 10.99 with the best two A readings and 12.32 with the best two B readings. A fell behind B at every site. With identical purchases and priors, the primary policies must tie on this panel whatever the readings show. Their absolute accuracy remains unknown.
+
+The commitment covers 91 policy variants. It contains the chosen cells, priors, input hashes, candidate utilities and refit differences. Two runs produced identical compressed files. We also checked the winning utilities and refit differences for the main and common-hidden comparisons using a separate calculation. [Per-site choices and expected credits](inventory/test-action-summary.json) · [Full commitment](inventory/test-action-commitment.json.gz)
+
+To reproduce the choices, use the registered versions of Python and the dependencies and extract `masked-inputs.json.gz` from the OSF archive. The first command writes a new output file. The second checks the published commitment using only the masked inputs.
+
+```sh
+python -m kinase_study.locked_choices masked-inputs.json.gz reproduced-actions.json.gz
+python -m kinase_study.verify_test_commitment masked-inputs.json.gz inventory/test-action-commitment.json.gz
+```

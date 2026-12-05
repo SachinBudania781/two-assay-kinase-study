@@ -1,0 +1,431 @@
+{
+  "scope": "Pre-reveal commitment of the test purchase choices",
+  "registration": {
+    "url": "https://osf.io/mdbvp/overview",
+    "title": "Two-assay kinase inhibitor ranking: frozen analysis plan before test purchases (registration 2)",
+    "osf_date_registered_as_displayed": "Dec 5, 2026, 11:47 PM",
+    "access_at_verification": "embargoed",
+    "archive": "kinase-registration-2.zip",
+    "archive_sha256": "53381c9ebff9c9554669947828acde7db95d0806a11aa9bfd76ac53a189a723c",
+    "archive_member_count": 88,
+    "source_commit": "f5ea2b12f1c2395e98072f32748bc96cfa42b437",
+    "masked_input_gzip_sha256": "e67efb1948133855e5260fd7fe61c2457ef87174a64a0f94e6fa852f67cc2be3",
+    "canonical_masked_input_sha256": "1172ff49b4643fe5a89d096dc341c650fe54a6032472dbc709ec85b2e8c4d053"
+  },
+  "commitment": {
+    "file": "test-action-commitment.json.gz",
+    "bytes": 3583025,
+    "gzip_sha256": "71d5f4eeb9a713b1db42d25a44d53557d673c01cac2d168ea793224c26ba3c77",
+    "canonical_json_sha256": "0f35635b8a899e3456f2102f290d8dc93715a28c09a74bc51000947ff23ad7b1",
+    "policy_count": 91,
+    "site_plans": 1001,
+    "byte_identical_runs": 2,
+    "test_responses_opened": 0
+  },
+  "primary": {
+    "N": 11,
+    "readings_committed_per_arm": {
+      "optimized_b": 22,
+      "gated_a_or_b": 22
+    },
+    "target_pairs_per_site": 15,
+    "sites_with_identical_actions_and_priors": 11,
+    "sites_clearing_main_margin": 0,
+    "fraction_over_main_margin": 0.0,
+    "sites_selecting_A": 0,
+    "fraction_selecting_A": 0.0,
+    "model_free_primary_ceiling": 0.0,
+    "site_mean_expected_correct_pair_credits": {
+      "U0": 10.898041743423725,
+      "U_A": 10.986040673560609,
+      "U_B": 12.32014555932608,
+      "A_minus_B": -1.334104885765471,
+      "expected_gated_gain": 0.0
+    },
+    "best_A_minus_best_B_range": [
+      -1.8546952673411674,
+      -0.8401118905419764
+    ],
+    "main_candidate_pairs_by_screen": {
+      "A": 134241,
+      "B": 3030,
+      "AB": 40754
+    },
+    "site_details": {
+      "FLT3:K663Q": {
+        "A_minus_B": -1.6897099579979518,
+        "U0": 8.999480267046557,
+        "U_A": 9.167208846650029,
+        "U_B": 10.85691880464798,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 4.1430811953520195,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10207",
+          "HMSL11463"
+        ],
+        "optimized_B_pair": [
+          "HMSL10209",
+          "HMSL10477"
+        ],
+        "committed_gated_pair": [
+          "HMSL10209",
+          "HMSL10477"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.7029813424795304,
+          "ALK": -1.697021513512869,
+          "BRAF": -1.6827152462767963,
+          "EGFR": -1.6697324900475508,
+          "FGFR3": -1.6846630979804225,
+          "FLT3": -1.6953868953986113,
+          "KIT": -1.6909380940092884,
+          "LRRK2": -1.6942697370912914,
+          "MET": -1.6626828756487821,
+          "RET": -1.7030083467827115
+        }
+      },
+      "FLT3:N841I": {
+        "A_minus_B": -1.8546952673411674,
+        "U0": 8.170350891713378,
+        "U_A": 8.327650386681142,
+        "U_B": 10.18234565402231,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 4.81765434597769,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10207",
+          "HMSL11463"
+        ],
+        "optimized_B_pair": [
+          "HMSL10209",
+          "HMSL10477"
+        ],
+        "committed_gated_pair": [
+          "HMSL10209",
+          "HMSL10477"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.866672351689978,
+          "ALK": -1.856289807907622,
+          "BRAF": -1.8466841603220097,
+          "EGFR": -1.8469657905748473,
+          "FGFR3": -1.8491704365136332,
+          "FLT3": -1.860311075396524,
+          "KIT": -1.8556675496708532,
+          "LRRK2": -1.859030233722759,
+          "MET": -1.820789136570344,
+          "RET": -1.8682799816506765
+        }
+      },
+      "FLT3:R834Q": {
+        "A_minus_B": -0.8401118905419764,
+        "U0": 12.136402947161372,
+        "U_A": 12.151139268643686,
+        "U_B": 12.991251159185662,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 2.008748840814338,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL12070",
+          "HMSL12144"
+        ],
+        "optimized_B_pair": [
+          "HMSL10356",
+          "HMSL10429"
+        ],
+        "committed_gated_pair": [
+          "HMSL10356",
+          "HMSL10429"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -0.8448310886347414,
+          "ALK": -0.8354205039617906,
+          "BRAF": -0.836666538419431,
+          "EGFR": -0.8519883385133333,
+          "FGFR3": -0.8384373899300286,
+          "FLT3": -0.8412072781924618,
+          "KIT": -0.8422400203794318,
+          "LRRK2": -0.841094529095848,
+          "MET": -0.827013853366271,
+          "RET": -0.8442496096596681
+        }
+      },
+      "KIT:L576P": {
+        "A_minus_B": -1.501117162328498,
+        "U0": 9.23575155935352,
+        "U_A": 9.294223504907512,
+        "U_B": 10.79534066723601,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 4.20465933276399,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10099",
+          "HMSL12072"
+        ],
+        "optimized_B_pair": [
+          "HMSL10356",
+          "HMSL10477"
+        ],
+        "committed_gated_pair": [
+          "HMSL10356",
+          "HMSL10477"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.541580971108388,
+          "ALK": -1.5270475728566133,
+          "BRAF": -1.478334581734714,
+          "EGFR": -1.4718089714354985,
+          "FGFR3": -1.4846949501805469,
+          "FLT3": -1.51887584760847,
+          "KIT": -1.505122916619726,
+          "LRRK2": -1.5154292294440292,
+          "MET": -1.4119048955024702,
+          "RET": -1.5420987253612122
+        }
+      },
+      "PIK3CA:C420R": {
+        "A_minus_B": -1.2564482142033278,
+        "U0": 11.597550614016685,
+        "U_A": 11.678973142834161,
+        "U_B": 12.93542135703749,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 2.064578642962511,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10540",
+          "HMSL11324"
+        ],
+        "optimized_B_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "committed_gated_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.257816355314091,
+          "ALK": -1.2535023030522652,
+          "BRAF": -1.255533707149489,
+          "EGFR": -1.25088429699756,
+          "FGFR3": -1.256010372949433,
+          "FLT3": -1.2567504025041742,
+          "KIT": -1.256972774989105,
+          "LRRK2": -1.256699718348779,
+          "MET": -1.252520698111514,
+          "RET": -1.2576783742713307
+        }
+      },
+      "PIK3CA:E542K": {
+        "A_minus_B": -1.2564482142033278,
+        "U0": 11.597550614016685,
+        "U_A": 11.678973142834161,
+        "U_B": 12.93542135703749,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 2.064578642962511,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10540",
+          "HMSL11324"
+        ],
+        "optimized_B_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "committed_gated_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.257816355314091,
+          "ALK": -1.2535023030522598,
+          "BRAF": -1.255533707149489,
+          "EGFR": -1.25088429699756,
+          "FGFR3": -1.256010372949433,
+          "FLT3": -1.2567504025041742,
+          "KIT": -1.256972774989105,
+          "LRRK2": -1.2566997183487771,
+          "MET": -1.252520698111514,
+          "RET": -1.2576783742713307
+        }
+      },
+      "PIK3CA:E545A": {
+        "A_minus_B": -1.2564482142033278,
+        "U0": 11.597550614016685,
+        "U_A": 11.678973142834161,
+        "U_B": 12.93542135703749,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 2.064578642962511,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10540",
+          "HMSL11324"
+        ],
+        "optimized_B_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "committed_gated_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.257816355314091,
+          "ALK": -1.2535023030522598,
+          "BRAF": -1.255533707149489,
+          "EGFR": -1.2508842969975618,
+          "FGFR3": -1.256010372949433,
+          "FLT3": -1.2567504025041742,
+          "KIT": -1.256972774989105,
+          "LRRK2": -1.2566997183487771,
+          "MET": -1.252520698111514,
+          "RET": -1.2576783742713307
+        }
+      },
+      "PIK3CA:H1047L": {
+        "A_minus_B": -1.2564482142033278,
+        "U0": 11.597550614016685,
+        "U_A": 11.678973142834161,
+        "U_B": 12.93542135703749,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 2.064578642962511,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10540",
+          "HMSL11324"
+        ],
+        "optimized_B_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "committed_gated_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.257816355314091,
+          "ALK": -1.2535023030522616,
+          "BRAF": -1.255533707149489,
+          "EGFR": -1.25088429699756,
+          "FGFR3": -1.256010372949433,
+          "FLT3": -1.2567504025041742,
+          "KIT": -1.256972774989105,
+          "LRRK2": -1.2566997183487807,
+          "MET": -1.252520698111514,
+          "RET": -1.2576783742713307
+        }
+      },
+      "PIK3CA:I800L": {
+        "A_minus_B": -1.2508301799906203,
+        "U0": 11.751169828286036,
+        "U_A": 11.832386545279368,
+        "U_B": 13.083216725269988,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 1.9167832747300118,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10540",
+          "HMSL11324"
+        ],
+        "optimized_B_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "committed_gated_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.251350314390617,
+          "ALK": -1.2464064567046638,
+          "BRAF": -1.2499544171790742,
+          "EGFR": -1.2478668070846037,
+          "FGFR3": -1.2504914562253973,
+          "FLT3": -1.250915513766028,
+          "KIT": -1.2512448214463916,
+          "LRRK2": -1.2508680857674896,
+          "MET": -1.2465218815161485,
+          "RET": -1.2516301250223894
+        }
+      },
+      "PIK3CA:M1043I": {
+        "A_minus_B": -1.2564482142033278,
+        "U0": 11.597550614016685,
+        "U_A": 11.678973142834161,
+        "U_B": 12.93542135703749,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 2.064578642962511,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10540",
+          "HMSL11324"
+        ],
+        "optimized_B_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "committed_gated_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.257816355314091,
+          "ALK": -1.2535023030522616,
+          "BRAF": -1.255533707149489,
+          "EGFR": -1.25088429699756,
+          "FGFR3": -1.256010372949433,
+          "FLT3": -1.2567504025041742,
+          "KIT": -1.256972774989105,
+          "LRRK2": -1.2566997183487771,
+          "MET": -1.252520698111514,
+          "RET": -1.2576783742713307
+        }
+      },
+      "PIK3CA:Q546K": {
+        "A_minus_B": -1.2564482142033278,
+        "U0": 11.597550614016685,
+        "U_A": 11.678973142834161,
+        "U_B": 12.93542135703749,
+        "expected_gated_gain": 0.0,
+        "perfect_information_ceiling": 2.064578642962511,
+        "screen": "B",
+        "best_A_pair": [
+          "HMSL10540",
+          "HMSL11324"
+        ],
+        "optimized_B_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "committed_gated_pair": [
+          "HMSL10147",
+          "HMSL10233"
+        ],
+        "gate_reason": "gain_does_not_exceed_margin",
+        "refit_A_minus_B_for_fixed_pairs": {
+          "ABL1": -1.2578163553140893,
+          "ALK": -1.2535023030522598,
+          "BRAF": -1.255533707149489,
+          "EGFR": -1.25088429699756,
+          "FGFR3": -1.256010372949433,
+          "FLT3": -1.2567504025041742,
+          "KIT": -1.256972774989105,
+          "LRRK2": -1.2566997183487771,
+          "MET": -1.252520698111514,
+          "RET": -1.2576783742713307
+        }
+      }
+    }
+  }
+}
