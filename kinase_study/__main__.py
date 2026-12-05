@@ -11,7 +11,8 @@ def main():
     for name in ("cohort", "fit", "acquire", "score", "figures"):
         p = commands.add_parser(name, help="Run this stage on the synthetic fixture")
         p.add_argument("--fixture", action="store_true", required=True)
-    for name in ("fetch", "mills", "harvard", "kirhub", "inventory", "references", "reagents", "select"):
+    for name in ("fetch", "mills", "harvard", "kirhub", "inventory", "references", "reagents", "select",
+                 "chemistry", "shortlists", "verify"):
         p = commands.add_parser(name)
         p.add_argument("root", type=Path, help="Local data directory outside the checkout")
     args = parser.parse_args()
