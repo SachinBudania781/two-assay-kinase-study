@@ -1,0 +1,19 @@
+{
+  "baseline_predictions_sha256": "532738991344c6417f1dbc805c1910d3a4e440a944ccfb56e0cca3268bb08611",
+  "counts": {
+    "development_readings_decoded": 92,
+    "development_two_reading_checks": 46,
+    "priors_checked": 68,
+    "sites": 34,
+    "test_readings_decoded": 0
+  },
+  "diagnostics_sha256": "f2288d2769565fc47cf399b3b3c5812d40a8ed56e2762bb6b1d2911792949b47",
+  "residual_sd_normalized": {
+    "A": 0.6517949966615438,
+    "B": 0.6752945120694498
+  },
+  "verification_only_parameters": {
+    "eta": 0.3,
+    "rho": 0.5
+  }
+}

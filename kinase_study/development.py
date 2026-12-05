@@ -1,6 +1,7 @@
 """Decode native response numbers only for eligible development cells."""
 
 import math
+from .model_data import observation_key
 from .storage import current, read_rows
 
 
@@ -53,7 +54,7 @@ def read_approved(path, approved):
     return result
 
 
-def development_labels(root, observations, subset=None):
+def development_strengths(root, observations, subset=None):
     allowed = approved_coordinates(root, observations)
     result = {}
     if subset is not None:
@@ -65,5 +66,14 @@ def development_labels(root, observations, subset=None):
         path = root / "scoring" / name / current(root, name).name / "responses.csv"
         for (s, c), value in read_approved(path, keys).items():
             r = allowed[panel, s, c]
-            result[(r["site"], panel, r["compound"])] = (value - r["wt"]) / r["scale"]
+            result[observation_key(r)] = value
     return result
+
+
+def development_labels(root, observations):
+    strengths = development_strengths(root, observations)
+    return {
+        observation_key(r): (strengths[observation_key(r)] - r["wt"]) / r["scale"]
+        for r in observations
+        if r["partition"] == "development"
+    }
