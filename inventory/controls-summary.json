@@ -1,0 +1,26 @@
+{
+  "activity_rule": "native percent control <= 35",
+  "b_leaders": "six B targets",
+  "counts": {
+    "controls_per_site": 13,
+    "development_sites": 23,
+    "exact_uniform_actions": 288528
+  },
+  "details_sha256": "fcd077ff46c0133adef23d45837c7d73d325da8d3d267589993d69c81bbbb086",
+  "model_sha256": "80b2ec43734b609021f519ccaabefb8be3b5143b133158420036e201b4870c38",
+  "public_example": {
+    "candidate_pairs": 15,
+    "expected_top2_active_hits": 1.2037777777777778,
+    "posterior_matches_reference": true,
+    "selected_pair": [
+      "44386338",
+      "9827373"
+    ],
+    "source": "https://github.com/yup958/BOISE/blob/9da3b478e170c031ca391799d542db7ef64d87d7/R_package/data/pkis1.rda",
+    "source_sha256": "e0871faa1fcdcf800bbe24f3c92af2879df351cb22efd053b06e713d8b9bc8b5",
+    "training_profiles": 8
+  },
+  "scope": "development rehearsal",
+  "test_actions_generated": 0,
+  "test_responses_decoded": 0
+}

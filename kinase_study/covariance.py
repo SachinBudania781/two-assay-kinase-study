@@ -55,11 +55,14 @@ class Prior:
         return block
 
 
-def prior(rows, means, residual_sd, rho, eta, *, branches=None, drop_contact=False):
+def prior(rows, means, residual_sd, rho, eta, *, branches=None, drop_contact=False, rank_only=False):
     if not (0 <= rho <= 1 and 0 <= eta <= 1):
         raise ValueError("Variance fractions must be in [0,1]")
     chem, rank, contact = kernels(rows) if branches is None else branches
-    signal = (chem + rank) / 2 if drop_contact else (chem + rank + contact) / 3
+    if rank_only:
+        signal = rank
+    else:
+        signal = (chem + rank) / 2 if drop_contact else (chem + rank + contact) / 3
     panels = np.array([r["panel"] for r in rows])
     screen = np.where(panels[:, None] == panels, 1.0, rho)
     native_sd = np.array([max(0.1, residual_sd[r["panel"]]) * r["scale"] for r in rows])

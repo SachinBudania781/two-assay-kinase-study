@@ -1,0 +1,111 @@
+{
+  "source": "https://github.com/yup958/BOISE/blob/9da3b478e170c031ca391799d542db7ef64d87d7/R_package/data/pkis1.rda",
+  "source_sha256": "e0871faa1fcdcf800bbe24f3c92af2879df351cb22efd053b06e713d8b9bc8b5",
+  "preprocessing": "Full source rows: inhibition > row mean + twice sample SD, per authors’ Boise.Rd example. First six varying source columns among the specified eight training rows.",
+  "training_kinases": [
+    "ABL1",
+    "AKT1",
+    "ALK",
+    "ARG",
+    "Aurora.A",
+    "Aurora.C",
+    "BRAF",
+    "BRSK1"
+  ],
+  "held_out_kinase": "CAMK2D",
+  "compounds": [
+    "11959377",
+    "11959682",
+    "11959683",
+    "44386338",
+    "9827373",
+    "6518526"
+  ],
+  "training": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "held_out": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "reference_pair": [
+    3,
+    4
+  ],
+  "reference_expected_hits": 1.2037777777777778,
+  "reference_posterior": [
+    0.18322938322938323,
+    0.18322938322938323,
+    0.18322938322938323,
+    0.0,
+    0.0,
+    0.5836451836451837
+  ]
+}
