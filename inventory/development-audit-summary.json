@@ -1,0 +1,227 @@
+{
+  "audit": {
+    "alternate_test_reagents_excluded": 4,
+    "cross_panel_copy_screening": {
+      "ambiguous_cross_panel_parent_groups": 0,
+      "exact_parent_matches": 125,
+      "exact_wt_and_development_response_matches": 11,
+      "shared_pinned_source_files": 0,
+      "sites_with_all_shared_records_identical_and_at_least_two_matches": 0
+    },
+    "cross_partition_native_cell_collisions": 0,
+    "development_cells": 4176,
+    "duplicate_eligible_within_screen_identity_groups": 0,
+    "explicit_run_plate_well_cells_checked": 0,
+    "gene_disjoint_development_genes": [
+      "ABL1",
+      "ALK",
+      "BRAF",
+      "EGFR",
+      "FGFR3",
+      "LRRK2",
+      "MET",
+      "RET"
+    ],
+    "populated_lineage_fields_by_panel": {
+      "A": {
+        "experimental_run_id": 0,
+        "stock_id": 0,
+        "tracer_id": 0,
+        "variant_plate": 0,
+        "variant_protein_batch": 0,
+        "variant_well": 0
+      },
+      "B": {
+        "experimental_run_id": 0,
+        "stock_id": 0,
+        "tracer_id": 0,
+        "variant_plate": 0,
+        "variant_protein_batch": 0,
+        "variant_well": 0
+      }
+    },
+    "repeated_candidate_groups_in_native_evidence": 0,
+    "repeated_explicit_run_plate_well_groups": 0,
+    "shared_genes": [
+      "FLT3",
+      "KIT"
+    ],
+    "source_files_by_panel": {
+      "A": 1,
+      "B": 35
+    },
+    "test_cells": 1984,
+    "test_residue_native_cells_excluded": 2366,
+    "test_residue_reagents_excluded": 26,
+    "test_residues": 11
+  },
+  "development_lineage_sha256": "481368faacf4645416735a4dd0ba7d519bdc751ffaac0f91073d6e6334e44611",
+  "frozen_manifest_sha256": "e0d2d9ca0c02433b3b4025b4f7c7996cfc4d75ff405f330cc3f2431b4029da28",
+  "gene_disjoint": {
+    "candidate_settings": 12,
+    "deposited_ties_by_panel": {
+      "A": 17,
+      "B": 16
+    },
+    "development_cells": 3630,
+    "features_sha256": "7bd3c8aa3dae32dde5778639bedecd6276902fe84d2bbc9360dc80d6dd7af171",
+    "genes": [
+      "ABL1",
+      "ALK",
+      "BRAF",
+      "EGFR",
+      "FGFR3",
+      "LRRK2",
+      "MET",
+      "RET"
+    ],
+    "grid": [
+      {
+        "brier": 0.17165361230866893,
+        "by_panel": {
+          "A": 0.1730537972527097,
+          "B": 0.17025342736462817
+        },
+        "eta": 0.1,
+        "rho": 0.0
+      },
+      {
+        "brier": 0.17196495607161538,
+        "by_panel": {
+          "A": 0.1733723490777836,
+          "B": 0.17055756306544714
+        },
+        "eta": 0.3,
+        "rho": 0.0
+      },
+      {
+        "brier": 0.17243545041071395,
+        "by_panel": {
+          "A": 0.1737796406864251,
+          "B": 0.17109126013500278
+        },
+        "eta": 0.6,
+        "rho": 0.0
+      },
+      {
+        "brier": 0.17144403358288238,
+        "by_panel": {
+          "A": 0.17263463980113658,
+          "B": 0.17025342736462817
+        },
+        "eta": 0.1,
+        "rho": 0.25
+      },
+      {
+        "brier": 0.17180480883342936,
+        "by_panel": {
+          "A": 0.1730520546014116,
+          "B": 0.17055756306544714
+        },
+        "eta": 0.3,
+        "rho": 0.25
+      },
+      {
+        "brier": 0.17234669515295065,
+        "by_panel": {
+          "A": 0.17360213017089848,
+          "B": 0.17109126013500278
+        },
+        "eta": 0.6,
+        "rho": 0.25
+      },
+      {
+        "brier": 0.171288513720875,
+        "by_panel": {
+          "A": 0.1723236000771218,
+          "B": 0.17025342736462817
+        },
+        "eta": 0.1,
+        "rho": 0.5
+      },
+      {
+        "brier": 0.17167482348508978,
+        "by_panel": {
+          "A": 0.1727920839047324,
+          "B": 0.17055756306544714
+        },
+        "eta": 0.3,
+        "rho": 0.5
+      },
+      {
+        "brier": 0.17226675919413686,
+        "by_panel": {
+          "A": 0.17344225825327092,
+          "B": 0.17109126013500278
+        },
+        "eta": 0.6,
+        "rho": 0.5
+      },
+      {
+        "brier": 0.17119061185135684,
+        "by_panel": {
+          "A": 0.1721277963380855,
+          "B": 0.17025342736462817
+        },
+        "eta": 0.1,
+        "rho": 0.75
+      },
+      {
+        "brier": 0.1715764590645497,
+        "by_panel": {
+          "A": 0.1725953550636523,
+          "B": 0.17055756306544714
+        },
+        "eta": 0.3,
+        "rho": 0.75
+      },
+      {
+        "brier": 0.17219586482460203,
+        "by_panel": {
+          "A": 0.1733004695142013,
+          "B": 0.17109126013500278
+        },
+        "eta": 0.6,
+        "rho": 0.75
+      }
+    ],
+    "hidden_pairs_by_panel": {
+      "A": 300,
+      "B": 260
+    },
+    "numerical_tie_tolerance": 1e-12,
+    "outputs_sha256": {
+      "fold-losses.csv": "997f1d1a58d0c0db7312a7348f3262128d7fe6b32d182c01a13b8e339e19755c",
+      "model.json": "92ac826da806eb8b25301af11e92ebf00a737011775efb4c1888076ec0445a1a",
+      "validation-actions.csv": "057daefdf6cd84a1ec1e87695efed0343d14a5e4b3e4492732291ff2d1a8f6e8"
+    },
+    "selected": {
+      "brier": 0.17119061185135684,
+      "by_panel": {
+        "A": 0.1721277963380855,
+        "B": 0.17025342736462817
+      },
+      "eta": 0.1,
+      "rho": 0.75
+    },
+    "sites": 20,
+    "status": "completed",
+    "test_responses_decoded": 0,
+    "validation_actions": 40
+  },
+  "input_sha256": {
+    "evidence.csv": "0e440fe37e964b70b5b8e80b2a5c093a8fc5696b57a6bde426fce131f3c3f1ec",
+    "reagents.csv": "e0816241f425a8a4129bbfa94b4a1413de35950b125fb0d580aa1aeab9f6ef2a"
+  },
+  "primary_model_sha256": "80b2ec43734b609021f519ccaabefb8be3b5143b133158420036e201b4870c38",
+  "primary_selected": {
+    "brier": 0.1780742145947914,
+    "by_panel": {
+      "A": 0.17993742648786967,
+      "B": 0.17621100270171314
+    },
+    "eta": 0.1,
+    "rho": 0.75
+  },
+  "test_responses_decoded": 0
+}
