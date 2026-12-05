@@ -179,3 +179,31 @@ To reproduce the choices, use the registered versions of Python and the dependen
 python -m kinase_study.locked_choices masked-inputs.json.gz reproduced-actions.json.gz
 python -m kinase_study.verify_test_commitment masked-inputs.json.gz inventory/test-action-commitment.json.gz
 ```
+
+## Reveal, grade and audit the test panel
+
+**31. Release the committed readings and freeze predictions.** Each primary policy received all 22 readings. We froze both policies' means, ranks, ties and pair probabilities before opening the B grading values. The two predictions were identical at every site, so their pair-direction disagreement bound was zero. We also froze the other registered policy variants, including all 137,271 two-reading realizations of the uniform controls. The archive of receipt and prediction hashes is public. [Prediction freeze](inventory/test-prediction-freeze.json)
+
+**32. Grade twice against native Harvard results.** We graded all 165 scheduled primary pairs across 11 sites with half credit for a tie in either the prediction or the reference. The scorer used the precise deposited binding strengths. A second calculation used the frozen rank groups and read the 66 target coordinates directly from the checksum-pinned Harvard workbooks. Both calculations agreed for the 28 policy variants graded in this stage, including the primary comparison, controls, common-hidden comparison and batch allocations.
+
+**33. Resample whole kinases.** Across 10,000 paired bootstrap draws, the descriptive interval for the primary gain was [0, 0] pair credits per site. The gene-equally-weighted estimate and every leave-one-kinase-out and leave-one-menu-out estimate were zero. We rebuilt all eight crossed allocations in each draw. The one-site-per-kinase allocation was infeasible in 7,835 draws because the resample contained fewer than three distinct kinases.
+
+**34. Audit missingness and calibration.** All 165 primary pairs were available. The missing-pair bounds and the complete-case gain were both zero. Nineteen native pairs tied. Counting differences of at most one percentage point as ties raised that count to 47 and gave both policies 11.32 credits out of 15 per site. For the 66 pairs in which neither target was purchased, the Brier loss was 0.0912. It was 0.1017 across the 57 pairs with a strict native order. Both policies recovered 2 of 19 strict WT reversals and falsely reversed 15 of 124 strict reference orders preserved from WT. Mean top-choice regret was 3.50 percentage points. The summary records the five calibration bins and their denominators.
+
+**35. Interpret the primary result.** Both policies earned 120.5 of 165 credits, or 10.95 out of 15 per site. The gain of zero falls below the registered margin of one extra correct pair per site. The policies bought the same cells and made the same predictions throughout this fixed panel. The bootstrap interval describes that panel, where the policies coincide. The precision simulations did not support a between-kinase superiority claim or exclusion of a one-credit population gain.
+
+| Directly purchased members of a pair | Pairs | Mean credit for either policy | Paired gain per pair |
+| ---: | ---: | ---: | ---: |
+| 0 | 66 | 0.811 | 0 |
+| 1 | 88 | 0.642 | 0 |
+| 2 | 11 | 0.955 | 0 |
+
+The forced-A control earned 12.23 of 15 credits per site under exact ties, 1.27 more than optimized B. With the one-point tie rule it earned the same 11.32 as B. Forced A was a prespecified control outside the primary comparison. [Scores, inference and diagnostics](inventory/test-results-summary.json)
+
+After reconstructing the pinned source files and scoring stores as above, run the commands below. The prediction and grading files are saved locally because they include archived response values.
+
+```sh
+python -m kinase_study.test_reveal ../kinase-data masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze
+python -m kinase_study.test_grade ../kinase-data masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze inventory/test-prediction-freeze.json ../test-grade.json.gz
+python -m kinase_study.test_report masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze inventory/test-prediction-freeze.json ../test-grade.json.gz ../test-summary.json
+```
