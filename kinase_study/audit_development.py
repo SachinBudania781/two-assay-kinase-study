@@ -23,6 +23,11 @@ def repeated_groups(keys):
     return sum(count > 1 for count in Counter(keys).values())
 
 
+def run_location(row):
+    key = tuple(row[k] for k in ("experimental_run_id", "variant_plate", "variant_well"))
+    return key if all(key) else None
+
+
 def audit(rows, manifest, reagents, evidence, source_pins):
     manifest = [r for r in manifest if r["scope"] == "measured"]
     eligible = [r for r in manifest if r["purchase"] == "eligible"]
@@ -42,11 +47,14 @@ def audit(rows, manifest, reagents, evidence, source_pins):
     all_repeats = []
     withheld = {r["id"] for r in reagents if residue(r) in test_residues}
     denied_addresses = set()
+    withheld_locations = set()
     for e in evidence:
         by_cell[native_key(e)].append(e)
         r = by_id[e["id"]]
         if e["id"] in withheld:
             denied_addresses.add((source_pins[e["source"]]["sha256"], e["variant_cell"]))
+            if location := run_location(e):
+                withheld_locations.add(location)
         if r["status"] == "resolved":
             all_repeats.append(
                 (*residue(r), r["ref"], r["alt"], r["state"], e["dose_nm"], e["panel"], e["compound"])
@@ -75,6 +83,7 @@ def audit(rows, manifest, reagents, evidence, source_pins):
             e["id"] != r["reagent"]
             or stated["status"] != "resolved"
             or residue(stated) != mapped
+            or any(stated[k] != r[k] for k in ("ref", "alt", "state"))
             or any(r[k] != e[k] for k in ("compound", "wt_cell", "batch", "dose_nm"))
         ):
             raise ValueError("Training provenance disagrees with frozen roster")
@@ -97,10 +106,9 @@ def audit(rows, manifest, reagents, evidence, source_pins):
             }
         )
 
-    physical_keys = []
-    for r in lineage:
-        if all(r[k] for k in ("experimental_run_id", "variant_plate", "variant_well")):
-            physical_keys.append((r["experimental_run_id"], r["variant_plate"], r["variant_well"]))
+    physical_keys = [key for r in lineage if (key := run_location(r))]
+    if withheld_locations.intersection(physical_keys):
+        raise ValueError("Training and held-out reagents share an explicit run, plate and well")
     if repeated_groups(physical_keys):
         raise ValueError("An explicit run, plate and well appears more than once in the training data")
     evidence_fields = (

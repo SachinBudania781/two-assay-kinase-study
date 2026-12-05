@@ -74,6 +74,19 @@ def fixture():
 
 
 class AuditTests(TestCase):
+    def test_run_location_shared_with_an_alternate_held_out_reagent(self):
+        rows, reagents, evidence, src = fixture()
+        for e in (evidence[0], evidence[-1]):
+            e.update(experimental_run_id="run", variant_plate="plate", variant_well="A10")
+        with self.assertRaisesRegex(ValueError, "share an explicit run"):
+            audit(rows, rows, reagents, evidence, src)
+
+    def test_substitution_identity_must_match_even_at_same_residue(self):
+        rows, reagents, evidence, src = fixture()
+        reagents[0]["alt"] = "G"
+        with self.assertRaisesRegex(ValueError, "provenance disagrees"):
+            audit(rows, rows, reagents, evidence, src)
+
     def test_audit_excludes_all_alternates_at_test_residues(self):
         rows, reagents, evidence, src = fixture()
         summary, lineage, _ = audit(rows, rows, reagents, evidence, src)
