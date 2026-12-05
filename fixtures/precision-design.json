@@ -1,0 +1,26 @@
+{
+  "simulation_seed": 241228,
+  "pilot_panels": 40000,
+  "panels_per_setting": 10000,
+  "bootstrap_draws": 10000,
+  "mean_credit_effects": [0.0, 0.5, 1.0, 2.0],
+  "scenario_grid": {
+    "gene_innovation_fraction": [0.0, 0.65],
+    "compound_effect_sd": [0.0, 0.6],
+    "truth_rounding_step": [0.0, 0.5],
+    "repeat_noise_sd": [0.0, 0.5]
+  },
+  "truth_wt_rank_weight": 0.7,
+  "ranking_innovation_sd": 1.7,
+  "practical_margin": 1.0,
+  "nominal_coverage": 0.95,
+  "coverage_allowed": [0.92, 0.98],
+  "half_width_allowed_at_margin": 0.5,
+  "effect_check_absolute_tolerance": 0.05,
+  "effect_check_mc_standard_errors": 5,
+  "development_residuals": "Eligible B development cells. Subtract WT strength from native mutant strength, divide by the existing B WT site scale, and subtract the published kinase-held-out normalized ridge prediction. Pool, center and standardize the B residuals, then resample with replacement.",
+  "truth": "For each measured-mode test shortlist, simulate normalized truth as centered WT rank times truth_wt_rank_weight plus an empirical development residual and a global compound shock. Reuse each compound's shock anywhere its ID recurs in the same panel. The truth_rounding_step optionally coarsens truth to induce ties. Both policies are graded against this same six-compound truth.",
+  "rankings": "Each arm ranks from latent unrounded truth plus independent mean-zero innovations for that arm. Base innovations combine site-compound and gene-compound Gaussian shocks with the stated gene innovation variance fraction. Global arm-compound effects recur at every occurrence of that compound, and repeat noise is independent per arm/site/compound. Parameters other than the empirical residual distribution are simulation assumptions. Raw-score scales are multiples of the development residual standard deviation.",
+  "effect_injection": "At zero the two noisy arms are exchangeable. Otherwise independently replace one arm's noisy ranking with the shared truth ordering at each site with probability effect divided by the expected gain from such a replacement. Estimate that capacity in a separate pilot for each nuisance setting, including ties. Reject infeasible probabilities and check the realized mean with Monte Carlo uncertainty. The replacement is a device for inducing synthetic effects, not an acquisition model.",
+  "bootstrap": "Per panel, draw whole kinase groups with replacement, retaining both arms, all sites and their multiplicities. Sample exact multinomial counts of group compositions for 10000 draws and use linearly interpolated 2.5 and 97.5 percentiles. Use common simulated panels, bootstrap draws and replacement uniforms across the four effects within a nuisance scenario."
+}
