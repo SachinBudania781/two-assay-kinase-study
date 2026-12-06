@@ -1,0 +1,1510 @@
+{
+  "cross_panel": {
+    "at_least_six_identical_full_numeric_profiles": [
+      "AAK1",
+      "ABL2",
+      "ACVR1",
+      "ALK",
+      "AMPK-alpha1",
+      "AMPK-alpha2",
+      "ANKK1",
+      "ARK5",
+      "AURKC",
+      "AXL",
+      "BIKE",
+      "BLK",
+      "BRAF",
+      "BRAF(V600E)",
+      "CAMK2A",
+      "CAMKK1",
+      "CAMKK2",
+      "CDC2L1",
+      "CDC2L2",
+      "CDK11",
+      "CDK8",
+      "CHEK1",
+      "CIT",
+      "CLK1",
+      "CLK2",
+      "CLK4",
+      "CSK",
+      "CSNK1D",
+      "CSNK1E",
+      "DAPK1",
+      "DAPK3",
+      "DDR1",
+      "DDR2",
+      "DLK",
+      "DMPK",
+      "DMPK2",
+      "DRAK1",
+      "DRAK2",
+      "DYRK1B",
+      "EGFR(G719C)",
+      "EGFR(L858R)",
+      "EGFR(L861Q)",
+      "EPHA1",
+      "EPHA2",
+      "EPHA3",
+      "EPHA4",
+      "EPHA6",
+      "EPHA7",
+      "EPHA8",
+      "EPHB1",
+      "EPHB2",
+      "EPHB4",
+      "ERK8",
+      "FER",
+      "FGFR1",
+      "FGFR2",
+      "FGFR3",
+      "FGFR3(G697C)",
+      "FGFR4",
+      "FGR",
+      "FLT1",
+      "FLT3(D835H)",
+      "FLT3(D835Y)",
+      "FLT3(N841I)",
+      "FRK",
+      "FYN",
+      "GAK",
+      "GCN2(Kin.Dom.2,S808G)",
+      "GSK3B",
+      "HCK",
+      "IKK-epsilon",
+      "INSRR",
+      "IRAK3",
+      "ITK",
+      "JNK3",
+      "KIT(V559D)",
+      "LATS1",
+      "LATS2",
+      "LIMK2",
+      "LKB1",
+      "LTK",
+      "LYN",
+      "MAP4K3",
+      "MAP4K4",
+      "MAP4K5",
+      "MARK2",
+      "MARK3",
+      "MARK4",
+      "MEK1",
+      "MELK",
+      "MERTK",
+      "MET",
+      "MLK1",
+      "MLK3",
+      "MRCKA",
+      "MRCKB",
+      "MST1",
+      "MST2",
+      "MUSK",
+      "MYLK",
+      "MYLK2",
+      "NLK",
+      "PAK3",
+      "PCTK1",
+      "PCTK2",
+      "PDGFRA",
+      "PDGFRB",
+      "PFTK1",
+      "PHKG1",
+      "PHKG2",
+      "PIM3",
+      "PKN2",
+      "PRKCQ",
+      "PRKD1",
+      "PRKD2",
+      "PRKD3",
+      "PRKR",
+      "RAF1",
+      "RET(M918T)",
+      "RIOK1",
+      "RIOK3",
+      "RIPK1",
+      "RIPK2",
+      "ROS1",
+      "SLK",
+      "SRC",
+      "SRMS",
+      "SRPK1",
+      "SRPK2",
+      "STK16",
+      "STK36",
+      "TESK1",
+      "TGFBR2",
+      "TIE1",
+      "TIE2",
+      "TNIK",
+      "TNK2",
+      "TNNI3K",
+      "TRKA",
+      "TRKB",
+      "TRKC",
+      "TTK",
+      "TXK",
+      "TYRO3",
+      "VEGFR2",
+      "WEE1",
+      "YES",
+      "YSK1",
+      "ZAK"
+    ],
+    "benchmark_derivative": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6129291/",
+    "comparable_run_level_reuse": null,
+    "confirmed_disjoint_transfer_sites": 0,
+    "independent_runs_verified": null,
+    "overlapping_compounds": {
+      "abt869": [
+        "ABT-869",
+        "ABT-869"
+      ],
+      "amg706": [
+        "AMG-706",
+        "AMG-706"
+      ],
+      "ast487": [
+        "AST-487",
+        "AST-487"
+      ],
+      "azd1152hqpa": [
+        "AZD-1152HQPA",
+        "AZD-1152HQPA"
+      ],
+      "birb796": [
+        "BIRB-796",
+        "BIRB-796"
+      ],
+      "bms387032sns032": [
+        "BMS-387032/SNS-032",
+        "BMS-387032/SNS-032"
+      ],
+      "chir258tki258": [
+        "CHIR-258/TKI-258",
+        "CHIR-258/TKI-258"
+      ],
+      "chir265raf265": [
+        "CHIR-265/RAF-265",
+        "CHIR-265/RAF-265"
+      ],
+      "ci1033": [
+        "CI-1033",
+        "CI-1033"
+      ],
+      "cp690550": [
+        "CP-690550",
+        "CP-690550"
+      ],
+      "dasatinib": [
+        "Dasatinib",
+        "Dasatinib"
+      ],
+      "erlotinib": [
+        "Erlotinib",
+        "Erlotinib"
+      ],
+      "flavopiridol": [
+        "Flavopiridol",
+        "Flavopiridol"
+      ],
+      "gefitinib": [
+        "Gefitinib",
+        "Gefitinib"
+      ],
+      "gw2580": [
+        "GW-2580",
+        "GW-2580"
+      ],
+      "imatinib": [
+        "Imatinib",
+        "Imatinib"
+      ],
+      "lapatinib": [
+        "Lapatinib",
+        "Lapatinib"
+      ],
+      "ly333531": [
+        "LY-333531",
+        "LY-333531"
+      ],
+      "mln518": [
+        "MLN-518",
+        "MLN-518"
+      ],
+      "mln8054": [
+        "MLN-8054",
+        "MLN-8054"
+      ],
+      "pazopanib": [
+        "Pazopanib",
+        "GW-786034"
+      ],
+      "pi103": [
+        "PI-103",
+        "PI-103"
+      ],
+      "pkc412": [
+        "PKC-412",
+        "PKC-412"
+      ],
+      "ptk787": [
+        "PTK-787",
+        "PTK-787"
+      ],
+      "sb203580": [
+        "SB-203580",
+        "SB-203580"
+      ],
+      "sorafenib": [
+        "Sorafenib",
+        "Sorafenib"
+      ],
+      "staurosporine": [
+        "Staurosporine",
+        "Staurosporine"
+      ],
+      "su14813": [
+        "SU-14813",
+        "SU-14813"
+      ],
+      "sunitinib": [
+        "Sunitinib",
+        "Sunitinib"
+      ],
+      "vandetanib": [
+        "Vandetanib",
+        "ZD-6474"
+      ],
+      "vx680mk0457": [
+        "VX-680/MK-0457",
+        "VX-680/MK-0457"
+      ],
+      "vx745": [
+        "VX-745",
+        "VX-745"
+      ]
+    },
+    "overlapping_exact_substitutions": [
+      "ABL1:E255K",
+      "ABL1:H396P",
+      "ABL1:M351T",
+      "ABL1:Q252H",
+      "ABL1:T315I",
+      "ABL1:Y253F",
+      "BRAF:V600E",
+      "EGFR:G719C",
+      "EGFR:G719S",
+      "EGFR:L858R",
+      "EGFR:L861Q",
+      "FGFR3:G697C",
+      "FLT3:D835H",
+      "FLT3:D835Y",
+      "FLT3:N841I",
+      "KIT:D816V",
+      "KIT:V559D",
+      "PIK3CA:E545K",
+      "RET:M918T"
+    ],
+    "primary_campaigns": "Harvard and Mills used percent control. Native tables here report equilibrium affinity.",
+    "same_label_numerical_audit": {
+      "also_same_refseq_version": 241,
+      "identical_numeric_cells": 2052,
+      "joint_numeric_cells": 2093,
+      "mutant_rows": 13,
+      "same_label_and_refseq_base_rows": 258
+    },
+    "six_quantified_panel_only_candidates": {
+      "davis": [
+        "ABL1:E255K",
+        "ABL1:F317I",
+        "ABL1:F317L",
+        "ABL1:H396P",
+        "ABL1:M351T",
+        "ABL1:Q252H",
+        "ABL1:T315I",
+        "ABL1:Y253F",
+        "BRAF:V600E",
+        "EGFR:G719C",
+        "EGFR:G719S",
+        "EGFR:L858R",
+        "EGFR:L861Q",
+        "EGFR:T790M",
+        "FGFR3:G697C",
+        "FLT3:D835H",
+        "FLT3:D835Y",
+        "FLT3:K663Q",
+        "FLT3:N841I",
+        "FLT3:R834Q",
+        "KIT:A829P",
+        "KIT:D816H",
+        "KIT:D816V",
+        "KIT:L576P",
+        "KIT:V559D",
+        "LRRK2:G2019S",
+        "MET:M1250T",
+        "MET:Y1235D",
+        "RET:M918T",
+        "RET:V804L",
+        "RET:V804M"
+      ],
+      "karaman": []
+    }
+  },
+  "davis": {
+    "affinity_cells": 9424,
+    "matched_catalog_scaffolds": [
+      "C1=c2ccccc2=NC1=C1NNc2ncncc21",
+      "O=C(Cc1cc(Nc2ncnc3ccccc23)n[nH]1)Nc1ccccc1",
+      "O=C(NCc1cncs1)Nc1ccc(Oc2ccnc3ccccc23)cc1",
+      "O=C(NOCC1CC1)c1ccccc1Nc1ccccc1",
+      "O=C(Nc1ccc(-c2cn3c(n2)sc2cc(OCCN4CCOCC4)ccc23)cc1)Nc1ccon1",
+      "O=C(Nc1ccc(C2CCNCC2)cc1C1=CCCCC1)c1ncc[nH]1",
+      "O=C(Nc1ccc(CN2CCNCC2)cc1)Nc1ccc(Oc2ccncn2)cc1",
+      "O=C(Nc1ccc(OCCN2CCOCC2)c2ccccc12)Nc1ccnn1-c1ccccc1",
+      "O=C(Nc1ccc(Sc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1)C1CC1",
+      "O=C(Nc1ccc2c(c1)NCC2)c1cccnc1NCc1ccncc1",
+      "O=C(Nc1cccc(-n2ccnc2)c1)c1cccc(Nc2nccc(-c3cccnc3)n2)c1",
+      "O=C(Nc1cccc(Nc2nc(-c3cccnc3)cs2)c1)c1ccc(CN2CCNCC2)cc1",
+      "O=C(Nc1cccc(Nc2nccc(-c3cccnc3)n2)c1)c1ccc(CN2CCNCC2)cc1",
+      "O=C(Nc1ccccc1)C1(C(=O)Nc2ccc(Oc3ccnc4cc(OCCCN5CCOCC5)ccc34)cc2)CC1",
+      "O=C(Nc1ccccc1)N1CCN(c2ncnc3cc(OCCCN4CCCCC4)ccc23)CC1",
+      "O=C(Nc1ccccc1)Nc1ccc(-c2cccc3[nH]ncc23)cc1",
+      "O=C(Nc1ccccc1)Nc1ccc(Oc2ccncc2)cc1",
+      "O=C(Nc1ccccc1)c1cnc(Nc2cc(N3CCNCC3)ncn2)s1",
+      "O=C(Nc1cn[nH]c1C(=O)NC1CCNCC1)c1ccccc1",
+      "O=C(Nc1ncc(SCc2ncco2)s1)C1CCNCC1",
+      "O=C(c1ccccc1)c1c[nH]c2ncccc12",
+      "O=C1CN(C2CCCC2)c2nc(Nc3ccc(C(=O)NC4CCNCC4)cc3)ncc2N1",
+      "O=C1COc2ccc(Nc3ccnc(Nc4ccccc4)n3)nc2N1",
+      "O=C1NC(=O)C(c2cn(C3CCN(Cc4ccccn4)CC3)c3ccccc23)=C1c1c[nH]c2ccccc12",
+      "O=C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCC3O1",
+      "O=C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCCC3O1",
+      "O=C1Nc2ccc(S(=O)(=O)Cc3ccccc3)cc2C1=Cc1cc(C(=O)N2CCCC2CN2CCCC2)c[nH]1",
+      "O=c1cc(-c2ccccc2)oc2c(C3CCNCC3)cccc12",
+      "O=c1ncn2nc(Sc3ccccc3)ccc2c1-c1ccccc1",
+      "c1cc(-c2nc(N3CCOCC3)c3sc(CN4CCNCC4)cc3n2)c2cn[nH]c2c1",
+      "c1cc2c(Oc3ccc4[nH]ccc4c3)ncnn2c1",
+      "c1ccc(-c2nc(-c3ccccc3)c(-c3ccncc3)[nH]2)cc1",
+      "c1ccc(-c2nc(N3CCOCC3)c3oc4ncccc4c3n2)cc1",
+      "c1ccc(CCCOc2cncc(-c3ccc4[nH]ncc4c3)c2)cc1",
+      "c1ccc(COc2ccc(Cc3cncnc3)cc2)cc1",
+      "c1ccc(COc2ccc(Nc3ccnc4ccccc34)cc2)nc1",
+      "c1ccc(COc2ccc(Nc3ncnc4ccc(-c5ccco5)cc34)cc2)cc1",
+      "c1ccc(COc2cncc(-c3cnn(C4CCNCC4)c3)c2)cc1",
+      "c1ccc(COc2csc(-n3cnc4ccc(CN5CCNCC5)cc43)c2)cc1",
+      "c1ccc(Nc2ccnc(Nc3ccc(N4CCC(N5CCNCC5)CC4)cc3)n2)cc1",
+      "c1ccc(Nc2ccnc(Nc3ccc(OCCN4CCCC4)cc3)n2)cc1",
+      "c1ccc(Nc2ccnc3cc(OCCCN4CCNCC4)ccc23)cc1",
+      "c1ccc(Nc2nc(Nc3ccc4c(c3)NCC4)nc3[nH]ccc23)cc1",
+      "c1ccc(Nc2ncc3c(n2)-c2ccccc2C(c2ccccc2)=NC3)cc1",
+      "c1ccc(Nc2nccc(Nc3ccc4c[nH]nc4c3)n2)cc1",
+      "c1ccc(Nc2ncnc3cc(OC4CCOC4)ccc23)cc1",
+      "c1ccc(Nc2ncnc3cc(OCC4CCNCC4)ccc23)cc1",
+      "c1ccc(Nc2ncnc3cc(OCCCN4CCOCC4)ccc23)cc1",
+      "c1ccc(Nc2ncnc3ccc(OCCCN4CCOCC4)cc23)cc1",
+      "c1ccc(Nc2ncnc3ccccc23)cc1",
+      "c1ccc(Nc2nnc(Cc3ccncc3)c3ccccc23)cc1",
+      "c1ccc2c(c1)ncc1nccn12",
+      "c1cnc2ccc(Sc3nnc4ccc(-c5cn[nH]c5)nn34)cc2c1",
+      "c1nc(NC2CCCNC2)c2cc[nH]c2n1",
+      "c1nc(Oc2ccc3[nH]ccc3c2)c2ccc(OCCCN3CCCC3)cc2n1"
+    ],
+    "matched_primary_catalog_compounds": {
+      "A-674563": [
+        "BPNUQXPIQBZCMR",
+        "BPNUQXPIQBZCMR-IBGZPJMESA-N"
+      ],
+      "AB-1010": [
+        "WJEOLQLKVOPQFV",
+        "WJEOLQLKVOPQFV-UHFFFAOYSA-N"
+      ],
+      "ABT-869": [
+        "MPVGZUGXCQEXTM",
+        "MPVGZUGXCQEXTM-UHFFFAOYSA-N"
+      ],
+      "AC220": [
+        "CVWXJKQAOSCOAB",
+        "CVWXJKQAOSCOAB-UHFFFAOYSA-N"
+      ],
+      "AMG-706": [
+        "RAHBGWKEPAQNFF",
+        "RAHBGWKEPAQNFF-UHFFFAOYSA-N"
+      ],
+      "AST-487": [
+        "ODPGGGTTYSGTGO",
+        "ODPGGGTTYSGTGO-UHFFFAOYSA-N"
+      ],
+      "AT-7519": [
+        "OVPNQJVDAFNBDN",
+        "OVPNQJVDAFNBDN-UHFFFAOYSA-N"
+      ],
+      "AZD-1152HQPA": [
+        "QYZOGCMHVIGURT",
+        "QYZOGCMHVIGURT-UHFFFAOYSA-N"
+      ],
+      "AZD-2171": [
+        "XXJWYDDUDKYVKI",
+        "XXJWYDDUDKYVKI-UHFFFAOYSA-N"
+      ],
+      "BI-2536": [
+        "XQVVPGYIWAGRNI",
+        "XQVVPGYIWAGRNI-JOCHJYFZSA-N"
+      ],
+      "BIBW-2992": [
+        "ULXXDDBFHOBEHA",
+        "ULXXDDBFHOBEHA-INIZCTEOSA-N"
+      ],
+      "BIRB-796": [
+        "MVCOAUNKQVWQHZ",
+        "MVCOAUNKQVWQHZ-UHFFFAOYSA-N"
+      ],
+      "BMS-345541": [
+        "PSPFQEBFYXJZEV",
+        "PSPFQEBFYXJZEV-UHFFFAOYSA-N"
+      ],
+      "BMS-387032/SNS-032": [
+        "OUSFTKFNBAZUKL",
+        "OUSFTKFNBAZUKL-UHFFFAOYSA-N"
+      ],
+      "BMS-540215": [
+        "WCWUXEGQKLTGDX",
+        "WCWUXEGQKLTGDX-UHFFFAOYSA-N"
+      ],
+      "CEP-701": [
+        "UIARLYUEJFELEN",
+        "UIARLYUEJFELEN-LROUJFHJSA-N"
+      ],
+      "CI-1033": [
+        "OMZCMEYTWSXEPZ",
+        "OMZCMEYTWSXEPZ-UHFFFAOYSA-N"
+      ],
+      "CI-1040": [
+        "GFMMXOIFOQCCGU",
+        "GFMMXOIFOQCCGU-UHFFFAOYSA-N"
+      ],
+      "CP-690550": [
+        "UJLAWZDWDVHWOW",
+        "UJLAWZDWDVHWOW-YPMHNXCESA-N"
+      ],
+      "Crizotinib": [
+        "KTEIFNKAUNYNJU",
+        "KTEIFNKAUNYNJU-GFCCVEGCSA-N"
+      ],
+      "Dasatinib": [
+        "ZBNZXTGUTAYRHI",
+        "ZBNZXTGUTAYRHI-UHFFFAOYSA-N"
+      ],
+      "EXEL-2880/GSK-1363089": [
+        "CXQHYVUVSFXTMY",
+        "CXQHYVUVSFXTMY-UHFFFAOYSA-N"
+      ],
+      "Erlotinib": [
+        "AAKJLRGGTJKAMG",
+        "AAKJLRGGTJKAMG-UHFFFAOYSA-N"
+      ],
+      "Flavopiridol": [
+        "BIIVYFLTOXDAOV",
+        "BIIVYFLTOXDAOV-YVEFUNNKSA-N"
+      ],
+      "GDC-0941": [
+        "LHNIIDJUOCFXAP",
+        "LHNIIDJUOCFXAP-UHFFFAOYSA-N"
+      ],
+      "GSK-1838705A": [
+        "HZTYDQRUAWIZRE",
+        "HZTYDQRUAWIZRE-UHFFFAOYSA-N"
+      ],
+      "GSK-461364A": [
+        "ZHJGWYRLJUCMRT",
+        "ZHJGWYRLJUCMRT-QGZVFWFLSA-N"
+      ],
+      "GW-2580": [
+        "MYQAUKPBNJWPIE",
+        "MYQAUKPBNJWPIE-UHFFFAOYSA-N"
+      ],
+      "Gefitinib": [
+        "XGALLCVXEZPNRQ",
+        "XGALLCVXEZPNRQ-UHFFFAOYSA-N"
+      ],
+      "HKI-272": [
+        "JWNPDZNEKVCWMY",
+        "JWNPDZNEKVCWMY-UHFFFAOYSA-N"
+      ],
+      "Imatinib": [
+        "KTUFNOKKBVMGRW",
+        "KTUFNOKKBVMGRW-UHFFFAOYSA-N"
+      ],
+      "JNJ-28312141": [
+        "GUBJNPWVIUFSTR",
+        "GUBJNPWVIUFSTR-UHFFFAOYSA-N"
+      ],
+      "Ki-20227": [
+        "ZATITKHAYUKSBY",
+        "ZATITKHAYUKSBY-UHFFFAOYSA-N"
+      ],
+      "LY-317615": [
+        "AXRCEOKUDYDWLF",
+        "AXRCEOKUDYDWLF-UHFFFAOYSA-N"
+      ],
+      "Lapatinib": [
+        "BCFGMOOMADDAQU",
+        "BCFGMOOMADDAQU-UHFFFAOYSA-N"
+      ],
+      "MLN-518": [
+        "UXXQOJXBIDBUAC",
+        "UXXQOJXBIDBUAC-UHFFFAOYSA-N"
+      ],
+      "MLN-8054": [
+        "HHFBDROWDBDFBR",
+        "HHFBDROWDBDFBR-UHFFFAOYSA-N"
+      ],
+      "Nilotinib": [
+        "HHZIURLSWUIHRB",
+        "HHZIURLSWUIHRB-UHFFFAOYSA-N"
+      ],
+      "PHA-665752": [
+        "OYONTEXKYJZFHA",
+        "OYONTEXKYJZFHA-OAQYLSRUSA-N"
+      ],
+      "PI-103": [
+        "TUVCWJQQGGETHL",
+        "TUVCWJQQGGETHL-UHFFFAOYSA-N"
+      ],
+      "PLX-4720": [
+        "YZDJQTHVDDOVHR",
+        "YZDJQTHVDDOVHR-UHFFFAOYSA-N"
+      ],
+      "PP-242": [
+        "MTICIDWIKCANDD",
+        "MTICIDWIKCANDD-UHFFFAOYSA-N"
+      ],
+      "PTK-787": [
+        "YCOYDOIWSSHVCK",
+        "YCOYDOIWSSHVCK-UHFFFAOYSA-N"
+      ],
+      "Pazopanib": [
+        "CUIHSIWYWATEQL",
+        "CUIHSIWYWATEQL-UHFFFAOYSA-N"
+      ],
+      "R406": [
+        "NHHQJBCNYHBUSI",
+        "NHHQJBCNYHBUSI-UHFFFAOYSA-N"
+      ],
+      "SB-203580": [
+        "CDMGBJANTYXAIV",
+        "CDMGBJANTYXAIV-UHFFFAOYSA-N"
+      ],
+      "SGX-523": [
+        "BCZUAADEACICHN",
+        "BCZUAADEACICHN-UHFFFAOYSA-N"
+      ],
+      "SKI-606": [
+        "UBPYILGKFZZVDX",
+        "UBPYILGKFZZVDX-UHFFFAOYSA-N"
+      ],
+      "Sorafenib": [
+        "MLDQJTXFUGDVEO",
+        "MLDQJTXFUGDVEO-UHFFFAOYSA-N"
+      ],
+      "Staurosporine": [
+        "HKSZLNNOFSGOKW",
+        "HKSZLNNOFSGOKW-FYTWVXJKSA-N"
+      ],
+      "TAE-684": [
+        "QQWUGDVOUVUTOY",
+        "QQWUGDVOUVUTOY-UHFFFAOYSA-N"
+      ],
+      "TG-101348": [
+        "JOOXLOJCABQBSG",
+        "JOOXLOJCABQBSG-UHFFFAOYSA-N"
+      ],
+      "VX-680/MK-0457": [
+        "GCIKSSRWRFVXBI",
+        "GCIKSSRWRFVXBI-UHFFFAOYSA-N"
+      ],
+      "VX-745": [
+        "VEPKQEUBKLEPRA",
+        "VEPKQEUBKLEPRA-UHFFFAOYSA-N"
+      ],
+      "Vandetanib": [
+        "UHTHHESEBZOYNR",
+        "UHTHHESEBZOYNR-UHFFFAOYSA-N"
+      ]
+    },
+    "matched_primary_measured_site_compounds": {
+      "A": 1279,
+      "B": 92
+    },
+    "panel_compounds": 72,
+    "panel_reagents": 442,
+    "primary_sites": [
+      "ABL1:E255K",
+      "ABL1:F317I",
+      "ABL1:H396P",
+      "ABL1:M351T",
+      "ABL1:Q252H",
+      "ABL1:T315I",
+      "ABL1:Y253F",
+      "BRAF:V600E",
+      "EGFR:G719C",
+      "EGFR:L858R",
+      "EGFR:L861Q",
+      "EGFR:T790M",
+      "FGFR3:G697C",
+      "FLT3:D835H",
+      "FLT3:K663Q",
+      "FLT3:N841I",
+      "FLT3:R834Q",
+      "KIT:A829P",
+      "KIT:D816H",
+      "KIT:L576P",
+      "LRRK2:G2019S",
+      "MET:M1250T",
+      "MET:Y1235D",
+      "PIK3CA:C420R",
+      "PIK3CA:E542K",
+      "PIK3CA:E545A",
+      "PIK3CA:H1047L",
+      "PIK3CA:I800L",
+      "PIK3CA:M1043I",
+      "PIK3CA:Q546K",
+      "RET:M918T",
+      "RET:V804L"
+    ],
+    "screened_blanks": 22400,
+    "site_count": 40,
+    "state_preserving_construct_pairs": {
+      "ABL1(E255K)-phosphorylated": {
+        "mutant_coord": "Sheet1!row3",
+        "site": "ABL1:E255K",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "ABL1(F317I)-nonphosphorylated": {
+        "mutant_coord": "Sheet1!row4",
+        "site": "ABL1:F317I",
+        "wt": "ABL1-nonphosphorylated",
+        "wt_coord": "Sheet1!row16"
+      },
+      "ABL1(F317I)-phosphorylated": {
+        "mutant_coord": "Sheet1!row5",
+        "site": "ABL1:F317I",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "ABL1(F317L)-nonphosphorylated": {
+        "mutant_coord": "Sheet1!row6",
+        "site": "ABL1:F317L",
+        "wt": "ABL1-nonphosphorylated",
+        "wt_coord": "Sheet1!row16"
+      },
+      "ABL1(F317L)-phosphorylated": {
+        "mutant_coord": "Sheet1!row7",
+        "site": "ABL1:F317L",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "ABL1(H396P)-nonphosphorylated": {
+        "mutant_coord": "Sheet1!row8",
+        "site": "ABL1:H396P",
+        "wt": "ABL1-nonphosphorylated",
+        "wt_coord": "Sheet1!row16"
+      },
+      "ABL1(H396P)-phosphorylated": {
+        "mutant_coord": "Sheet1!row9",
+        "site": "ABL1:H396P",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "ABL1(M351T)-phosphorylated": {
+        "mutant_coord": "Sheet1!row10",
+        "site": "ABL1:M351T",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "ABL1(Q252H)-nonphosphorylated": {
+        "mutant_coord": "Sheet1!row11",
+        "site": "ABL1:Q252H",
+        "wt": "ABL1-nonphosphorylated",
+        "wt_coord": "Sheet1!row16"
+      },
+      "ABL1(Q252H)-phosphorylated": {
+        "mutant_coord": "Sheet1!row12",
+        "site": "ABL1:Q252H",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "ABL1(T315I)-nonphosphorylated": {
+        "mutant_coord": "Sheet1!row13",
+        "site": "ABL1:T315I",
+        "wt": "ABL1-nonphosphorylated",
+        "wt_coord": "Sheet1!row16"
+      },
+      "ABL1(T315I)-phosphorylated": {
+        "mutant_coord": "Sheet1!row14",
+        "site": "ABL1:T315I",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "ABL1(Y253F)-phosphorylated": {
+        "mutant_coord": "Sheet1!row15",
+        "site": "ABL1:Y253F",
+        "wt": "ABL1-phosphorylated",
+        "wt_coord": "Sheet1!row17"
+      },
+      "BRAF(V600E)": {
+        "mutant_coord": "Sheet1!row47",
+        "site": "BRAF:V600E",
+        "wt": "BRAF",
+        "wt_coord": "Sheet1!row46"
+      },
+      "EGFR(G719C)": {
+        "mutant_coord": "Sheet1!row116",
+        "site": "EGFR:G719C",
+        "wt": "EGFR",
+        "wt_coord": "Sheet1!row114"
+      },
+      "EGFR(G719S)": {
+        "mutant_coord": "Sheet1!row117",
+        "site": "EGFR:G719S",
+        "wt": "EGFR",
+        "wt_coord": "Sheet1!row114"
+      },
+      "EGFR(L858R)": {
+        "mutant_coord": "Sheet1!row121",
+        "site": "EGFR:L858R",
+        "wt": "EGFR",
+        "wt_coord": "Sheet1!row114"
+      },
+      "EGFR(L861Q)": {
+        "mutant_coord": "Sheet1!row123",
+        "site": "EGFR:L861Q",
+        "wt": "EGFR",
+        "wt_coord": "Sheet1!row114"
+      },
+      "EGFR(T790M)": {
+        "mutant_coord": "Sheet1!row125",
+        "site": "EGFR:T790M",
+        "wt": "EGFR",
+        "wt_coord": "Sheet1!row114"
+      },
+      "FGFR3(G697C)": {
+        "mutant_coord": "Sheet1!row156",
+        "site": "FGFR3:G697C",
+        "wt": "FGFR3",
+        "wt_coord": "Sheet1!row155"
+      },
+      "FLT3(D835H)": {
+        "mutant_coord": "Sheet1!row161",
+        "site": "FLT3:D835H",
+        "wt": "FLT3",
+        "wt_coord": "Sheet1!row160"
+      },
+      "FLT3(D835Y)": {
+        "mutant_coord": "Sheet1!row162",
+        "site": "FLT3:D835Y",
+        "wt": "FLT3",
+        "wt_coord": "Sheet1!row160"
+      },
+      "FLT3(K663Q)": {
+        "mutant_coord": "Sheet1!row164",
+        "site": "FLT3:K663Q",
+        "wt": "FLT3",
+        "wt_coord": "Sheet1!row160"
+      },
+      "FLT3(N841I)": {
+        "mutant_coord": "Sheet1!row165",
+        "site": "FLT3:N841I",
+        "wt": "FLT3",
+        "wt_coord": "Sheet1!row160"
+      },
+      "FLT3(R834Q)": {
+        "mutant_coord": "Sheet1!row166",
+        "site": "FLT3:R834Q",
+        "wt": "FLT3",
+        "wt_coord": "Sheet1!row160"
+      },
+      "KIT(A829P)": {
+        "mutant_coord": "Sheet1!row203",
+        "site": "KIT:A829P",
+        "wt": "KIT",
+        "wt_coord": "Sheet1!row202"
+      },
+      "KIT(D816H)": {
+        "mutant_coord": "Sheet1!row204",
+        "site": "KIT:D816H",
+        "wt": "KIT",
+        "wt_coord": "Sheet1!row202"
+      },
+      "KIT(D816V)": {
+        "mutant_coord": "Sheet1!row205",
+        "site": "KIT:D816V",
+        "wt": "KIT",
+        "wt_coord": "Sheet1!row202"
+      },
+      "KIT(L576P)": {
+        "mutant_coord": "Sheet1!row206",
+        "site": "KIT:L576P",
+        "wt": "KIT",
+        "wt_coord": "Sheet1!row202"
+      },
+      "KIT(V559D)": {
+        "mutant_coord": "Sheet1!row207",
+        "site": "KIT:V559D",
+        "wt": "KIT",
+        "wt_coord": "Sheet1!row202"
+      },
+      "LRRK2(G2019S)": {
+        "mutant_coord": "Sheet1!row218",
+        "site": "LRRK2:G2019S",
+        "wt": "LRRK2",
+        "wt_coord": "Sheet1!row217"
+      },
+      "MET(M1250T)": {
+        "mutant_coord": "Sheet1!row248",
+        "site": "MET:M1250T",
+        "wt": "MET",
+        "wt_coord": "Sheet1!row247"
+      },
+      "MET(Y1235D)": {
+        "mutant_coord": "Sheet1!row249",
+        "site": "MET:Y1235D",
+        "wt": "MET",
+        "wt_coord": "Sheet1!row247"
+      },
+      "PIK3CA(C420R)": {
+        "mutant_coord": "Sheet1!row311",
+        "site": "PIK3CA:C420R",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(E542K)": {
+        "mutant_coord": "Sheet1!row312",
+        "site": "PIK3CA:E542K",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(E545A)": {
+        "mutant_coord": "Sheet1!row313",
+        "site": "PIK3CA:E545A",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(E545K)": {
+        "mutant_coord": "Sheet1!row314",
+        "site": "PIK3CA:E545K",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(H1047L)": {
+        "mutant_coord": "Sheet1!row315",
+        "site": "PIK3CA:H1047L",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(H1047Y)": {
+        "mutant_coord": "Sheet1!row316",
+        "site": "PIK3CA:H1047Y",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(I800L)": {
+        "mutant_coord": "Sheet1!row317",
+        "site": "PIK3CA:I800L",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(M1043I)": {
+        "mutant_coord": "Sheet1!row318",
+        "site": "PIK3CA:M1043I",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "PIK3CA(Q546K)": {
+        "mutant_coord": "Sheet1!row319",
+        "site": "PIK3CA:Q546K",
+        "wt": "PIK3CA",
+        "wt_coord": "Sheet1!row310"
+      },
+      "RET(M918T)": {
+        "mutant_coord": "Sheet1!row358",
+        "site": "RET:M918T",
+        "wt": "RET",
+        "wt_coord": "Sheet1!row357"
+      },
+      "RET(V804L)": {
+        "mutant_coord": "Sheet1!row359",
+        "site": "RET:V804L",
+        "wt": "RET",
+        "wt_coord": "Sheet1!row357"
+      },
+      "RET(V804M)": {
+        "mutant_coord": "Sheet1!row360",
+        "site": "RET:V804M",
+        "wt": "RET",
+        "wt_coord": "Sheet1!row357"
+      }
+    },
+    "total_construct_pairs": 45,
+    "within_endpoint": {
+      "compound_pairs": 115020,
+      "concordant": 17640,
+      "jointly_identifiable_orders": 21289,
+      "reversed": 3489,
+      "ties": 160
+    }
+  },
+  "karaman": {
+    "affinity_cells": 2996,
+    "matched_catalog_scaffolds": [
+      "O=C(Cc1cc(Nc2ncnc3ccccc23)n[nH]1)Nc1ccccc1",
+      "O=C(Nc1ccc(CN2CCNCC2)cc1)Nc1ccc(Oc2ccncn2)cc1",
+      "O=C(Nc1ccc(OCCN2CCOCC2)c2ccccc12)Nc1ccnn1-c1ccccc1",
+      "O=C(Nc1ccc(Sc2nc(Nc3cc[nH]n3)cc(N3CCNCC3)n2)cc1)C1CC1",
+      "O=C(Nc1ccc2c(c1)NCC2)c1cccnc1NCc1ccncc1",
+      "O=C(Nc1cccc(Nc2nccc(-c3cccnc3)n2)c1)c1ccc(CN2CCNCC2)cc1",
+      "O=C(Nc1ccccc1)N1CCN(c2ncnc3cc(OCCCN4CCCCC4)ccc23)CC1",
+      "O=C(Nc1ccccc1)Nc1ccc(-c2cccc3[nH]ncc23)cc1",
+      "O=C(Nc1ccccc1)Nc1ccc(Oc2ccncc2)cc1",
+      "O=C(Nc1ccccc1)c1cnc(Nc2cc(N3CCNCC3)ncn2)s1",
+      "O=C(Nc1ncc(SCc2ncco2)s1)C1CCNCC1",
+      "O=C(c1ccccc1)n1cnc(Nc2ccccc2)n1",
+      "O=C1NCc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCCC3O1",
+      "O=c1cc(-c2ccccc2)oc2c(C3CCNCC3)cccc12",
+      "O=c1ncn2nc(Sc3ccccc3)ccc2c1-c1ccccc1",
+      "c1ccc(-c2nc(-c3ccccc3)c(-c3ccncc3)[nH]2)cc1",
+      "c1ccc(-c2nc(-c3ccccn3)c(-c3ccc4c(c3)OCO4)[nH]2)cc1",
+      "c1ccc(-c2nc(N3CCOCC3)c3oc4ncccc4c3n2)cc1",
+      "c1ccc(CNc2ncnc3[nH]cnc23)cc1",
+      "c1ccc(COc2ccc(Cc3cncnc3)cc2)cc1",
+      "c1ccc(COc2ccc(Nc3ncnc4ccc(-c5ccco5)cc34)cc2)cc1",
+      "c1ccc(Nc2ccnc3ccccc23)cc1",
+      "c1ccc(Nc2ncc3c(n2)-c2ccccc2C(c2ccccc2)=NC3)cc1",
+      "c1ccc(Nc2nccc(Nc3ccc4c[nH]nc4c3)n2)cc1",
+      "c1ccc(Nc2ncnc3cc(OCC4CCNCC4)ccc23)cc1",
+      "c1ccc(Nc2ncnc3cc(OCCCN4CCOCC4)ccc23)cc1",
+      "c1ccc(Nc2ncnc3ccc(OCCCN4CCOCC4)cc23)cc1",
+      "c1ccc(Nc2ncnc3ccccc23)cc1",
+      "c1ccc(Nc2nnc(Cc3ccncc3)c3ccccc23)cc1",
+      "c1nc(NC2CCCNC2)c2cc[nH]c2n1"
+    ],
+    "matched_primary_catalog_compounds": {
+      "ABT-869": [
+        "MPVGZUGXCQEXTM",
+        "MPVGZUGXCQEXTM-UHFFFAOYSA-N"
+      ],
+      "AMG-706": [
+        "RAHBGWKEPAQNFF",
+        "RAHBGWKEPAQNFF-UHFFFAOYSA-N"
+      ],
+      "AST-487": [
+        "ODPGGGTTYSGTGO",
+        "ODPGGGTTYSGTGO-UHFFFAOYSA-N"
+      ],
+      "AZD-1152HQPA": [
+        "QYZOGCMHVIGURT",
+        "QYZOGCMHVIGURT-UHFFFAOYSA-N"
+      ],
+      "BIRB-796": [
+        "MVCOAUNKQVWQHZ",
+        "MVCOAUNKQVWQHZ-UHFFFAOYSA-N"
+      ],
+      "BMS-387032/SNS-032": [
+        "OUSFTKFNBAZUKL",
+        "OUSFTKFNBAZUKL-UHFFFAOYSA-N"
+      ],
+      "CI-1033": [
+        "OMZCMEYTWSXEPZ",
+        "OMZCMEYTWSXEPZ-UHFFFAOYSA-N"
+      ],
+      "CP-690550": [
+        "UJLAWZDWDVHWOW",
+        "UJLAWZDWDVHWOW-YPMHNXCESA-N"
+      ],
+      "Dasatinib": [
+        "ZBNZXTGUTAYRHI",
+        "ZBNZXTGUTAYRHI-UHFFFAOYSA-N"
+      ],
+      "EKB-569": [
+        "WVUNYSQLFKLYNI",
+        "WVUNYSQLFKLYNI-UHFFFAOYSA-N"
+      ],
+      "Erlotinib": [
+        "AAKJLRGGTJKAMG",
+        "AAKJLRGGTJKAMG-UHFFFAOYSA-N"
+      ],
+      "Flavopiridol": [
+        "BIIVYFLTOXDAOV",
+        "BIIVYFLTOXDAOV-YVEFUNNKSA-N"
+      ],
+      "GW-2580": [
+        "MYQAUKPBNJWPIE",
+        "MYQAUKPBNJWPIE-UHFFFAOYSA-N"
+      ],
+      "GW-786034": [
+        "CUIHSIWYWATEQL",
+        "CUIHSIWYWATEQL-UHFFFAOYSA-N"
+      ],
+      "Gefitinib": [
+        "XGALLCVXEZPNRQ",
+        "XGALLCVXEZPNRQ-UHFFFAOYSA-N"
+      ],
+      "Imatinib": [
+        "KTUFNOKKBVMGRW",
+        "KTUFNOKKBVMGRW-UHFFFAOYSA-N"
+      ],
+      "JNJ-7706621": [
+        "KDKUVYLMPJIGKA",
+        "KDKUVYLMPJIGKA-UHFFFAOYSA-N"
+      ],
+      "Lapatinib": [
+        "BCFGMOOMADDAQU",
+        "BCFGMOOMADDAQU-UHFFFAOYSA-N"
+      ],
+      "MLN-518": [
+        "UXXQOJXBIDBUAC",
+        "UXXQOJXBIDBUAC-UHFFFAOYSA-N"
+      ],
+      "MLN-8054": [
+        "HHFBDROWDBDFBR",
+        "HHFBDROWDBDFBR-UHFFFAOYSA-N"
+      ],
+      "PI-103": [
+        "TUVCWJQQGGETHL",
+        "TUVCWJQQGGETHL-UHFFFAOYSA-N"
+      ],
+      "PTK-787": [
+        "YCOYDOIWSSHVCK",
+        "YCOYDOIWSSHVCK-UHFFFAOYSA-N"
+      ],
+      "Roscovitine/CYC-202": [
+        "BTIHMVBBUGXLCJ",
+        "BTIHMVBBUGXLCJ-OAHLLOKOSA-N"
+      ],
+      "SB-202190": [
+        "QHKYPYXTTXKZST",
+        "QHKYPYXTTXKZST-UHFFFAOYSA-N"
+      ],
+      "SB-203580": [
+        "CDMGBJANTYXAIV",
+        "CDMGBJANTYXAIV-UHFFFAOYSA-N"
+      ],
+      "SB-431542": [
+        "FHYUGAJXYORMHI",
+        "FHYUGAJXYORMHI-UHFFFAOYSA-N"
+      ],
+      "Sorafenib": [
+        "MLDQJTXFUGDVEO",
+        "MLDQJTXFUGDVEO-UHFFFAOYSA-N"
+      ],
+      "Staurosporine": [
+        "HKSZLNNOFSGOKW",
+        "HKSZLNNOFSGOKW-FYTWVXJKSA-N"
+      ],
+      "VX-680/MK-0457": [
+        "GCIKSSRWRFVXBI",
+        "GCIKSSRWRFVXBI-UHFFFAOYSA-N"
+      ],
+      "VX-745": [
+        "VEPKQEUBKLEPRA",
+        "VEPKQEUBKLEPRA-UHFFFAOYSA-N"
+      ],
+      "ZD-6474": [
+        "UHTHHESEBZOYNR",
+        "UHTHHESEBZOYNR-UHFFFAOYSA-N"
+      ]
+    },
+    "matched_primary_measured_site_compounds": {
+      "A": 364,
+      "B": 8
+    },
+    "panel_compounds": 38,
+    "panel_reagents": 317,
+    "primary_sites": [
+      "ABL1:E255K",
+      "ABL1:H396P",
+      "ABL1:M351T",
+      "ABL1:Q252H",
+      "ABL1:T315I",
+      "ABL1:Y253F",
+      "BRAF:V600E",
+      "EGFR:G719C",
+      "EGFR:L858R",
+      "EGFR:L861Q",
+      "FGFR3:G697C",
+      "FLT3:D835H",
+      "FLT3:N841I",
+      "RET:M918T"
+    ],
+    "screened_blanks": 9050,
+    "site_count": 19,
+    "state_preserving_construct_pairs": {
+      "ABL1(E255K)": {
+        "mutant_coord": [
+          "p8.r3",
+          "p11.r3",
+          "p14.r3",
+          "p17.r3",
+          "p20.r3"
+        ],
+        "site": "ABL1:E255K",
+        "wt": "ABL1",
+        "wt_coord": [
+          "p8.r2",
+          "p11.r2",
+          "p14.r2",
+          "p17.r2",
+          "p20.r2"
+        ]
+      },
+      "ABL1(H396P)": {
+        "mutant_coord": [
+          "p8.r4",
+          "p11.r4",
+          "p14.r4",
+          "p17.r4",
+          "p20.r4"
+        ],
+        "site": "ABL1:H396P",
+        "wt": "ABL1",
+        "wt_coord": [
+          "p8.r2",
+          "p11.r2",
+          "p14.r2",
+          "p17.r2",
+          "p20.r2"
+        ]
+      },
+      "ABL1(M351T)": {
+        "mutant_coord": [
+          "p8.r5",
+          "p11.r5",
+          "p14.r5",
+          "p17.r5",
+          "p20.r5"
+        ],
+        "site": "ABL1:M351T",
+        "wt": "ABL1",
+        "wt_coord": [
+          "p8.r2",
+          "p11.r2",
+          "p14.r2",
+          "p17.r2",
+          "p20.r2"
+        ]
+      },
+      "ABL1(Q252H)": {
+        "mutant_coord": [
+          "p8.r6",
+          "p11.r6",
+          "p14.r6",
+          "p17.r6",
+          "p20.r6"
+        ],
+        "site": "ABL1:Q252H",
+        "wt": "ABL1",
+        "wt_coord": [
+          "p8.r2",
+          "p11.r2",
+          "p14.r2",
+          "p17.r2",
+          "p20.r2"
+        ]
+      },
+      "ABL1(T315I)": {
+        "mutant_coord": [
+          "p8.r7",
+          "p11.r7",
+          "p14.r7",
+          "p17.r7",
+          "p20.r7"
+        ],
+        "site": "ABL1:T315I",
+        "wt": "ABL1",
+        "wt_coord": [
+          "p8.r2",
+          "p11.r2",
+          "p14.r2",
+          "p17.r2",
+          "p20.r2"
+        ]
+      },
+      "ABL1(Y253F)": {
+        "mutant_coord": [
+          "p8.r8",
+          "p11.r8",
+          "p14.r8",
+          "p17.r8",
+          "p20.r8"
+        ],
+        "site": "ABL1:Y253F",
+        "wt": "ABL1",
+        "wt_coord": [
+          "p8.r2",
+          "p11.r2",
+          "p14.r2",
+          "p17.r2",
+          "p20.r2"
+        ]
+      },
+      "BRAF(V600E)": {
+        "mutant_coord": [
+          "p8.r35",
+          "p11.r35",
+          "p14.r35",
+          "p17.r35",
+          "p20.r35"
+        ],
+        "site": "BRAF:V600E",
+        "wt": "BRAF",
+        "wt_coord": [
+          "p8.r34",
+          "p11.r34",
+          "p14.r34",
+          "p17.r34",
+          "p20.r34"
+        ]
+      },
+      "EGFR(G719C)": {
+        "mutant_coord": [
+          "p8.r90",
+          "p11.r90",
+          "p14.r90",
+          "p17.r90",
+          "p20.r90"
+        ],
+        "site": "EGFR:G719C",
+        "wt": "EGFR",
+        "wt_coord": [
+          "p8.r88",
+          "p11.r88",
+          "p14.r88",
+          "p17.r88",
+          "p20.r88"
+        ]
+      },
+      "EGFR(G719S)": {
+        "mutant_coord": [
+          "p8.r91",
+          "p11.r91",
+          "p14.r91",
+          "p17.r91",
+          "p20.r91"
+        ],
+        "site": "EGFR:G719S",
+        "wt": "EGFR",
+        "wt_coord": [
+          "p8.r88",
+          "p11.r88",
+          "p14.r88",
+          "p17.r88",
+          "p20.r88"
+        ]
+      },
+      "EGFR(L858R)": {
+        "mutant_coord": [
+          "p8.r95",
+          "p11.r95",
+          "p14.r95",
+          "p17.r95",
+          "p20.r95"
+        ],
+        "site": "EGFR:L858R",
+        "wt": "EGFR",
+        "wt_coord": [
+          "p8.r88",
+          "p11.r88",
+          "p14.r88",
+          "p17.r88",
+          "p20.r88"
+        ]
+      },
+      "EGFR(L861Q)": {
+        "mutant_coord": [
+          "p8.r96",
+          "p11.r96",
+          "p14.r96",
+          "p17.r96",
+          "p20.r96"
+        ],
+        "site": "EGFR:L861Q",
+        "wt": "EGFR",
+        "wt_coord": [
+          "p8.r88",
+          "p11.r88",
+          "p14.r88",
+          "p17.r88",
+          "p20.r88"
+        ]
+      },
+      "FGFR3(G697C)": {
+        "mutant_coord": [
+          "p9.r12",
+          "p12.r12",
+          "p15.r12",
+          "p18.r12",
+          "p21.r12"
+        ],
+        "site": "FGFR3:G697C",
+        "wt": "FGFR3",
+        "wt_coord": [
+          "p9.r11",
+          "p12.r11",
+          "p15.r11",
+          "p18.r11",
+          "p21.r11"
+        ]
+      },
+      "FLT3(D835H)": {
+        "mutant_coord": [
+          "p9.r17",
+          "p12.r17",
+          "p15.r17",
+          "p18.r17",
+          "p21.r17"
+        ],
+        "site": "FLT3:D835H",
+        "wt": "FLT3",
+        "wt_coord": [
+          "p9.r16",
+          "p12.r16",
+          "p15.r16",
+          "p18.r16",
+          "p21.r16"
+        ]
+      },
+      "FLT3(D835Y)": {
+        "mutant_coord": [
+          "p9.r18",
+          "p12.r18",
+          "p15.r18",
+          "p18.r18",
+          "p21.r18"
+        ],
+        "site": "FLT3:D835Y",
+        "wt": "FLT3",
+        "wt_coord": [
+          "p9.r16",
+          "p12.r16",
+          "p15.r16",
+          "p18.r16",
+          "p21.r16"
+        ]
+      },
+      "FLT3(N841I)": {
+        "mutant_coord": [
+          "p9.r20",
+          "p12.r20",
+          "p15.r20",
+          "p18.r20",
+          "p21.r20"
+        ],
+        "site": "FLT3:N841I",
+        "wt": "FLT3",
+        "wt_coord": [
+          "p9.r16",
+          "p12.r16",
+          "p15.r16",
+          "p18.r16",
+          "p21.r16"
+        ]
+      },
+      "KIT(D816V)": {
+        "mutant_coord": [
+          "p9.r42",
+          "p12.r42",
+          "p15.r42",
+          "p18.r42",
+          "p21.r42"
+        ],
+        "site": "KIT:D816V",
+        "wt": "KIT",
+        "wt_coord": [
+          "p9.r41",
+          "p12.r41",
+          "p15.r41",
+          "p18.r41",
+          "p21.r41"
+        ]
+      },
+      "KIT(V559D)": {
+        "mutant_coord": [
+          "p9.r43",
+          "p12.r43",
+          "p15.r43",
+          "p18.r43",
+          "p21.r43"
+        ],
+        "site": "KIT:V559D",
+        "wt": "KIT",
+        "wt_coord": [
+          "p9.r41",
+          "p12.r41",
+          "p15.r41",
+          "p18.r41",
+          "p21.r41"
+        ]
+      },
+      "PIK3CA(E545K)": {
+        "mutant_coord": [
+          "p10.r8",
+          "p13.r8",
+          "p16.r8",
+          "p19.r8",
+          "p22.r8"
+        ],
+        "site": "PIK3CA:E545K",
+        "wt": "PIK3CA",
+        "wt_coord": [
+          "p10.r7",
+          "p13.r7",
+          "p16.r7",
+          "p19.r7",
+          "p22.r7"
+        ]
+      },
+      "RET(M918T)": {
+        "mutant_coord": [
+          "p10.r38",
+          "p13.r38",
+          "p16.r38",
+          "p19.r38",
+          "p22.r38"
+        ],
+        "site": "RET:M918T",
+        "wt": "RET",
+        "wt_coord": [
+          "p10.r37",
+          "p13.r37",
+          "p16.r37",
+          "p19.r37",
+          "p22.r37"
+        ]
+      }
+    },
+    "total_construct_pairs": 19,
+    "within_endpoint": {
+      "compound_pairs": 13357,
+      "concordant": 1954,
+      "jointly_identifiable_orders": 2366,
+      "reversed": 388,
+      "ties": 24
+    }
+  },
+  "sources": {
+    "davis-affinities.xls": {
+      "sha256": "e47821b2e959ff22aa6d1613b236a63fb530f0da19cfa8d45408598cf27498d7",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnbt.1990/MediaObjects/41587_2011_BFnbt1990_MOESM5_ESM.xls"
+    },
+    "davis-reagents.xls": {
+      "sha256": "69c2957c1fa1b5ba032721031af2fffe1eb896acd0723829e4500da8f75779c9",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnbt.1990/MediaObjects/41587_2011_BFnbt1990_MOESM3_ESM.xls"
+    },
+    "karaman.pdf": {
+      "sha256": "a6f57862f1cbb05183e899343c8a64f266f9e8a3426dce99869c33289064414e",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnbt1358/MediaObjects/41587_2008_BFnbt1358_MOESM2_ESM.pdf"
+    }
+  },
+  "unit": "nM"
+}

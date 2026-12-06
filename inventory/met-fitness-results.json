@@ -1,0 +1,75 @@
+{
+  "by_site": {
+    "MET:M1250T": [
+      {
+        "compound": "HMSL10194",
+        "condition": "Cabo",
+        "drug_vs_wt": null,
+        "inhibitor_specific": null,
+        "panel": "A",
+        "vehicle_vs_wt": null
+      },
+      {
+        "compound": "HMSL10577",
+        "condition": "Crizo",
+        "drug_vs_wt": null,
+        "inhibitor_specific": null,
+        "panel": "A",
+        "vehicle_vs_wt": null
+      },
+      {
+        "compound": "HMSL12061",
+        "condition": "Tepo",
+        "drug_vs_wt": null,
+        "inhibitor_specific": null,
+        "panel": "A",
+        "vehicle_vs_wt": null
+      }
+    ],
+    "MET:Y1235D": [
+      {
+        "compound": "HMSL10194",
+        "condition": "Cabo",
+        "drug_vs_wt": -4.88335752484725,
+        "inhibitor_specific": -0.4496169398597507,
+        "panel": "A",
+        "vehicle_vs_wt": -4.4337405849875
+      },
+      {
+        "compound": "HMSL10577",
+        "condition": "Crizo",
+        "drug_vs_wt": -4.920017372685001,
+        "inhibitor_specific": -0.48627678769750116,
+        "panel": "A",
+        "vehicle_vs_wt": -4.4337405849875
+      },
+      {
+        "compound": "HMSL12061",
+        "condition": "Tepo",
+        "drug_vs_wt": -4.453045020755,
+        "inhibitor_specific": -0.019304435767500294,
+        "panel": "A",
+        "vehicle_vs_wt": -4.4337405849875
+      }
+    ]
+  },
+  "crosswalk_sha256": "bb46471cf737f105280f2ecdbb12470005343a86146eb7845127918403438841",
+  "discordant_pairs": 0,
+  "estimable": false,
+  "genes": 1,
+  "informative_conditions": [
+    "Cabo",
+    "Crizo",
+    "Tepo"
+  ],
+  "informative_scaffolds": 3,
+  "informative_site_conditions": 3,
+  "informative_sites": [
+    "MET:Y1235D"
+  ],
+  "matched_primary_site_conditions": 6,
+  "matched_shortlisted_B_targets": 0,
+  "matches_with_missing_contact": 2,
+  "shared_minus_discordant": null,
+  "shared_pairs": 0
+}

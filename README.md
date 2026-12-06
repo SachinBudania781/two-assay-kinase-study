@@ -273,3 +273,32 @@ python -m kinase_study.apsel_repeat predict ../apsel ../apsel/prediction-2.json 
 python -m kinase_study.apsel_repeat freeze ../apsel ../apsel/prediction-freeze.json
 python -m kinase_study.apsel_repeat grade ../apsel ../apsel/results.json
 ```
+
+**43. Compare Harvard at 1 and 10 µM.** We rebuilt the 10 µM purchase and target menus using the primary reagent matches, original exclusion flags, and measured Mills compound exclusions. All 11 test sites still produced a six-compound shortlist. Every set changed, and the median WT span across the six compounds fell from 92 to 2.5 percentage points. The 10 µM spans ranged from 0 to 5.4 points, consistent with a ceiling among the strongest WT readings. [Harvard native archive](https://lincs.hms.harvard.edu/_static/db/prod-20200624/kinomescan.html) · [Shortlists, WT ranges, omissions, and source coordinates](inventory/harvard-dose-actions.json)
+
+We matched the doses by exact site, compound parent, full chemical identity, workbook, and compound batch. The test comparison retained three compounds per site, or 33 compound pairs across the 11 sites. WT order agreed across doses on all 33 pairs. Mutant order agreed at 71.2% and rankings by mutant-minus-WT change agreed at 81.8%, using half credit for ties. The development results were 78.7%, 78.4%, and 64.0% over 70 compound pairs, with equal weight per site. No site had six matched compounds, so these are within-campaign dose comparisons. [Results by site](inventory/harvard-dose-results.json)
+
+**44. Check Davis and Karaman affinity.** We matched the native WT and mutant reagent labels, RefSeq accession, and recorded state within each panel. We used −log10 molar Kd. A screened blank can describe either weak binding or a screen-negative result, so we left it unresolved. The order of a censored pair is scored only when its bounds force a strict direction. [Davis supplements](https://doi.org/10.1038/nbt.1990) · [Karaman supplements](https://doi.org/10.1038/nbt1358)
+
+| Native affinity panel | Assays × compounds | Matched WT–mutant constructs (sites) | Compound pairs with both orders identifiable | Reversed strict orders |
+| --- | ---: | ---: | ---: | ---: |
+| Davis | 442 × 72 | 45 (40) | 21,289 | 3,489 |
+| Karaman | 317 × 38 | 19 (19) | 2,366 | 388 |
+
+The panels share 32 named compounds after alias matching and 19 exact substitutions. Among matched reagent labels and RefSeq accession bases, 2,052 of 2,093 paired numeric cells have exactly the same affinity. We treat that overlap as likely reuse of reported measurements. The supplements lack run identifiers to trace individual records. Davis derivatives such as DeepDTA are copies for lineage purposes. Compound and site overlaps with Mills and Harvard are listed separately because those primary measurements use percent control. Karaman has no WT–mutant site with six quantified compounds unique to its panel. The registered disjoint-menu transfer estimate is unavailable. [Affinity audit and compound crosswalk](inventory/affinity-extension.json) · [DeepDTA data lineage](https://pmc.ncbi.nlm.nih.gov/articles/PMC6129291/)
+
+**45. Match MET cellular fitness.** We froze exact parent InChIKeys and amino-acid substitutions before reading scores from the authors’ exon-14-retaining TPR-MET dataset. Three inhibitor conditions matched the primary Mills menus at both MET substitutions. Y1235D had all four readings needed for each comparison. We subtracted the same-residue synonymous fitness under drug and made the same adjustment under DMSO, then subtracted the two differences. M1250T had no same-residue synonymous reference in the released table. [Study and data](https://doi.org/10.7554/eLife.101882.3) · [Frozen crosswalk and native row IDs](inventory/met-fitness-crosswalk.json)
+
+For Y1235D, the vehicle-adjusted fitness differences were −0.450 for cabozantinib, −0.486 for crizotinib, and −0.019 for tepotinib in the published fitness units. Positive values would indicate relative growth under inhibitor. None of the cellular inhibitors matched a shortlisted Harvard target at either site, so there were no target pairs for the shared-contact versus discordant contrast. [MET results](inventory/met-fitness-results.json)
+
+For the affinity replay, save the three original files listed in the [affinity audit](inventory/affinity-extension.json) with their listed names in `../external`. For MET, save [the pinned authors’ TSV](https://github.com/fraser-lab/MET_kinase_Inhibitor_DMS/blob/c2052b97e12859e71cebd4ccd947c02e1084bc51/WT_rosace_effect_all.tsv) in the same directory. The extensions check the source digests or the published comparison rosters before grading.
+
+```sh
+python -m kinase_study.harvard_dose ingest ../kinase-data
+python -m kinase_study.harvard_dose plan ../kinase-data ../external/harvard-plan.json
+python -m kinase_study.harvard_dose grade ../kinase-data ../external/harvard-results.json
+python -m pip install pdfplumber==0.11.8
+python -m kinase_study.affinity_extension ../kinase-data ../external ../external/affinity-results.json
+python -m kinase_study.met_fitness plan ../kinase-data ../external/WT_rosace_effect_all.tsv ../external/met-plan.json
+python -m kinase_study.met_fitness grade ../kinase-data ../external/WT_rosace_effect_all.tsv ../external/met-results.json
+```
