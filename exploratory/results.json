@@ -1,0 +1,4916 @@
+{
+  "native_targets_verified": 66,
+  "registered_references": {
+    "chemistry": {
+      "fixed_b": {
+        "hidden_brier": {
+          "mean": 0.09122452650760866,
+          "n": 66
+        },
+        "mean_credit": 10.772727272727273,
+        "total_credit": 118.5
+      },
+      "gated": {
+        "hidden_brier": {
+          "mean": 0.08858355775834188,
+          "n": 66
+        },
+        "mean_credit": 10.318181818181818,
+        "total_credit": 113.5
+      },
+      "own_a": {
+        "hidden_brier": {
+          "mean": 0.11304028815043213,
+          "n": 165
+        },
+        "mean_credit": 11.5,
+        "total_credit": 126.5
+      },
+      "own_b": {
+        "hidden_brier": {
+          "mean": 0.08858355775834188,
+          "n": 66
+        },
+        "mean_credit": 10.318181818181818,
+        "total_credit": 113.5
+      }
+    },
+    "chemistry_rank": {
+      "fixed_b": {
+        "hidden_brier": {
+          "mean": 0.09255273239985964,
+          "n": 66
+        },
+        "mean_credit": 11.227272727272727,
+        "total_credit": 123.5
+      },
+      "gated": {
+        "hidden_brier": {
+          "mean": 0.09109562567793518,
+          "n": 66
+        },
+        "mean_credit": 10.5,
+        "total_credit": 115.5
+      },
+      "own_a": {
+        "hidden_brier": {
+          "mean": 0.10417338006862296,
+          "n": 165
+        },
+        "mean_credit": 12.045454545454545,
+        "total_credit": 132.5
+      },
+      "own_b": {
+        "hidden_brier": {
+          "mean": 0.09109562567793518,
+          "n": 66
+        },
+        "mean_credit": 10.5,
+        "total_credit": 115.5
+      }
+    },
+    "contact": {
+      "fixed_b": {
+        "hidden_brier": {
+          "mean": 0.09050895259037889,
+          "n": 66
+        },
+        "mean_credit": 10.590909090909092,
+        "total_credit": 116.5
+      },
+      "gated": {
+        "hidden_brier": {
+          "mean": 0.0877382795465733,
+          "n": 66
+        },
+        "mean_credit": 12.136363636363637,
+        "total_credit": 133.5
+      },
+      "own_a": {
+        "hidden_brier": {
+          "mean": 0.11245000558051486,
+          "n": 165
+        },
+        "mean_credit": 12.181818181818182,
+        "total_credit": 134.0
+      },
+      "own_b": {
+        "hidden_brier": {
+          "mean": 0.0877382795465733,
+          "n": 66
+        },
+        "mean_credit": 12.136363636363637,
+        "total_credit": 133.5
+      }
+    },
+    "main": {
+      "fixed_b": {
+        "hidden_brier": {
+          "mean": 0.09116678297520273,
+          "n": 66
+        },
+        "mean_credit": 10.954545454545455,
+        "total_credit": 120.5
+      },
+      "gated": {
+        "hidden_brier": {
+          "mean": 0.09116678297520273,
+          "n": 66
+        },
+        "mean_credit": 10.954545454545455,
+        "total_credit": 120.5
+      },
+      "own_a": {
+        "hidden_brier": {
+          "mean": 0.1077379356613397,
+          "n": 165
+        },
+        "mean_credit": 12.227272727272727,
+        "total_credit": 134.5
+      },
+      "own_b": {
+        "hidden_brier": {
+          "mean": 0.09116678297520273,
+          "n": 66
+        },
+        "mean_credit": 10.954545454545455,
+        "total_credit": 120.5
+      }
+    },
+    "scaffold_held_out": {
+      "fixed_b": {
+        "hidden_brier": {
+          "mean": 0.09232658876333612,
+          "n": 66
+        },
+        "mean_credit": 10.954545454545455,
+        "total_credit": 120.5
+      },
+      "gated": {
+        "hidden_brier": {
+          "mean": 0.09232658876333612,
+          "n": 66
+        },
+        "mean_credit": 10.954545454545455,
+        "total_credit": 120.5
+      },
+      "own_a": {
+        "hidden_brier": {
+          "mean": 0.10703652941776383,
+          "n": 165
+        },
+        "mean_credit": 12.318181818181818,
+        "total_credit": 135.5
+      },
+      "own_b": {
+        "hidden_brier": {
+          "mean": 0.09232658876333612,
+          "n": 66
+        },
+        "mean_credit": 10.954545454545455,
+        "total_credit": 120.5
+      }
+    },
+    "wt": {
+      "fixed_b": {
+        "hidden_brier": {
+          "mean": 0.09793602358528883,
+          "n": 66
+        },
+        "mean_credit": 12.5,
+        "total_credit": 137.5
+      },
+      "gated": {
+        "hidden_brier": {
+          "mean": 0.1024309705772879,
+          "n": 66
+        },
+        "mean_credit": 12.227272727272727,
+        "total_credit": 134.5
+      },
+      "own_a": {
+        "hidden_brier": {
+          "mean": 0.10666098213579027,
+          "n": 165
+        },
+        "mean_credit": 11.636363636363637,
+        "total_credit": 128.0
+      },
+      "own_b": {
+        "hidden_brier": {
+          "mean": 0.1024309705772879,
+          "n": 66
+        },
+        "mean_credit": 12.227272727272727,
+        "total_credit": 134.5
+      }
+    }
+  },
+  "replay": {
+    "esm/best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.803030303030303,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10684342354870206,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "observed": 0.0,
+          "predicted": 0.04041219749858283,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 10,
+          "observed": 0.15,
+          "predicted": 0.31951208338668957,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 76,
+          "observed": 0.4473684210526316,
+          "predicted": 0.47498395966392953,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "observed": 0.5555555555555556,
+          "predicted": 0.7212839289665213,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 43,
+          "observed": 1.0,
+          "predicted": 0.9924434582157522,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.10684342354870206,
+          "mean_pair_credit": 0.803030303030303,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.045454545454545,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 12.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 8.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L194463"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L232283"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264585"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L205535"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L250905"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6819"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6823"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6827"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6835"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6843"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6847"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L163689"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 132.5
+    },
+    "esm/fixed_best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8090909090909091,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10667998065395762,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "observed": 0.0,
+          "predicted": 0.03821092764172448,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 11,
+          "observed": 0.22727272727272727,
+          "predicted": 0.32474895569699647,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 75,
+          "observed": 0.44,
+          "predicted": 0.4792576808712754,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "observed": 0.5555555555555556,
+          "predicted": 0.717032590542594,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 43,
+          "observed": 1.0,
+          "predicted": 0.9925930416178262,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.1066799806539576,
+          "mean_pair_credit": 0.8090909090909091,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.136363636363637,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 13.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 8.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42207"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42211"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L69889"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L183379"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L106975"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10507"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10511"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10515"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10523"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10531"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10535"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10539"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 133.5
+    },
+    "esm/fixed_optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8106060606060606,
+          "n": 66
+        },
+        {
+          "mean": 0.6761363636363636,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.0917938739325717,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.04902651488856786,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "observed": 0.16666666666666666,
+          "predicted": 0.34701757016531837,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.35294117647058826,
+          "predicted": 0.4991883977074876,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 6,
+          "observed": 0.4166666666666667,
+          "predicted": 0.7845520518559229,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9802486944188183,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.0917938739325717,
+          "mean_pair_credit": 0.8106060606060606,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 11.227272727272727,
+      "per_site_credit": {
+        "FLT3:K663Q": 13.5,
+        "FLT3:N841I": 10.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 9.5,
+        "PIK3CA:Q546K": 12.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H137"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H138"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20334_HMSL10429_kinomescan.xls",
+            "Data!H312"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 11,
+      "total_credit": 123.5
+    },
+    "esm/gated": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7878787878787878,
+          "n": 66
+        },
+        {
+          "mean": 0.6477272727272727,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.08873610846713363,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.05243864181648204,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 5,
+          "observed": 0.2,
+          "predicted": 0.3459254915860272,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.4411764705882353,
+          "predicted": 0.5004590829867556,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 7,
+          "observed": 0.5,
+          "predicted": 0.7636776464225268,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9807133136780963,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.08873610846713363,
+          "mean_pair_credit": 0.7878787878787878,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.863636363636363,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 13.5,
+        "PIK3CA:Q546K": 13.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 6,
+      "total_credit": 119.5
+    },
+    "esm/optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7878787878787878,
+          "n": 66
+        },
+        {
+          "mean": 0.6477272727272727,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.08873610846713363,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.05243864181648204,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 5,
+          "observed": 0.2,
+          "predicted": 0.3459254915860272,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.4411764705882353,
+          "predicted": 0.5004590829867556,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 7,
+          "observed": 0.5,
+          "predicted": 0.7636776464225268,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9807133136780963,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.08873610846713363,
+          "mean_pair_credit": 0.7878787878787878,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.863636363636363,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 13.5,
+        "PIK3CA:Q546K": 13.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 6,
+      "total_credit": 119.5
+    },
+    "permuted/best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8090909090909091,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10665338146059884,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "observed": 0.0,
+          "predicted": 0.04076326144885805,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 10,
+          "observed": 0.15,
+          "predicted": 0.31937908849742663,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 76,
+          "observed": 0.4473684210526316,
+          "predicted": 0.4745143674158582,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "observed": 0.5555555555555556,
+          "predicted": 0.7160035090768333,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 43,
+          "observed": 1.0,
+          "predicted": 0.9923068687728862,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.10665338146059883,
+          "mean_pair_credit": 0.8090909090909091,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.136363636363637,
+      "per_site_credit": {
+        "FLT3:K663Q": 10.5,
+        "FLT3:N841I": 13.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 8.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 13.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L232279"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L194467"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264585"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L205535"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L250905"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6819"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6823"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6827"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113857"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6843"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L163685"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6851"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 133.5
+    },
+    "permuted/fixed_best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8090909090909091,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10674503004577116,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "observed": 0.0,
+          "predicted": 0.038445175417084476,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 11,
+          "observed": 0.22727272727272727,
+          "predicted": 0.32432299320008645,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 75,
+          "observed": 0.44,
+          "predicted": 0.4791646609688165,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "observed": 0.5555555555555556,
+          "predicted": 0.7172560130199159,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 43,
+          "observed": 1.0,
+          "predicted": 0.9926036712783537,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.10674503004577116,
+          "mean_pair_credit": 0.8090909090909091,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.136363636363637,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 13.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 8.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42207"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42211"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L69889"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L183379"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L106975"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10507"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10511"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10515"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10523"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10531"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10535"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10539"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 133.5
+    },
+    "permuted/fixed_optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7954545454545454,
+          "n": 66
+        },
+        {
+          "mean": 0.6875,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.09189298061635737,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.04928195052303747,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "observed": 0.16666666666666666,
+          "predicted": 0.34659341463638155,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.35294117647058826,
+          "predicted": 0.5002663772568822,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 6,
+          "observed": 0.4166666666666667,
+          "predicted": 0.7845436913363485,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9803141732098335,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.09189298061635737,
+          "mean_pair_credit": 0.7954545454545454,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 11.227272727272727,
+      "per_site_credit": {
+        "FLT3:K663Q": 14.5,
+        "FLT3:N841I": 10.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 9.5,
+        "PIK3CA:Q546K": 11.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H137"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H138"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20334_HMSL10429_kinomescan.xls",
+            "Data!H312"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 11,
+      "total_credit": 123.5
+    },
+    "permuted/gated": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7727272727272727,
+          "n": 66
+        },
+        {
+          "mean": 0.6363636363636364,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.08890807509621917,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.05275898702396352,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 5,
+          "observed": 0.2,
+          "predicted": 0.3459516948200589,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.4411764705882353,
+          "predicted": 0.5008833266076729,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 7,
+          "observed": 0.5,
+          "predicted": 0.7639122079490492,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9805592514627304,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.08890807509621917,
+          "mean_pair_credit": 0.7727272727272727,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.681818181818182,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 13.5,
+        "PIK3CA:Q546K": 11.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 6,
+      "total_credit": 117.5
+    },
+    "permuted/optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7727272727272727,
+          "n": 66
+        },
+        {
+          "mean": 0.6363636363636364,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.08890807509621917,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.05275898702396352,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 5,
+          "observed": 0.2,
+          "predicted": 0.3459516948200589,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.4411764705882353,
+          "predicted": 0.5008833266076729,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 7,
+          "observed": 0.5,
+          "predicted": 0.7639122079490492,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9805592514627304,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.08890807509621917,
+          "mean_pair_credit": 0.7727272727272727,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.681818181818182,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 13.5,
+        "PIK3CA:Q546K": 11.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 6,
+      "total_credit": 117.5
+    },
+    "registered_replay": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8106060606060606,
+          "n": 66
+        },
+        {
+          "mean": 0.6420454545454546,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.09116678297520273,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 20,
+          "observed": 0.0,
+          "predicted": 0.04612994621643905,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 8,
+          "observed": 0.25,
+          "predicted": 0.3200194562606344,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.35294117647058826,
+          "predicted": 0.49665583280645,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 6,
+          "observed": 0.4166666666666667,
+          "predicted": 0.7653056243076212,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9740227540089067,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.09116678297520273,
+          "mean_pair_credit": 0.8106060606060606,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.954545454545455,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 10.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 10.5,
+        "PIK3CA:Q546K": 11.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H137"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H138"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20334_HMSL10429_kinomescan.xls",
+            "Data!H312"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 11,
+      "total_credit": 120.5
+    },
+    "scaffold/best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8151515151515152,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10647676557121505,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 24,
+          "observed": 0.0,
+          "predicted": 0.022425056641819298,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 12,
+          "observed": 0.08333333333333333,
+          "predicted": 0.28163672101231546,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 77,
+          "observed": 0.44805194805194803,
+          "predicted": 0.4784469291978296,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "observed": 0.5555555555555556,
+          "predicted": 0.7241403581732903,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 43,
+          "observed": 1.0,
+          "predicted": 0.9962180793385377,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.10647676557121503,
+          "mean_pair_credit": 0.8151515151515152,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.227272727272727,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 12.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 8.0,
+        "PIK3CA:C420R": 12.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 13.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L194463"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L232283"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264585"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L205535"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L250905"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113841"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113845"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113849"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113857"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113865"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113869"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L113873"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 134.5
+    },
+    "scaffold/fixed_best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8393939393939394,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10777824831446638,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "observed": 0.0,
+          "predicted": 0.040563951022886464,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 11,
+          "observed": 0.22727272727272727,
+          "predicted": 0.32268915802868875,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 75,
+          "observed": 0.44,
+          "predicted": 0.48215178437077283,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 8,
+          "observed": 0.5,
+          "predicted": 0.7190274741598646,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 44,
+          "observed": 1.0,
+          "predicted": 0.9920276132945905,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.10777824831446638,
+          "mean_pair_credit": 0.8393939393939394,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.590909090909092,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 13.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 9.0,
+        "PIK3CA:C420R": 12.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 13.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 14.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42207"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42211"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L69889"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L183379"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L106975"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10507"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10511"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10515"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10523"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10531"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10535"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10539"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 138.5
+    },
+    "scaffold/fixed_optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8106060606060606,
+          "n": 66
+        },
+        {
+          "mean": 0.6875,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.09304474741010861,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.04843497190453934,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "observed": 0.16666666666666666,
+          "predicted": 0.34372977204291605,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.35294117647058826,
+          "predicted": 0.5034731858149935,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 5,
+          "observed": 0.4,
+          "predicted": 0.7961173509573409,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 16,
+          "observed": 0.96875,
+          "predicted": 0.9739079248098874,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.09304474741010861,
+          "mean_pair_credit": 0.8106060606060606,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 11.318181818181818,
+      "per_site_credit": {
+        "FLT3:K663Q": 14.5,
+        "FLT3:N841I": 10.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 10.5,
+        "PIK3CA:Q546K": 11.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H137"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H138"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20334_HMSL10429_kinomescan.xls",
+            "Data!H312"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 11,
+      "total_credit": 124.5
+    },
+    "scaffold/gated": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7803030303030303,
+          "n": 66
+        },
+        {
+          "mean": 0.6534090909090909,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.09377361657484652,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 7,
+          "observed": 0.14285714285714285,
+          "predicted": 0.12601121809184057,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "observed": 0.16666666666666666,
+          "predicted": 0.31881232678801175,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.5294117647058824,
+          "predicted": 0.5046885298855037,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 5,
+          "observed": 0.5,
+          "predicted": 0.7642912138867655,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 31,
+          "observed": 0.967741935483871,
+          "predicted": 0.9778193045531132,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.09377361657484652,
+          "mean_pair_credit": 0.7803030303030303,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.863636363636363,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 11.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 1,
+      "total_credit": 119.5
+    },
+    "scaffold/optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7803030303030303,
+          "n": 66
+        },
+        {
+          "mean": 0.6534090909090909,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.09377361657484652,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 7,
+          "observed": 0.14285714285714285,
+          "predicted": 0.12601121809184057,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "observed": 0.16666666666666666,
+          "predicted": 0.31881232678801175,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.5294117647058824,
+          "predicted": 0.5046885298855037,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 5,
+          "observed": 0.5,
+          "predicted": 0.7642912138867655,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 31,
+          "observed": 0.967741935483871,
+          "predicted": 0.9778193045531132,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.09377361657484652,
+          "mean_pair_credit": 0.7803030303030303,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.863636363636363,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 11.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20264_HMSL10445_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 1,
+      "total_credit": 119.5
+    },
+    "shuffled/best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.803030303030303,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10684342354870206,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "observed": 0.0,
+          "predicted": 0.04041219749858283,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 10,
+          "observed": 0.15,
+          "predicted": 0.31951208338668957,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 76,
+          "observed": 0.4473684210526316,
+          "predicted": 0.47498395966392953,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "observed": 0.5555555555555556,
+          "predicted": 0.7212839289665213,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 43,
+          "observed": 1.0,
+          "predicted": 0.9924434582157522,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.10684342354870206,
+          "mean_pair_credit": 0.803030303030303,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.045454545454545,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 12.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 8.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L194463"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L232283"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264585"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L205535"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L250905"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6819"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6823"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6827"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6835"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6843"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L6847"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L163689"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 132.5
+    },
+    "shuffled/fixed_best_a": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8090909090909091,
+          "n": 165
+        },
+        {
+          "mean": null,
+          "n": 0
+        },
+        {
+          "mean": null,
+          "n": 0
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.10667998065395762,
+        "n": 165
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "observed": 0.0,
+          "predicted": 0.03821092764172448,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 11,
+          "observed": 0.22727272727272727,
+          "predicted": 0.32474895569699647,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 75,
+          "observed": 0.44,
+          "predicted": 0.4792576808712754,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "observed": 0.5555555555555556,
+          "predicted": 0.717032590542594,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 43,
+          "observed": 1.0,
+          "predicted": 0.9925930416178262,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.1066799806539576,
+          "mean_pair_credit": 0.8090909090909091,
+          "n": 165
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 12.136363636363637,
+      "per_site_credit": {
+        "FLT3:K663Q": 11.5,
+        "FLT3:N841I": 13.0,
+        "FLT3:R834Q": 12.5,
+        "KIT:L576P": 8.0,
+        "PIK3CA:C420R": 11.5,
+        "PIK3CA:E542K": 12.5,
+        "PIK3CA:E545A": 12.5,
+        "PIK3CA:H1047L": 13.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 12.5,
+        "PIK3CA:Q546K": 14.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230435"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42207"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L230439"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L42211"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L69889"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L183379"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L264749"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L106975"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10507"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191359"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10511"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191363"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10515"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191367"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10523"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191375"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10531"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191383"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10535"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191387"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L10539"
+          ],
+          [
+            "A",
+            "mills.xlsx",
+            "Table S3!L191391"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 0,
+      "total_credit": 133.5
+    },
+    "shuffled/fixed_optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.8106060606060606,
+          "n": 66
+        },
+        {
+          "mean": 0.6761363636363636,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.0917938739325717,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.04902651488856786,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "observed": 0.16666666666666666,
+          "predicted": 0.34701757016531837,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.35294117647058826,
+          "predicted": 0.4991883977074876,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 6,
+          "observed": 0.4166666666666667,
+          "predicted": 0.7845520518559229,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9802486944188183,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.0917938739325717,
+          "mean_pair_credit": 0.8106060606060606,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 11.227272727272727,
+      "per_site_credit": {
+        "FLT3:K663Q": 13.5,
+        "FLT3:N841I": 10.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 9.5,
+        "PIK3CA:Q546K": 12.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H137"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20112_HMSL10209_kinomescan.xls",
+            "Data!H138"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20334_HMSL10429_kinomescan.xls",
+            "Data!H312"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 11,
+      "total_credit": 123.5
+    },
+    "shuffled/gated": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7878787878787878,
+          "n": 66
+        },
+        {
+          "mean": 0.6477272727272727,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.08873610846713363,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.05243864181648204,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 5,
+          "observed": 0.2,
+          "predicted": 0.3459254915860272,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.4411764705882353,
+          "predicted": 0.5004590829867556,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 7,
+          "observed": 0.5,
+          "predicted": 0.7636776464225268,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9807133136780963,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.08873610846713363,
+          "mean_pair_credit": 0.7878787878787878,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.863636363636363,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 13.5,
+        "PIK3CA:Q546K": 13.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 6,
+      "total_credit": 119.5
+    },
+    "shuffled/optimized_b": {
+      "credit_by_number_bought": [
+        {
+          "mean": 0.7878787878787878,
+          "n": 66
+        },
+        {
+          "mean": 0.6477272727272727,
+          "n": 88
+        },
+        {
+          "mean": 0.9545454545454546,
+          "n": 11
+        }
+      ],
+      "hidden_brier": {
+        "mean": 0.08873610846713363,
+        "n": 66
+      },
+      "hidden_calibration": [
+        {
+          "lower": 0.0,
+          "n": 22,
+          "observed": 0.045454545454545456,
+          "predicted": 0.05243864181648204,
+          "upper": 0.2
+        },
+        {
+          "lower": 0.2,
+          "n": 5,
+          "observed": 0.2,
+          "predicted": 0.3459254915860272,
+          "upper": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 17,
+          "observed": 0.4411764705882353,
+          "predicted": 0.5004590829867556,
+          "upper": 0.6
+        },
+        {
+          "lower": 0.6,
+          "n": 7,
+          "observed": 0.5,
+          "predicted": 0.7636776464225268,
+          "upper": 0.8
+        },
+        {
+          "lower": 0.8,
+          "n": 15,
+          "observed": 1.0,
+          "predicted": 0.9807133136780963,
+          "upper": 1.0
+        }
+      ],
+      "hidden_pairs_by_targets_with_contact": {
+        "0": {
+          "brier": 0.08873610846713363,
+          "mean_pair_credit": 0.7878787878787878,
+          "n": 66
+        },
+        "1": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        },
+        "2": {
+          "brier": null,
+          "mean_pair_credit": null,
+          "n": 0
+        }
+      },
+      "mean_credit": 10.863636363636363,
+      "per_site_credit": {
+        "FLT3:K663Q": 8.5,
+        "FLT3:N841I": 6.0,
+        "FLT3:R834Q": 13.5,
+        "KIT:L576P": 11.0,
+        "PIK3CA:C420R": 10.5,
+        "PIK3CA:E542K": 10.5,
+        "PIK3CA:E545A": 10.5,
+        "PIK3CA:H1047L": 10.5,
+        "PIK3CA:I800L": 12.0,
+        "PIK3CA:M1043I": 13.5,
+        "PIK3CA:Q546K": 13.0
+      },
+      "purchases": {
+        "FLT3:K663Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H167"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H155"
+          ]
+        ],
+        "FLT3:N841I": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H168"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H156"
+          ]
+        ],
+        "FLT3:R834Q": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H169"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H157"
+          ]
+        ],
+        "KIT:L576P": [
+          [
+            "B",
+            "kinomescan/Screen20211_HMSL10356_kinomescan.xls",
+            "Data!H213"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20335_HMSL10477_kinomescan.xls",
+            "Data!H201"
+          ]
+        ],
+        "PIK3CA:C420R": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H653"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H653"
+          ]
+        ],
+        "PIK3CA:E542K": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H655"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H655"
+          ]
+        ],
+        "PIK3CA:E545A": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H657"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H657"
+          ]
+        ],
+        "PIK3CA:H1047L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H661"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H661"
+          ]
+        ],
+        "PIK3CA:I800L": [
+          [
+            "B",
+            "kinomescan/Screen20262_HMSL10147_kinomescan.xls",
+            "Data!H665"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H665"
+          ]
+        ],
+        "PIK3CA:M1043I": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H667"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H667"
+          ]
+        ],
+        "PIK3CA:Q546K": [
+          [
+            "B",
+            "kinomescan/Screen20261_HMSL10047_kinomescan.xls",
+            "Data!H669"
+          ],
+          [
+            "B",
+            "kinomescan/Screen20263_HMSL10233_kinomescan.xls",
+            "Data!H669"
+          ]
+        ]
+      },
+      "same_purchases_as_registered_b": 6,
+      "total_credit": 119.5
+    }
+  },
+  "scope": "post-results exploration"
+}
