@@ -1,0 +1,810 @@
+{
+  "actions": {
+    "ABL1:E255K": {
+      "direct_present": 0,
+      "location": "II",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p31.r2",
+          "wt_row": "p31.r1"
+        },
+        "PP121": {
+          "mutant_row": "p35.r25",
+          "wt_row": "p35.r24"
+        },
+        "PP242": {
+          "mutant_row": "p40.r1",
+          "wt_row": "p39.r48"
+        },
+        "PP487": {
+          "mutant_row": "p44.r24",
+          "wt_row": "p44.r23"
+        },
+        "PP494": {
+          "mutant_row": "p48.r48",
+          "wt_row": "p48.r47"
+        },
+        "S1": {
+          "mutant_row": "p53.r23",
+          "wt_row": "p53.r22"
+        },
+        "S2": {
+          "mutant_row": "p57.r21",
+          "wt_row": "p57.r20"
+        }
+      },
+      "probes": [
+        "PP121",
+        "PP487"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "S1",
+        "PP121",
+        "PP487",
+        "PP102",
+        "S2",
+        "PP494"
+      ]
+    },
+    "ABL1:G250E": {
+      "direct_present": 0,
+      "location": "unknown",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p31.r3",
+          "wt_row": "p31.r1"
+        },
+        "PP121": {
+          "mutant_row": "p35.r26",
+          "wt_row": "p35.r24"
+        },
+        "PP242": {
+          "mutant_row": "p40.r2",
+          "wt_row": "p39.r48"
+        },
+        "PP487": {
+          "mutant_row": "p44.r25",
+          "wt_row": "p44.r23"
+        },
+        "PP494": {
+          "mutant_row": "p49.r1",
+          "wt_row": "p48.r47"
+        },
+        "S1": {
+          "mutant_row": "p53.r24",
+          "wt_row": "p53.r22"
+        },
+        "S2": {
+          "mutant_row": "p57.r22",
+          "wt_row": "p57.r20"
+        }
+      },
+      "probes": [
+        "PP121",
+        "PP487"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "S1",
+        "PP121",
+        "PP487",
+        "PP102",
+        "S2",
+        "PP494"
+      ]
+    },
+    "ABL1:T315I": {
+      "direct_present": 0,
+      "location": "GK",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p31.r4",
+          "wt_row": "p31.r1"
+        },
+        "PP121": {
+          "mutant_row": "p35.r27",
+          "wt_row": "p35.r24"
+        },
+        "PP242": {
+          "mutant_row": "p40.r3",
+          "wt_row": "p39.r48"
+        },
+        "PP487": {
+          "mutant_row": "p44.r26",
+          "wt_row": "p44.r23"
+        },
+        "PP494": {
+          "mutant_row": "p49.r2",
+          "wt_row": "p48.r47"
+        },
+        "S1": {
+          "mutant_row": "p53.r25",
+          "wt_row": "p53.r22"
+        },
+        "S2": {
+          "mutant_row": "p57.r23",
+          "wt_row": "p57.r20"
+        }
+      },
+      "probes": [
+        "PP121",
+        "PP487"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "S1",
+        "PP121",
+        "PP487",
+        "PP102",
+        "S2",
+        "PP494"
+      ]
+    },
+    "ABL1:Y253F": {
+      "direct_present": 0,
+      "location": "g.l",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p31.r5",
+          "wt_row": "p31.r1"
+        },
+        "PP121": {
+          "mutant_row": "p35.r28",
+          "wt_row": "p35.r24"
+        },
+        "PP242": {
+          "mutant_row": "p40.r4",
+          "wt_row": "p39.r48"
+        },
+        "PP487": {
+          "mutant_row": "p44.r27",
+          "wt_row": "p44.r23"
+        },
+        "PP494": {
+          "mutant_row": "p49.r3",
+          "wt_row": "p48.r47"
+        },
+        "S1": {
+          "mutant_row": "p53.r26",
+          "wt_row": "p53.r22"
+        },
+        "S2": {
+          "mutant_row": "p57.r24",
+          "wt_row": "p57.r20"
+        }
+      },
+      "probes": [
+        "PP121",
+        "PP487"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "S1",
+        "PP121",
+        "PP487",
+        "PP102",
+        "S2",
+        "PP494"
+      ]
+    },
+    "BRAF:V600E": {
+      "direct_present": 0,
+      "location": "outside",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p31.r20",
+          "wt_row": "p31.r19"
+        },
+        "PP121": {
+          "mutant_row": "p35.r43",
+          "wt_row": "p35.r42"
+        },
+        "PP242": {
+          "mutant_row": "p40.r19",
+          "wt_row": "p40.r18"
+        },
+        "PP487": {
+          "mutant_row": "p44.r42",
+          "wt_row": "p44.r41"
+        },
+        "PP494": {
+          "mutant_row": "p49.r18",
+          "wt_row": "p49.r17"
+        },
+        "S1": {
+          "mutant_row": "p53.r39",
+          "wt_row": "p53.r38"
+        },
+        "S2": {
+          "mutant_row": "p57.r37",
+          "wt_row": "p57.r36"
+        }
+      },
+      "probes": [
+        "S1",
+        "S2"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "PP121",
+        "PP487",
+        "PP102",
+        "S1",
+        "S2",
+        "PP494"
+      ]
+    },
+    "EGFR:L858R": {
+      "direct_present": 0,
+      "location": "a.l",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p32.r5",
+          "wt_row": "p32.r4"
+        },
+        "PP121": {
+          "mutant_row": "p36.r29",
+          "wt_row": "p36.r28"
+        },
+        "PP242": {
+          "mutant_row": "p41.r4",
+          "wt_row": "p41.r3"
+        },
+        "PP487": {
+          "mutant_row": "p45.r28",
+          "wt_row": "p45.r27"
+        },
+        "PP494": {
+          "mutant_row": "p50.r3",
+          "wt_row": "p50.r2"
+        },
+        "S1": {
+          "mutant_row": "p54.r19",
+          "wt_row": "p54.r18"
+        },
+        "S2": {
+          "mutant_row": "p58.r17",
+          "wt_row": "p58.r16"
+        }
+      },
+      "probes": [
+        "PP102",
+        "PP121"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "PP121",
+        "PP487",
+        "S2",
+        "PP102",
+        "S1",
+        "PP494"
+      ]
+    },
+    "EGFR:L861Q": {
+      "direct_present": 0,
+      "location": "unknown",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p32.r6",
+          "wt_row": "p32.r4"
+        },
+        "PP121": {
+          "mutant_row": "p36.r30",
+          "wt_row": "p36.r28"
+        },
+        "PP242": {
+          "mutant_row": "p41.r5",
+          "wt_row": "p41.r3"
+        },
+        "PP487": {
+          "mutant_row": "p45.r29",
+          "wt_row": "p45.r27"
+        },
+        "PP494": {
+          "mutant_row": "p50.r4",
+          "wt_row": "p50.r2"
+        },
+        "S1": {
+          "mutant_row": "p54.r20",
+          "wt_row": "p54.r18"
+        },
+        "S2": {
+          "mutant_row": "p58.r18",
+          "wt_row": "p58.r16"
+        }
+      },
+      "probes": [
+        "PP102",
+        "PP121"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "PP121",
+        "PP487",
+        "S2",
+        "PP102",
+        "S1",
+        "PP494"
+      ]
+    },
+    "FLT3:D835Y": {
+      "direct_present": 0,
+      "location": "unknown",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p32.r29",
+          "wt_row": "p32.r28"
+        },
+        "PP121": {
+          "mutant_row": "p37.r4",
+          "wt_row": "p37.r3"
+        },
+        "PP242": {
+          "mutant_row": "p41.r28",
+          "wt_row": "p41.r27"
+        },
+        "PP487": {
+          "mutant_row": "p46.r3",
+          "wt_row": "p46.r2"
+        },
+        "PP494": {
+          "mutant_row": "p50.r27",
+          "wt_row": "p50.r26"
+        },
+        "S1": {
+          "mutant_row": "p54.r42",
+          "wt_row": "p54.r41"
+        },
+        "S2": {
+          "mutant_row": "p58.r40",
+          "wt_row": "p58.r39"
+        }
+      },
+      "probes": [
+        "PP121",
+        "PP242"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "S1",
+        "PP487",
+        "PP242",
+        "PP121",
+        "PP102",
+        "S2"
+      ]
+    },
+    "KIT:T670I": {
+      "direct_present": 0,
+      "location": "unknown",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p33.r5",
+          "wt_row": "p33.r4"
+        },
+        "PP121": {
+          "mutant_row": "p37.r29",
+          "wt_row": "p37.r28"
+        },
+        "PP242": {
+          "mutant_row": "p42.r4",
+          "wt_row": "p42.r3"
+        },
+        "PP487": {
+          "mutant_row": "p46.r28",
+          "wt_row": "p46.r27"
+        },
+        "PP494": {
+          "mutant_row": "p51.r3",
+          "wt_row": "p51.r2"
+        },
+        "S1": {
+          "mutant_row": "p55.r14",
+          "wt_row": "p55.r13"
+        },
+        "S2": {
+          "mutant_row": "p59.r12",
+          "wt_row": "p59.r11"
+        }
+      },
+      "probes": [
+        "PP121",
+        "S1"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "PP121",
+        "S1",
+        "PP487",
+        "S2",
+        "PP102",
+        "PP494"
+      ]
+    },
+    "MET:M1250T": {
+      "direct_present": 0,
+      "location": "outside",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p33.r32",
+          "wt_row": "p33.r31"
+        },
+        "PP121": {
+          "mutant_row": "p38.r7",
+          "wt_row": "p38.r6"
+        },
+        "PP242": {
+          "mutant_row": "p42.r31",
+          "wt_row": "p42.r30"
+        },
+        "PP487": {
+          "mutant_row": "p47.r6",
+          "wt_row": "p47.r5"
+        },
+        "PP494": {
+          "mutant_row": "p51.r30",
+          "wt_row": "p51.r29"
+        },
+        "S1": {
+          "mutant_row": "p55.r38",
+          "wt_row": "p55.r37"
+        },
+        "S2": {
+          "mutant_row": "p59.r36",
+          "wt_row": "p59.r35"
+        }
+      },
+      "probes": [
+        "PP102",
+        "S2"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "S1",
+        "PP242",
+        "S2",
+        "PP487",
+        "PP102",
+        "PP121"
+      ]
+    },
+    "PDGFRA:D842V": {
+      "direct_present": 0,
+      "location": "unknown",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p34.r5",
+          "wt_row": "p34.r4"
+        },
+        "PP121": {
+          "mutant_row": "p38.r29",
+          "wt_row": "p38.r28"
+        },
+        "PP242": {
+          "mutant_row": "p43.r4",
+          "wt_row": "p43.r3"
+        },
+        "PP487": {
+          "mutant_row": "p47.r28",
+          "wt_row": "p47.r27"
+        },
+        "PP494": {
+          "mutant_row": "p52.r3",
+          "wt_row": "p52.r2"
+        },
+        "S1": {
+          "mutant_row": "p56.r5",
+          "wt_row": "p56.r4"
+        },
+        "S2": {
+          "mutant_row": "p60.r3",
+          "wt_row": "p60.r2"
+        }
+      },
+      "probes": [
+        "PP121",
+        "S2"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "PP487",
+        "S1",
+        "PP121",
+        "S2",
+        "PP102",
+        "PP242"
+      ]
+    },
+    "PDGFRA:T674I": {
+      "direct_present": 0,
+      "location": "unknown",
+      "menu": {
+        "PP102": {
+          "mutant_row": "p34.r6",
+          "wt_row": "p34.r4"
+        },
+        "PP121": {
+          "mutant_row": "p38.r30",
+          "wt_row": "p38.r28"
+        },
+        "PP242": {
+          "mutant_row": "p43.r5",
+          "wt_row": "p43.r3"
+        },
+        "PP487": {
+          "mutant_row": "p47.r29",
+          "wt_row": "p47.r27"
+        },
+        "PP494": {
+          "mutant_row": "p52.r4",
+          "wt_row": "p52.r2"
+        },
+        "S1": {
+          "mutant_row": "p56.r6",
+          "wt_row": "p56.r4"
+        },
+        "S2": {
+          "mutant_row": "p60.r4",
+          "wt_row": "p60.r2"
+        }
+      },
+      "probes": [
+        "PP121",
+        "S2"
+      ],
+      "profile_present": 0,
+      "targets": [
+        "PP487",
+        "S1",
+        "PP121",
+        "S2",
+        "PP102",
+        "PP242"
+      ]
+    }
+  },
+  "compounds_in_frozen_primary_features": [],
+  "coverage": {
+    "ABL1:E255K": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "ABL1 E255K",
+      "primary_partition": "development",
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "ABL1:G250E": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "ABL1 G250E",
+      "primary_partition": null,
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "ABL1:T315I": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "ABL1 T315I",
+      "primary_partition": "development",
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "ABL1:Y253F": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "ABL1 Y253F",
+      "primary_partition": "development",
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "BRAF:V600E": {
+      "mutant_atp_um": [
+        100
+      ],
+      "mutant_drugs": 7,
+      "native_label": "BRAF V599E",
+      "primary_partition": "development",
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        100
+      ],
+      "wt_matched": 7
+    },
+    "EGFR:L858R": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "EGFR L858R (ErbB1 L858R)",
+      "primary_partition": "development",
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "EGFR:L861Q": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "EGFR L861Q (ErbB1 L861Q)",
+      "primary_partition": "development",
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "FGFR3:K650E": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 5,
+      "native_label": "FGFR3 K650E",
+      "primary_partition": null,
+      "same_atp": 5,
+      "status": "fewer_than_six",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 5
+    },
+    "FLT3:D835Y": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "FLT3 D835Y",
+      "primary_partition": null,
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "JAK2:V617F": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 5,
+      "native_label": "JAK2 JH1 JH2 V617F",
+      "primary_partition": null,
+      "same_atp": 0,
+      "status": "fewer_than_six",
+      "wt_atp_um": [
+        100
+      ],
+      "wt_matched": 5
+    },
+    "KIT:T670I": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "KIT T670I",
+      "primary_partition": null,
+      "same_atp": 0,
+      "status": "different_wt_atp",
+      "wt_atp_um": [
+        100
+      ],
+      "wt_matched": 7
+    },
+    "MET:M1250T": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "MET M1250T",
+      "primary_partition": "development",
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "PDGFRA:D842V": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 7,
+      "native_label": "PDGFRA D842V",
+      "primary_partition": null,
+      "same_atp": 7,
+      "status": "matched_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "PDGFRA:T674I": {
+      "mutant_atp_um": [
+        100
+      ],
+      "mutant_drugs": 7,
+      "native_label": "PDGFRA T674I",
+      "primary_partition": null,
+      "same_atp": 0,
+      "status": "different_wt_atp",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 7
+    },
+    "RET:V804L": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 5,
+      "native_label": "RET V804L",
+      "primary_partition": "development",
+      "same_atp": 5,
+      "status": "fewer_than_six",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 5
+    },
+    "RET:Y791F": {
+      "mutant_atp_um": [
+        10
+      ],
+      "mutant_drugs": 5,
+      "native_label": "RET Y791F",
+      "primary_partition": null,
+      "same_atp": 5,
+      "status": "fewer_than_six",
+      "wt_atp_um": [
+        10
+      ],
+      "wt_matched": 5
+    }
+  },
+  "independent_run_ids": null,
+  "inhibitor_um": 1,
+  "inputs_sha256": {
+    "model": "80b2ec43734b609021f519ccaabefb8be3b5143b133158420036e201b4870c38",
+    "molecules": "665ede0b212b4ff0f6971657292a1ad17286933868f2dbd8aca017fedc69592e",
+    "structures": "7bd3c8aa3dae32dde5778639bedecd6276902fe84d2bbc9360dc80d6dd7af171"
+  },
+  "mask_sha256": "cbc1eb1c89bf90184cd7a20e468a3ff49654ae6904d19d0c07645ecff5b221f8",
+  "native_rows": 1481,
+  "read_columns": [
+    "Assay 1",
+    "Assay 2"
+  ],
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2880455.1/NIHMS69615-supplement-1.pdf",
+  "source_sha256": "910f7bb8404871ff0eb2fae86767e4e56c8a5588038b91dc17c9c780a02d6ebe"
+}

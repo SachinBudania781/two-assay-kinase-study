@@ -1,0 +1,42 @@
+{
+  "PP102": {
+    "chemical_component": "KS5",
+    "key": "GEZALMMCQYDFML-UHFFFAOYSA-N",
+    "reference": "https://www.rcsb.org/structure/3EN6",
+    "smiles": "CC(C)n1nc(-c2ccc3ncccc3c2)c2c(N)ncnc21"
+  },
+  "PP121": {
+    "chemical_component": "KS1",
+    "key": "NVRXTLZYXZNATH-UHFFFAOYSA-N",
+    "reference": "https://www.rcsb.org/structure/3EN4",
+    "smiles": "Nc1ncnc2c1c(-c1cnc3[nH]ccc3c1)nn2C1CCCC1"
+  },
+  "PP242": {
+    "key": "MFAQYJIYDMLAIM-UHFFFAOYSA-N",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/compound/135565635",
+    "smiles": "CC(C)n1nc(-c2cc3cc(O)ccc3[nH]2)c2c(N)ncnc21"
+  },
+  "PP487": {
+    "key": "ZLMVXCGWUJXFNP-UHFFFAOYSA-N",
+    "reference": "https://pubchem.ncbi.nlm.nih.gov/compound/24905145",
+    "smiles": "CC(C)n1nc(-c2ccc(Br)c(O)c2)c2c(N)ncnc21"
+  },
+  "PP494": {
+    "chemical_component": "KS4",
+    "key": "ITOYZJGFTNTKKR-UHFFFAOYSA-N",
+    "reference": "https://www.rcsb.org/structure/3EN5",
+    "smiles": "COc1ccc(-c2nn(C3CCC3)c3ncnc(N)c23)cc1OC"
+  },
+  "S1": {
+    "chemical_component": "ABJ",
+    "key": "MWYBBCLGEHZSCP-UHFFFAOYSA-N",
+    "reference": "https://www.rcsb.org/structure/3EN7",
+    "smiles": "CC(C)n1nc(-c2cccc(O)c2)c2c(N)ncnc21"
+  },
+  "S2": {
+    "chemical_component": "NPZ",
+    "key": "UOKGZPYGRJDACN-UHFFFAOYSA-N",
+    "reference": "https://www.rcsb.org/structure/3ENE",
+    "smiles": "Cn1nc(-c2ccc3ccccc3c2)c2c(N)ncnc21"
+  }
+}
