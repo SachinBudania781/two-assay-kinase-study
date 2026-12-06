@@ -11,13 +11,18 @@ SOURCE = "910f7bb8404871ff0eb2fae86767e4e56c8a5588038b91dc17c9c780a02d6ebe"
 URL = "https://pmc-oa-opendata.s3.amazonaws.com/PMC2880455.1/NIHMS69615-supplement-1.pdf"
 ROW = re.compile(r"(PP\d+|S[12])\s+(\d+)\s+(.+?)\s+(-?\d+)\s+(-?\d+)\s+(-?\d+)")
 VARIANT = re.compile(r"(.+) ([ACDEFGHIKLMNPQRSTVWY]\d+[ACDEFGHIKLMNPQRSTVWY])")
-HEADERS = {"Supplementary Table 2", "Supplementary Table 2 continued", "Percent Inhibition",
-           "Drug [ATP] (μM) Kinase Assay 1 Assay 2 Average"}
+HEADERS = {
+    "Supplementary Table 2",
+    "Supplementary Table 2 continued",
+    "Percent Inhibition",
+    "Drug [ATP] (μM) Kinase Assay 1 Assay 2 Average",
+}
 
 
 def store(path, record):
-    path.write_text(json.dumps(record, indent=2, sort_keys=True, allow_nan=False) + "\n",
-                    encoding="utf-8", newline="\n")
+    path.write_text(
+        json.dumps(record, indent=2, sort_keys=True, allow_nan=False) + "\n", encoding="utf-8", newline="\n"
+    )
 
 
 def identify(label):
@@ -44,8 +49,9 @@ def split_table(pages):
             ordinal += 1
             cell = f"p{page}.r{ordinal}"
             construct, variant = identify(label)
-            item = dict(compound=drug, atp_um=int(atp), label=label, construct=construct,
-                        variant=variant, row=cell)
+            item = dict(
+                compound=drug, atp_um=int(atp), label=label, construct=construct, variant=variant, row=cell
+            )
             if variant:
                 # Preserve native strings in separate reading files. No mutant value enters the mask.
                 for destination, value in zip(reads, (first, second)):

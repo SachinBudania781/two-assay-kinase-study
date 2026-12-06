@@ -1,0 +1,257 @@
+{
+  "actions_sha256": "0c13a77cb3ec2b0b0d6c9492ca608fc3d2a6908e186fd37b26ddac58fdb17a46",
+  "by_site": {
+    "ABL1:E255K": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": 1.0,
+        "no_read": 13.5,
+        "two_probe": 14.5
+      },
+      "pairs_tied_on_either_read": 1,
+      "read_concordance": 14.5,
+      "two_to_one": {
+        "gain": 0.0,
+        "no_read": 14.0,
+        "two_probe": 14.0
+      }
+    },
+    "ABL1:G250E": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": 1.0,
+        "no_read": 12.5,
+        "two_probe": 13.5
+      },
+      "pairs_tied_on_either_read": 3,
+      "read_concordance": 12.5,
+      "two_to_one": {
+        "gain": 0.0,
+        "no_read": 12.5,
+        "two_probe": 12.5
+      }
+    },
+    "ABL1:T315I": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": -5.0,
+        "no_read": 9.0,
+        "two_probe": 4.0
+      },
+      "pairs_tied_on_either_read": 0,
+      "read_concordance": 15.0,
+      "two_to_one": {
+        "gain": -5.0,
+        "no_read": 9.0,
+        "two_probe": 4.0
+      }
+    },
+    "ABL1:Y253F": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": -2.0,
+        "no_read": 15.0,
+        "two_probe": 13.0
+      },
+      "pairs_tied_on_either_read": 1,
+      "read_concordance": 13.5,
+      "two_to_one": {
+        "gain": 1.0,
+        "no_read": 13.5,
+        "two_probe": 14.5
+      }
+    },
+    "BRAF:V600E": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": 0.0,
+        "no_read": 13.0,
+        "two_probe": 13.0
+      },
+      "pairs_tied_on_either_read": 0,
+      "read_concordance": 12.0,
+      "two_to_one": {
+        "gain": -1.0,
+        "no_read": 14.0,
+        "two_probe": 13.0
+      }
+    },
+    "EGFR:L858R": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": 0.0,
+        "no_read": 15.0,
+        "two_probe": 15.0
+      },
+      "pairs_tied_on_either_read": 0,
+      "read_concordance": 15.0,
+      "two_to_one": {
+        "gain": 0.0,
+        "no_read": 15.0,
+        "two_probe": 15.0
+      }
+    },
+    "EGFR:L861Q": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": 0.0,
+        "no_read": 15.0,
+        "two_probe": 15.0
+      },
+      "pairs_tied_on_either_read": 0,
+      "read_concordance": 15.0,
+      "two_to_one": {
+        "gain": 0.0,
+        "no_read": 15.0,
+        "two_probe": 15.0
+      }
+    },
+    "FLT3:D835Y": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": 0.0,
+        "no_read": 14.0,
+        "two_probe": 14.0
+      },
+      "pairs_tied_on_either_read": 0,
+      "read_concordance": 15.0,
+      "two_to_one": {
+        "gain": 0.0,
+        "no_read": 14.0,
+        "two_probe": 14.0
+      }
+    },
+    "KIT:T670I": {
+      "group": "different_wt_atp",
+      "one_to_two": {
+        "gain": -3.0,
+        "no_read": 8.0,
+        "two_probe": 5.0
+      },
+      "pairs_tied_on_either_read": 1,
+      "read_concordance": 11.5,
+      "two_to_one": {
+        "gain": -5.0,
+        "no_read": 8.5,
+        "two_probe": 3.5
+      }
+    },
+    "MET:M1250T": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": -2.0,
+        "no_read": 13.5,
+        "two_probe": 11.5
+      },
+      "pairs_tied_on_either_read": 2,
+      "read_concordance": 12.0,
+      "two_to_one": {
+        "gain": 0.0,
+        "no_read": 10.5,
+        "two_probe": 10.5
+      }
+    },
+    "PDGFRA:D842V": {
+      "group": "matched_atp",
+      "one_to_two": {
+        "gain": 2.0,
+        "no_read": 13.0,
+        "two_probe": 15.0
+      },
+      "pairs_tied_on_either_read": 0,
+      "read_concordance": 14.0,
+      "two_to_one": {
+        "gain": -1.0,
+        "no_read": 14.0,
+        "two_probe": 13.0
+      }
+    },
+    "PDGFRA:T674I": {
+      "group": "different_wt_atp",
+      "one_to_two": {
+        "gain": 0.0,
+        "no_read": 10.5,
+        "two_probe": 10.5
+      },
+      "pairs_tied_on_either_read": 2,
+      "read_concordance": 10.0,
+      "two_to_one": {
+        "gain": 4.0,
+        "no_read": 8.5,
+        "two_probe": 12.5
+      }
+    }
+  },
+  "prediction_files_sha256": [
+    "e63610059e4f828683e395a98626be4e1181d898273d09487a3a061a0fca7f56",
+    "12f4c9918764598174819c4fc79544db8714bbb5ea554c263de2278662cf5c93"
+  ],
+  "summary": {
+    "different_wt_atp": {
+      "compounds_in_shortlists": [
+        "PP102",
+        "PP121",
+        "PP242",
+        "PP487",
+        "PP494",
+        "S1",
+        "S2"
+      ],
+      "genes": 2,
+      "one_to_two": {
+        "gain": -1.5,
+        "no_read": 9.25,
+        "two_probe": 7.75
+      },
+      "overlapping_development_sites": [],
+      "overlapping_primary_test_sites": [],
+      "pairs_per_direction": 30,
+      "pairs_tied_on_either_read": 3,
+      "read_concordance": 10.75,
+      "scaffolds_in_shortlists": 6,
+      "sites": 2,
+      "two_to_one": {
+        "gain": -0.5,
+        "no_read": 8.5,
+        "two_probe": 8.0
+      }
+    },
+    "matched_atp": {
+      "compounds_in_shortlists": [
+        "PP102",
+        "PP121",
+        "PP242",
+        "PP487",
+        "PP494",
+        "S1",
+        "S2"
+      ],
+      "genes": 6,
+      "one_to_two": {
+        "gain": -0.5,
+        "no_read": 13.35,
+        "two_probe": 12.85
+      },
+      "overlapping_development_sites": [
+        "ABL1:E255K",
+        "ABL1:T315I",
+        "ABL1:Y253F",
+        "BRAF:V600E",
+        "EGFR:L858R",
+        "EGFR:L861Q",
+        "MET:M1250T"
+      ],
+      "overlapping_primary_test_sites": [],
+      "pairs_per_direction": 150,
+      "pairs_tied_on_either_read": 7,
+      "read_concordance": 13.85,
+      "scaffolds_in_shortlists": 6,
+      "sites": 10,
+      "two_to_one": {
+        "gain": -0.6,
+        "no_read": 13.15,
+        "two_probe": 12.55
+      }
+    }
+  }
+}

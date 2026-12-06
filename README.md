@@ -251,3 +251,25 @@ python -m kinase_study.profile_ablations masked-inputs.json.gz inventory/test-ac
 **42. Replay paired Apsel readings.** We found separately labeled Assay 1 and Assay 2 percent-inhibition readings in Table S2. All seven compounds were tested at 1 µM. The ATP concentration is a separate assay condition. We identified 16 single substitutions. Ten had at least six paired compounds and the same ATP concentration for WT and mutant. Two more qualified at different WT and mutant ATP concentrations, which we report separately. Four sites had only five paired compounds. We matched the source label BRAF V599E to the corrected BRAF V600E numbering. [Apsel supplement, Tables S2–S3 and methods](https://pmc-oa-opendata.s3.amazonaws.com/PMC2880455.1/NIHMS69615-supplement-1.pdf) · [BRAF numbering correction](https://aacrjournals.org/clincancerres/article/9/9/3362/204475/BRAF-Mutations-in-Metastatic-MelanomaA-Possible)
 
 We published the campaign rules before retrieving the Apsel supplement. A PDF preview while locating the table exposed some mutant values before we committed the purchases. We retained the original rules. The selection program receives compound identities, structural annotations, WT means and row coordinates. It uses the frozen direct-screen model to choose two probes, with separate observation noise across readings. The same six targets and two probes apply in both directions. [WT-based purchase commitment](inventory/apsel-actions.json) · [Compound crosswalk](fixtures/apsel-compounds.json)
+
+Six compounds yield 15 pairwise comparisons per site. The table gives mean credits per site with half credit for a tie on either side. “No read” uses the frozen fitted model and WT information. In each direction, “two probes” adds exactly two mutant readings from the purchase column and grades predictions against the other column. We committed both prediction hashes before grading. [Prediction hashes](inventory/apsel-prediction-freeze.json) · [Scores for every site](inventory/apsel-repeatability.json)
+
+| WT and mutant ATP conditions | Sites | Read 1 vs. read 2 agreement | Buy on 1, grade on 2 (no read → two probes) | Buy on 2, grade on 1 (no read → two probes) |
+| --- | ---: | ---: | ---: | ---: |
+| Same ATP | 10 | 13.85 | 13.35 → 12.85 | 13.15 → 12.55 |
+| Different ATP | 2 | 10.75 | 9.25 → 7.75 | 8.50 → 8.00 |
+
+The ten matched sites span six genes, with seven compounds and six distinct Murcko scaffolds across their shortlists. The two columns agreed closely across the 150 pairs, and the two purchased readings lowered the mean prediction score in both directions. Seven of the ten substitutions also appeared in primary development. The primary test set shares zero substitutions with this comparison. The external compounds had no exact full InChIKey match in the frozen primary feature table. All 12 modeled sites used the registered missing-contact handling. The supplement labels two readings for each compound and reagent but supplies no physical run or plate identifiers. This measures repeatability within the Apsel catalytic assay. Independent-run reproducibility and transfer between assays remain untested by this comparison.
+
+To reproduce the replay, install the study dependencies and the PDF extractor. The action file records the source coordinates as PDF page and data-row number within that page. Each prediction command decodes its two purchased cells per site. The grading command checks both prediction files against the published hashes.
+
+```sh
+python -m pip install pypdf==6.21.4
+curl -fL https://pmc-oa-opendata.s3.amazonaws.com/PMC2880455.1/NIHMS69615-supplement-1.pdf -o ../apsel-supplement.pdf
+python -m kinase_study.apsel_source ../apsel-supplement.pdf ../apsel
+python -m kinase_study.apsel_repeat plan ../apsel ../apsel/actions.json
+python -m kinase_study.apsel_repeat predict ../apsel ../apsel/prediction-1.json --column 1
+python -m kinase_study.apsel_repeat predict ../apsel ../apsel/prediction-2.json --column 2
+python -m kinase_study.apsel_repeat freeze ../apsel ../apsel/prediction-freeze.json
+python -m kinase_study.apsel_repeat grade ../apsel ../apsel/results.json
+```
