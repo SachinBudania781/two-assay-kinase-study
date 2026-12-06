@@ -27,8 +27,11 @@ def protein_id(value):
     return "HMSL"+str(value).strip().removeprefix("HMSL")
 
 
-def run(root):
-    with stage(root,"harvard") as (masked,vault,counts):
+def run(root, *, dose_um=1):
+    if dose_um not in (1, 10):
+        raise ValueError("Expected the registered 1 or 10 micromolar condition")
+    name = "harvard" if dose_um == 1 else "harvard_10um"
+    with stage(root,name) as (masked,vault,counts):
         with table(masked/"compounds.csv","record compound salt name smiles supplied_key") as out:
             structures = catalog(source(root,"molecules.sdf"),out)
         proteins = defaultdict(list)
@@ -65,7 +68,7 @@ def run(root):
                     cell = f"Data!{column}{i+1}"
                     dose = number(r["Assay compound conc"])
                     unit = str(r["Conc unit"]).strip().replace("μ","u").replace("µ","u")
-                    if (dose,unit) not in ((1,"uM"),(1000,"nM")):
+                    if (dose,unit) not in ((dose_um,"uM"),(1000*dose_um,"nM")):
                         out.exclude(file,cell,"dose")
                         continue
                     counts["at_dose"] += 1
