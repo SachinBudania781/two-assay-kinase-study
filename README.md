@@ -243,3 +243,7 @@ python -m kinase_study.test_sensitivities grade masked-inputs.json.gz inventory/
 python -m kinase_study.test_sensitivities summarize masked-inputs.json.gz inventory/test-action-commitment.json.gz ../test-freeze inventory/test-prediction-freeze.json ../test-sensitivity-grades.json.gz inventory/coverage-summary.json ../test-sensitivities.json
 python -m kinase_study.profile_ablations masked-inputs.json.gz inventory/test-action-commitment.json.gz ../ablation-profile.json
 ```
+
+**40. Record the optional encoder decision.** At registration 2 we had no trained, frozen and overlap-audited ESM-2 challenger. We therefore close this optional step without an encoder score. The model comparisons in step 37 use the branches that were frozen before the test reveal. [Registered model scope](registration/analysis-plan.md)
+
+**41. Record external access.** We fixed separate lineage, matching, eligibility and outcome rules for Apsel repeatability, Harvard dose shift, Davis affinity, Karaman affinity and MET cell fitness. [Campaign records](registration/external-access.md)
