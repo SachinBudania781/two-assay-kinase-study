@@ -1,0 +1,170 @@
+{
+  "conditions": {
+    "A458": {
+      "cid": 24764449,
+      "key": "GLBZSOQDAOLMGC-UHFFFAOYSA-N",
+      "name": "AMG-458"
+    },
+    "Cabo": {
+      "cid": 25102847,
+      "key": "ONIQOQHATWINJY-UHFFFAOYSA-N",
+      "name": "Cabozantinib"
+    },
+    "Camp": {
+      "cid": 25145656,
+      "key": "LIOLIMKSCNQPLV-UHFFFAOYSA-N",
+      "name": "Capmatinib"
+    },
+    "Crizo": {
+      "cid": 11626560,
+      "key": "KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+      "name": "Crizotinib"
+    },
+    "Gle": {
+      "key": null,
+      "name": "Glesatinib analog",
+      "reason": "The authors specify an analog. Do not substitute the parent drug."
+    },
+    "Glu": {
+      "cid": 117797905,
+      "key": "RYBLECYFLJXEJX-UHFFFAOYSA-N",
+      "name": "Glumetinib"
+    },
+    "Mere": {
+      "cid": 44603533,
+      "key": "QHADVLVFMKEIIP-UHFFFAOYSA-N",
+      "name": "Merestinib"
+    },
+    "NVP": {
+      "cid": 44206063,
+      "key": "RNCNPRCUHHDYPC-UHFFFAOYSA-N",
+      "name": "NVP-BVU972"
+    },
+    "Savo": {
+      "cid": 68289010,
+      "key": "XYDNMOZJKOGZLS-NSHDSACASA-N",
+      "name": "Savolitinib"
+    },
+    "Tepo": {
+      "cid": 25171648,
+      "key": "AHYMHWXQRWRBKT-UHFFFAOYSA-N",
+      "name": "Tepotinib"
+    },
+    "Tiv": {
+      "cid": 11494412,
+      "key": "UCEQXRCJXIVODC-PMACEKPBSA-N",
+      "name": "Tivantinib"
+    }
+  },
+  "construct": "TPR-MET with exon 14 retained",
+  "phenotype": "ROSACE_effects",
+  "primary_manifest_sha256": "e0d2d9ca0c02433b3b4025b4f7c7996cfc4d75ff405f330cc3f2431b4029da28",
+  "repository": "https://github.com/fraser-lab/MET_kinase_Inhibitor_DMS",
+  "revision": "c2052b97e12859e71cebd4ccd947c02e1084bc51",
+  "sha256": "e0bc22afeec2bfa56142ee9c2d1bb98b270ffb7b43d503c9c48f1cf3bd26e4c3",
+  "site_offset": 1058,
+  "sites": {
+    "MET:M1250T": {
+      "matches": [
+        {
+          "compound": "HMSL10194",
+          "condition": "Cabo",
+          "direct": null,
+          "dose_units": "separate_endpoints",
+          "key": "ONIQOQHATWINJY-UHFFFAOYSA-N",
+          "panel": "A",
+          "score_rows": {
+            "drug_mutant": 46659,
+            "drug_wt": null,
+            "vehicle_mutant": 2793,
+            "vehicle_wt": null
+          },
+          "shortlisted": false
+        },
+        {
+          "compound": "HMSL10577",
+          "condition": "Crizo",
+          "direct": 0,
+          "dose_units": "separate_endpoints",
+          "key": "KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+          "panel": "A",
+          "score_rows": {
+            "drug_mutant": 12573,
+            "drug_wt": null,
+            "vehicle_mutant": 2793,
+            "vehicle_wt": null
+          },
+          "shortlisted": false
+        },
+        {
+          "compound": "HMSL12061",
+          "condition": "Tepo",
+          "direct": 0,
+          "dose_units": "separate_endpoints",
+          "key": "AHYMHWXQRWRBKT-UHFFFAOYSA-N",
+          "panel": "A",
+          "score_rows": {
+            "drug_mutant": 22269,
+            "drug_wt": null,
+            "vehicle_mutant": 2793,
+            "vehicle_wt": null
+          },
+          "shortlisted": false
+        }
+      ],
+      "partition": "development"
+    },
+    "MET:Y1235D": {
+      "matches": [
+        {
+          "compound": "HMSL10194",
+          "condition": "Cabo",
+          "direct": null,
+          "dose_units": "separate_endpoints",
+          "key": "ONIQOQHATWINJY-UHFFFAOYSA-N",
+          "panel": "A",
+          "score_rows": {
+            "drug_mutant": 48589,
+            "drug_wt": 48605,
+            "vehicle_mutant": 4779,
+            "vehicle_wt": 4795
+          },
+          "shortlisted": false
+        },
+        {
+          "compound": "HMSL10577",
+          "condition": "Crizo",
+          "direct": 0,
+          "dose_units": "separate_endpoints",
+          "key": "KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+          "panel": "A",
+          "score_rows": {
+            "drug_mutant": 14587,
+            "drug_wt": 14603,
+            "vehicle_mutant": 4779,
+            "vehicle_wt": 4795
+          },
+          "shortlisted": false
+        },
+        {
+          "compound": "HMSL12061",
+          "condition": "Tepo",
+          "direct": 0,
+          "dose_units": "separate_endpoints",
+          "key": "AHYMHWXQRWRBKT-UHFFFAOYSA-N",
+          "panel": "A",
+          "score_rows": {
+            "drug_mutant": 24294,
+            "drug_wt": 24310,
+            "vehicle_mutant": 4779,
+            "vehicle_wt": 4795
+          },
+          "shortlisted": false
+        }
+      ],
+      "partition": "development"
+    }
+  },
+  "source": "WT_rosace_effect_all.tsv",
+  "vehicle": "DMSO"
+}
